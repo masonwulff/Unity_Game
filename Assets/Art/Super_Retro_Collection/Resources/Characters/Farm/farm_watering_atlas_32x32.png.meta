@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 1d4f0762e2dac5d34b6507029e24ceeb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5288867344410870380
+    second: farm_watering_atlas_32x32_0
+  - first:
+      213: -2693998665599737311
+    second: farm_watering_atlas_32x32_1
+  - first:
+      213: 2532387841511291214
+    second: farm_watering_atlas_32x32_2
+  - first:
+      213: -311650001580197095
+    second: farm_watering_atlas_32x32_3
+  - first:
+      213: 7908282434311501847
+    second: farm_watering_atlas_32x32_4
+  - first:
+      213: -7537849750149825083
+    second: farm_watering_atlas_32x32_5
+  - first:
+      213: -1646553751908260884
+    second: farm_watering_atlas_32x32_6
+  - first:
+      213: 4236946889013021029
+    second: farm_watering_atlas_32x32_7
+  - first:
+      213: 3919943563194358649
+    second: farm_watering_atlas_32x32_8
+  - first:
+      213: -7728878674612067106
+    second: farm_watering_atlas_32x32_9
+  - first:
+      213: -1950751198967810718
+    second: farm_watering_atlas_32x32_10
+  - first:
+      213: -2753095993154487566
+    second: farm_watering_atlas_32x32_11
+  - first:
+      213: 3399235960716833589
+    second: farm_watering_atlas_32x32_12
+  - first:
+      213: -473100950709210596
+    second: farm_watering_atlas_32x32_13
+  - first:
+      213: -8947920201308905401
+    second: farm_watering_atlas_32x32_14
+  - first:
+      213: 5283543406503832013
+    second: farm_watering_atlas_32x32_15
+  - first:
+      213: 1841882783139861017
+    second: farm_watering_atlas_32x32_16
+  - first:
+      213: 1098154196924221384
+    second: farm_watering_atlas_32x32_17
+  - first:
+      213: -6864986094692163909
+    second: farm_watering_atlas_32x32_18
+  - first:
+      213: -6552908582319945036
+    second: farm_watering_atlas_32x32_19
+  - first:
+      213: 6136276825369969115
+    second: farm_watering_atlas_32x32_20
+  - first:
+      213: -5164467744062366204
+    second: farm_watering_atlas_32x32_21
+  - first:
+      213: 6782528403378503077
+    second: farm_watering_atlas_32x32_22
+  - first:
+      213: 8820543812191463977
+    second: farm_watering_atlas_32x32_23
+  - first:
+      213: -7497771852026227426
+    second: farm_watering_atlas_32x32_24
+  - first:
+      213: 9115091363249565405
+    second: farm_watering_atlas_32x32_25
+  - first:
+      213: 8881989062744756812
+    second: farm_watering_atlas_32x32_26
+  - first:
+      213: -8297838588211653009
+    second: farm_watering_atlas_32x32_27
+  - first:
+      213: -8977542710973845933
+    second: farm_watering_atlas_32x32_28
+  - first:
+      213: 2778056632547803908
+    second: farm_watering_atlas_32x32_29
+  - first:
+      213: -3307611936054517995
+    second: farm_watering_atlas_32x32_30
+  - first:
+      213: -8022469476052018649
+    second: farm_watering_atlas_32x32_31
+  - first:
+      213: -1955955077826373661
+    second: farm_watering_atlas_32x32_32
+  - first:
+      213: -5761782276559793163
+    second: farm_watering_atlas_32x32_33
+  - first:
+      213: -8786564725685531136
+    second: farm_watering_atlas_32x32_34
+  - first:
+      213: 851691974551832436
+    second: farm_watering_atlas_32x32_35
+  - first:
+      213: -6433330895521492223
+    second: farm_watering_atlas_32x32_36
+  - first:
+      213: -2401195512704195478
+    second: farm_watering_atlas_32x32_37
+  - first:
+      213: -2832285103265193057
+    second: farm_watering_atlas_32x32_38
+  - first:
+      213: -3194556866914507484
+    second: farm_watering_atlas_32x32_39
+  - first:
+      213: -712435910238155811
+    second: farm_watering_atlas_32x32_40
+  - first:
+      213: 3696546903834623659
+    second: farm_watering_atlas_32x32_41
+  - first:
+      213: 2304644525686706037
+    second: farm_watering_atlas_32x32_42
+  - first:
+      213: 5152274105444748487
+    second: farm_watering_atlas_32x32_43
+  - first:
+      213: 123240958743574545
+    second: farm_watering_atlas_32x32_44
+  - first:
+      213: 7761368929902021001
+    second: farm_watering_atlas_32x32_45
+  - first:
+      213: -5615267361664575203
+    second: farm_watering_atlas_32x32_46
+  - first:
+      213: -4521120645214407810
+    second: farm_watering_atlas_32x32_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 223
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6206cff3d4d56940800000000000000
+      internalID: 5288867344410870380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 223
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1222d8fac7efc9ad0800000000000000
+      internalID: -2693998665599737311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 223
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e497cce1359d42320800000000000000
+      internalID: 2532387841511291214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 223
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bff8989fbccabf0800000000000000
+      internalID: -311650001580197095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 223
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718399069fcdfbd60800000000000000
+      internalID: 7908282434311501847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 223
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd7d08e69d246790800000000000000
+      internalID: -7537849750149825083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 223
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3ebe126144629e0800000000000000
+      internalID: -1646553751908260884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 223
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56941db4fb8acca30800000000000000
+      internalID: 4236946889013021029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 223
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b57c7e6ef666630800000000000000
+      internalID: 3919943563194358649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 223
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4e7a77bc18db490800000000000000
+      internalID: -7728878674612067106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 223
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2653b5cbe1a8de4e0800000000000000
+      internalID: -1950751198967810718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 223
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fab97fd7c90bc9d0800000000000000
+      internalID: -2753095993154487566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 199
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533b24aa8138c2f20800000000000000
+      internalID: 3399235960716833589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 199
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12f31221353f69f0800000000000000
+      internalID: -473100950709210596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 199
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740e07a2cf992d380800000000000000
+      internalID: -8947920201308905401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 199
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9a40c1cbae25940800000000000000
+      internalID: 5283543406503832013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 199
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91295fee1aeaf8910800000000000000
+      internalID: 1841882783139861017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 199
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7c5408c6d6d3f00800000000000000
+      internalID: 1098154196924221384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 199
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe90e5e48baab0a0800000000000000
+      internalID: -6864986094692163909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 199
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba0639fc546f05a0800000000000000
+      internalID: -6552908582319945036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 199
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd183a3e24f682550800000000000000
+      internalID: 6136276825369969115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 199
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e133503ff1458b0800000000000000
+      internalID: -5164467744062366204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 199
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad7f52c5a1602e50800000000000000
+      internalID: 6782528403378503077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 199
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a217b2dddd86a70800000000000000
+      internalID: 8820543812191463977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 167
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15dd09b93092f790800000000000000
+      internalID: -7497771852026227426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 167
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddea8b11d4f4f7e70800000000000000
+      internalID: 9115091363249565405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 167
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c425ec76ef9234b70800000000000000
+      internalID: 8881989062744756812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 167
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f669d1294c728dc80800000000000000
+      internalID: -8297838588211653009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 167
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ea18c287c596380800000000000000
+      internalID: -8977542710973845933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 167
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4030eecd9c3ad8620800000000000000
+      internalID: 2778056632547803908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 167
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fd0a8f7700912d0800000000000000
+      internalID: -3307611936054517995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 167
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a518234867aa090800000000000000
+      internalID: -8022469476052018649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 167
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e79985483d0bd4e0800000000000000
+      internalID: -1955955077826373661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 167
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f31384fb890a00b0800000000000000
+      internalID: -5761782276559793163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 167
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e49896fe9df0680800000000000000
+      internalID: -8786564725685531136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 167
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4778631a651d1db00800000000000000
+      internalID: 851691974551832436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 133
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10355e1c2a738b6a0800000000000000
+      internalID: -6433330895521492223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 133
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64210d376d3daed0800000000000000
+      internalID: -2401195512704195478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 133
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f936f3564b3b1b8d0800000000000000
+      internalID: -2832285103265193057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425a6cc7477aaa3d0800000000000000
+      internalID: -3194556866914507484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbc505705bec16f0800000000000000
+      internalID: -712435910238155811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baef1aae2d5cc4330800000000000000
+      internalID: 3696546903834623659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fca1f4cfdbbff10800000000000000
+      internalID: 2304644525686706037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc4a70400e808740800000000000000
+      internalID: 5152274105444748487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11870bfbff6d5b100800000000000000
+      internalID: 123240958743574545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98940959bebe5bb60800000000000000
+      internalID: 7761368929902021001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d195325e5109212b0800000000000000
+      internalID: -5615267361664575203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_watering_atlas_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 133
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e737f432ab0c141c0800000000000000
+      internalID: -4521120645214407810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      farm_watering_atlas_32x32_0: 5288867344410870380
+      farm_watering_atlas_32x32_1: -2693998665599737311
+      farm_watering_atlas_32x32_10: -1950751198967810718
+      farm_watering_atlas_32x32_11: -2753095993154487566
+      farm_watering_atlas_32x32_12: 3399235960716833589
+      farm_watering_atlas_32x32_13: -473100950709210596
+      farm_watering_atlas_32x32_14: -8947920201308905401
+      farm_watering_atlas_32x32_15: 5283543406503832013
+      farm_watering_atlas_32x32_16: 1841882783139861017
+      farm_watering_atlas_32x32_17: 1098154196924221384
+      farm_watering_atlas_32x32_18: -6864986094692163909
+      farm_watering_atlas_32x32_19: -6552908582319945036
+      farm_watering_atlas_32x32_2: 2532387841511291214
+      farm_watering_atlas_32x32_20: 6136276825369969115
+      farm_watering_atlas_32x32_21: -5164467744062366204
+      farm_watering_atlas_32x32_22: 6782528403378503077
+      farm_watering_atlas_32x32_23: 8820543812191463977
+      farm_watering_atlas_32x32_24: -7497771852026227426
+      farm_watering_atlas_32x32_25: 9115091363249565405
+      farm_watering_atlas_32x32_26: 8881989062744756812
+      farm_watering_atlas_32x32_27: -8297838588211653009
+      farm_watering_atlas_32x32_28: -8977542710973845933
+      farm_watering_atlas_32x32_29: 2778056632547803908
+      farm_watering_atlas_32x32_3: -311650001580197095
+      farm_watering_atlas_32x32_30: -3307611936054517995
+      farm_watering_atlas_32x32_31: -8022469476052018649
+      farm_watering_atlas_32x32_32: -1955955077826373661
+      farm_watering_atlas_32x32_33: -5761782276559793163
+      farm_watering_atlas_32x32_34: -8786564725685531136
+      farm_watering_atlas_32x32_35: 851691974551832436
+      farm_watering_atlas_32x32_36: -6433330895521492223
+      farm_watering_atlas_32x32_37: -2401195512704195478
+      farm_watering_atlas_32x32_38: -2832285103265193057
+      farm_watering_atlas_32x32_39: -3194556866914507484
+      farm_watering_atlas_32x32_4: 7908282434311501847
+      farm_watering_atlas_32x32_40: -712435910238155811
+      farm_watering_atlas_32x32_41: 3696546903834623659
+      farm_watering_atlas_32x32_42: 2304644525686706037
+      farm_watering_atlas_32x32_43: 5152274105444748487
+      farm_watering_atlas_32x32_44: 123240958743574545
+      farm_watering_atlas_32x32_45: 7761368929902021001
+      farm_watering_atlas_32x32_46: -5615267361664575203
+      farm_watering_atlas_32x32_47: -4521120645214407810
+      farm_watering_atlas_32x32_5: -7537849750149825083
+      farm_watering_atlas_32x32_6: -1646553751908260884
+      farm_watering_atlas_32x32_7: 4236946889013021029
+      farm_watering_atlas_32x32_8: 3919943563194358649
+      farm_watering_atlas_32x32_9: -7728878674612067106
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

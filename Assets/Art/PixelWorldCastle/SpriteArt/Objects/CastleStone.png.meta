@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: b285a8d8cc7e443c585e833606805132
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2800492884389814416
+    second: CastleStone_0
+  - first:
+      213: 6791304949788777914
+    second: CastleStone_1
+  - first:
+      213: 4091172610238880150
+    second: CastleStone_2
+  - first:
+      213: -6691250201895253276
+    second: CastleStone_3
+  - first:
+      213: 2565273299011820469
+    second: CastleStone_4
+  - first:
+      213: -346038256991290434
+    second: CastleStone_5
+  - first:
+      213: 3420521437402389258
+    second: CastleStone_6
+  - first:
+      213: 4260055859080409030
+    second: CastleStone_7
+  - first:
+      213: -497340436348115990
+    second: CastleStone_8
+  - first:
+      213: -5089409145028118
+    second: CastleStone_9
+  - first:
+      213: -5415858197207239975
+    second: CastleStone_10
+  - first:
+      213: -8576290784515927298
+    second: CastleStone_11
+  - first:
+      213: -1700727655375736589
+    second: CastleStone_12
+  - first:
+      213: 7581039345663487478
+    second: CastleStone_13
+  - first:
+      213: -6366910242512935691
+    second: CastleStone_14
+  - first:
+      213: 8233377299519822288
+    second: CastleStone_15
+  - first:
+      213: -2545834731910386143
+    second: CastleStone_16
+  - first:
+      213: 7558507027582363004
+    second: CastleStone_17
+  - first:
+      213: 60059704005653051
+    second: CastleStone_18
+  - first:
+      213: 8538472045142970982
+    second: CastleStone_19
+  - first:
+      213: 2351961964579026865
+    second: CastleStone_20
+  - first:
+      213: 9073216649902465232
+    second: CastleStone_21
+  - first:
+      213: -223688938801819962
+    second: CastleStone_22
+  - first:
+      213: 7367642417848345232
+    second: CastleStone_23
+  - first:
+      213: 8320459052469767597
+    second: CastleStone_24
+  - first:
+      213: -4893072103599071617
+    second: CastleStone_25
+  - first:
+      213: -984254858794233383
+    second: CastleStone_26
+  - first:
+      213: -7282232706604729487
+    second: CastleStone_27
+  - first:
+      213: 5011493063239706332
+    second: CastleStone_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CastleStone_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1718
+        width: 108
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0906012d0795dd620800000000000000
+      internalID: 2800492884389814416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_1
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1683
+        width: 144
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd1385bedf8f3e50800000000000000
+      internalID: 6791304949788777914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1668
+        width: 108
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699981420d3c6c830800000000000000
+      internalID: 4091172610238880150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_3
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 1671
+        width: 126
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eac5c4a467e323a0800000000000000
+      internalID: -6691250201895253276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_4
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1563
+        width: 571
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbd46b597ea99320800000000000000
+      internalID: 2565273299011820469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_5
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1390
+        width: 225
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbb655e900a23bf0800000000000000
+      internalID: -346038256991290434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1471
+        width: 107
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b5af6ef12287f20800000000000000
+      internalID: 3420521437402389258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1488
+        width: 139
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf2fcbab32ce1b30800000000000000
+      internalID: 4260055859080409030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_8
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1471
+        width: 100
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3680712871919f0800000000000000
+      internalID: -497340436348115990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_9
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1209
+        width: 571
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae14bc7953bedeff0800000000000000
+      internalID: -5089409145028118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_10
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1114
+        width: 472
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d233910aa107d4b0800000000000000
+      internalID: -5415858197207239975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_11
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1015
+        width: 547
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2d87a78f4eaf880800000000000000
+      internalID: -8576290784515927298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_12
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 863
+        width: 225
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f075a1553dc568e0800000000000000
+      internalID: -1700727655375736589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_13
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 953
+        width: 457
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd288a6e13453960800000000000000
+      internalID: 7581039345663487478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_14
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 490
+        width: 467
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f468362ed034a7a0800000000000000
+      internalID: -6366910242512935691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_15
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 386
+        width: 255
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9d4a71805d24270800000000000000
+      internalID: 8233377299519822288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_16
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 386
+        width: 255
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e21abbcc06bacd0800000000000000
+      internalID: -2545834731910386143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_17
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 555
+        width: 137
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75275b481635e860800000000000000
+      internalID: 7558507027582363004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_18
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 592
+        width: 193
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32729a8bff55d000800000000000000
+      internalID: 60059704005653051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_19
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 37
+        width: 229
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6629957161fbe7670800000000000000
+      internalID: 8538472045142970982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_20
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 150
+        width: 268
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b776ff02f8d3a020800000000000000
+      internalID: 2351961964579026865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_21
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 205
+        width: 430
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0a89b987a8aed70800000000000000
+      internalID: 9073216649902465232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_22
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 207
+        width: 137
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce8886681c45ecf0800000000000000
+      internalID: -223688938801819962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_23
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 321
+        width: 193
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09263fb5ebf1f3660800000000000000
+      internalID: 7367642417848345232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_24
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 37
+        width: 31
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadc4aeac65387370800000000000000
+      internalID: 8320459052469767597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_25
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 17
+        width: 27
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e9a9ca8d0581cb0800000000000000
+      internalID: -4893072103599071617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_26
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 44
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d11e15bb693752f0800000000000000
+      internalID: -984254858794233383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_27
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 2
+        width: 268
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bf71fafef40fa90800000000000000
+      internalID: -7282232706604729487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleStone_28
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 2
+        width: 119
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6acb493666c8540800000000000000
+      internalID: 5011493063239706332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CastleStone_0: 2800492884389814416
+      CastleStone_1: 6791304949788777914
+      CastleStone_10: -5415858197207239975
+      CastleStone_11: -8576290784515927298
+      CastleStone_12: -1700727655375736589
+      CastleStone_13: 7581039345663487478
+      CastleStone_14: -6366910242512935691
+      CastleStone_15: 8233377299519822288
+      CastleStone_16: -2545834731910386143
+      CastleStone_17: 7558507027582363004
+      CastleStone_18: 60059704005653051
+      CastleStone_19: 8538472045142970982
+      CastleStone_2: 4091172610238880150
+      CastleStone_20: 2351961964579026865
+      CastleStone_21: 9073216649902465232
+      CastleStone_22: -223688938801819962
+      CastleStone_23: 7367642417848345232
+      CastleStone_24: 8320459052469767597
+      CastleStone_25: -4893072103599071617
+      CastleStone_26: -984254858794233383
+      CastleStone_27: -7282232706604729487
+      CastleStone_28: 5011493063239706332
+      CastleStone_3: -6691250201895253276
+      CastleStone_4: 2565273299011820469
+      CastleStone_5: -346038256991290434
+      CastleStone_6: 3420521437402389258
+      CastleStone_7: 4260055859080409030
+      CastleStone_8: -497340436348115990
+      CastleStone_9: -5089409145028118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

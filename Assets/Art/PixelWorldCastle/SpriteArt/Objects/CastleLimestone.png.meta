@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 0d4838eb87ee3f1d7aefb2ffe0cfd8f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6251851304131325744
+    second: CastleLimestone_0
+  - first:
+      213: 8728789919718374304
+    second: CastleLimestone_1
+  - first:
+      213: -7331060351525207651
+    second: CastleLimestone_2
+  - first:
+      213: 8941441255026367081
+    second: CastleLimestone_3
+  - first:
+      213: -3683252976815064618
+    second: CastleLimestone_4
+  - first:
+      213: -4574636348351582562
+    second: CastleLimestone_5
+  - first:
+      213: 8228933318185901051
+    second: CastleLimestone_6
+  - first:
+      213: -6301176421898718775
+    second: CastleLimestone_7
+  - first:
+      213: -9025512844408907481
+    second: CastleLimestone_8
+  - first:
+      213: -4149268849043077821
+    second: CastleLimestone_9
+  - first:
+      213: 7264668704944752387
+    second: CastleLimestone_10
+  - first:
+      213: -6305349390522618539
+    second: CastleLimestone_11
+  - first:
+      213: 2220686959360888835
+    second: CastleLimestone_12
+  - first:
+      213: -7606641794078988768
+    second: CastleLimestone_13
+  - first:
+      213: -1881081321552095024
+    second: CastleLimestone_14
+  - first:
+      213: -5600372393171914228
+    second: CastleLimestone_15
+  - first:
+      213: -5229419654654134002
+    second: CastleLimestone_16
+  - first:
+      213: 1571068096065035208
+    second: CastleLimestone_17
+  - first:
+      213: -513448296842541896
+    second: CastleLimestone_18
+  - first:
+      213: -3252422065112436659
+    second: CastleLimestone_19
+  - first:
+      213: 719331806412464916
+    second: CastleLimestone_20
+  - first:
+      213: -4274863338460293021
+    second: CastleLimestone_21
+  - first:
+      213: -2106454563278252714
+    second: CastleLimestone_22
+  - first:
+      213: -4042155298652399250
+    second: CastleLimestone_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CastleLimestone_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1140
+        width: 248
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f6f4b23a903c650800000000000000
+      internalID: 6251851304131325744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_1
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1294
+        width: 197
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abf2d35f24e22970800000000000000
+      internalID: 8728789919718374304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_2
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1229
+        width: 140
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91c360b377d24a90800000000000000
+      internalID: -7331060351525207651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_3
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1334
+        width: 131
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a9ed99271661c70800000000000000
+      internalID: 8941441255026367081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_4
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1420
+        width: 182
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9b90baee472ecc0800000000000000
+      internalID: -3683252976815064618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_5
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 953
+        width: 206
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ee9e78a70a380c0800000000000000
+      internalID: -4574636348351582562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_6
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 810
+        width: 246
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbd8de014b033270800000000000000
+      internalID: 8228933318185901051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_7
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 843
+        width: 419
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1f8a9ed69bd88a0800000000000000
+      internalID: -6301176421898718775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_8
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1075
+        width: 345
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729184123efeeb280800000000000000
+      internalID: -9025512844408907481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 361
+        width: 266
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345813f27f5da66c0800000000000000
+      internalID: -4149268849043077821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_10
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 423
+        width: 148
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307012182b941d460800000000000000
+      internalID: 7264668704944752387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_11
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 450
+        width: 102
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d6c21f226ee78a0800000000000000
+      internalID: -6305349390522618539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_12
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 431
+        width: 89
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3005c0a160771de10800000000000000
+      internalID: 2220686959360888835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_13
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 485
+        width: 145
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026284a0797cf6690800000000000000
+      internalID: -7606641794078988768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_14
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 730
+        width: 345
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8d343218e05e5e0800000000000000
+      internalID: -1881081321552095024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_15
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 444
+        width: 206
+        height: 497
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02751ffafa7742b0800000000000000
+      internalID: -5600372393171914228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_16
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 567
+        width: 345
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09f4eed78e5d67b0800000000000000
+      internalID: -5229419654654134002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_17
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 14
+        width: 216
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbd7e70c1e8dc510800000000000000
+      internalID: 1571068096065035208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_18
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 39
+        width: 216
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4cb209e7ddfd8f0800000000000000
+      internalID: -513448296842541896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_19
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 349
+        width: 183
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40b4552d531dd2d0800000000000000
+      internalID: -3252422065112436659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_20
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 247
+        width: 180
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413eadc77749bf900800000000000000
+      internalID: 719331806412464916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_21
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 191
+        width: 399
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368dbbf5172aca4c0800000000000000
+      internalID: -4274863338460293021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_22
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 12
+        width: 144
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6559c443cbe54c2e0800000000000000
+      internalID: -2106454563278252714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleLimestone_23
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 12
+        width: 180
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e695cd01c2167e7c0800000000000000
+      internalID: -4042155298652399250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CastleLimestone_0: 6251851304131325744
+      CastleLimestone_1: 8728789919718374304
+      CastleLimestone_10: 7264668704944752387
+      CastleLimestone_11: -6305349390522618539
+      CastleLimestone_12: 2220686959360888835
+      CastleLimestone_13: -7606641794078988768
+      CastleLimestone_14: -1881081321552095024
+      CastleLimestone_15: -5600372393171914228
+      CastleLimestone_16: -5229419654654134002
+      CastleLimestone_17: 1571068096065035208
+      CastleLimestone_18: -513448296842541896
+      CastleLimestone_19: -3252422065112436659
+      CastleLimestone_2: -7331060351525207651
+      CastleLimestone_20: 719331806412464916
+      CastleLimestone_21: -4274863338460293021
+      CastleLimestone_22: -2106454563278252714
+      CastleLimestone_23: -4042155298652399250
+      CastleLimestone_3: 8941441255026367081
+      CastleLimestone_4: -3683252976815064618
+      CastleLimestone_5: -4574636348351582562
+      CastleLimestone_6: 8228933318185901051
+      CastleLimestone_7: -6301176421898718775
+      CastleLimestone_8: -9025512844408907481
+      CastleLimestone_9: -4149268849043077821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

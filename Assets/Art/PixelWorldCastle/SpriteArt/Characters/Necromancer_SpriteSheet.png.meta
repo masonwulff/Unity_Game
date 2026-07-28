@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 8dc4287eb5f82ddff9baf48eb621967d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4173586291479570522
+    second: Necromancer_SpriteSheet_0
+  - first:
+      213: -3182152233901407663
+    second: Necromancer_SpriteSheet_1
+  - first:
+      213: 6150761362407535367
+    second: Necromancer_SpriteSheet_2
+  - first:
+      213: -7219255972977146617
+    second: Necromancer_SpriteSheet_3
+  - first:
+      213: -5658431073646101271
+    second: Necromancer_SpriteSheet_4
+  - first:
+      213: -1224866957158057385
+    second: Necromancer_SpriteSheet_5
+  - first:
+      213: 170937236955055086
+    second: Necromancer_SpriteSheet_6
+  - first:
+      213: -3684072812853757995
+    second: Necromancer_SpriteSheet_7
+  - first:
+      213: 2721039560046031244
+    second: Necromancer_SpriteSheet_8
+  - first:
+      213: 5560221606546591870
+    second: Necromancer_SpriteSheet_9
+  - first:
+      213: -3478495615907495250
+    second: Necromancer_SpriteSheet_10
+  - first:
+      213: -2901755324452754294
+    second: Necromancer_SpriteSheet_11
+  - first:
+      213: -6672999666130576117
+    second: Necromancer_SpriteSheet_12
+  - first:
+      213: -1847353941775535778
+    second: Necromancer_SpriteSheet_13
+  - first:
+      213: 8731588861634361577
+    second: Necromancer_SpriteSheet_14
+  - first:
+      213: 4876695930495525767
+    second: Necromancer_SpriteSheet_15
+  - first:
+      213: -1423823820568011842
+    second: Necromancer_SpriteSheet_16
+  - first:
+      213: -6683491743930891609
+    second: Necromancer_SpriteSheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 203
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5864179e9e8be930800000000000000
+      internalID: 4173586291479570522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 203
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152471d2769b6d3d0800000000000000
+      internalID: -3182152233901407663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 203
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703bf78fed4eb5550800000000000000
+      internalID: 6150761362407535367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 203
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705841c11fc00db90800000000000000
+      internalID: -7219255972977146617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 139
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecba4d0be63971b0800000000000000
+      internalID: -5658431073646101271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 139
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75afa79fdf5600fe0800000000000000
+      internalID: -1224866957158057385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 132
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3c797e28a4f5200800000000000000
+      internalID: 170937236955055086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 133
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d77d27bb4b8fdcc0800000000000000
+      internalID: -3684072812853757995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 139
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81345c201313c520800000000000000
+      internalID: 2721039560046031244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 129
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7059a28710e92d40800000000000000
+      internalID: 5560221606546591870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 75
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2841dcaa6e9bfc0800000000000000
+      internalID: -3478495615907495250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 75
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c25e418e4eab7d0800000000000000
+      internalID: -2901755324452754294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 75
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d9cf1a82eb463a0800000000000000
+      internalID: -6672999666130576117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 75
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e513d0ea061ec56e0800000000000000
+      internalID: -1847353941775535778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e83976cec5dc2970800000000000000
+      internalID: 8731588861634361577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 10
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78367c66c118da340800000000000000
+      internalID: 4876695930495525767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 9
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbdd4867cf8d3ce0800000000000000
+      internalID: -1423823820568011842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Necromancer_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 9
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a24eb76ba77f33a0800000000000000
+      internalID: -6683491743930891609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Necromancer_SpriteSheet_0: 4173586291479570522
+      Necromancer_SpriteSheet_1: -3182152233901407663
+      Necromancer_SpriteSheet_10: -3478495615907495250
+      Necromancer_SpriteSheet_11: -2901755324452754294
+      Necromancer_SpriteSheet_12: -6672999666130576117
+      Necromancer_SpriteSheet_13: -1847353941775535778
+      Necromancer_SpriteSheet_14: 8731588861634361577
+      Necromancer_SpriteSheet_15: 4876695930495525767
+      Necromancer_SpriteSheet_16: -1423823820568011842
+      Necromancer_SpriteSheet_17: -6683491743930891609
+      Necromancer_SpriteSheet_2: 6150761362407535367
+      Necromancer_SpriteSheet_3: -7219255972977146617
+      Necromancer_SpriteSheet_4: -5658431073646101271
+      Necromancer_SpriteSheet_5: -1224866957158057385
+      Necromancer_SpriteSheet_6: 170937236955055086
+      Necromancer_SpriteSheet_7: -3684072812853757995
+      Necromancer_SpriteSheet_8: 2721039560046031244
+      Necromancer_SpriteSheet_9: 5560221606546591870
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

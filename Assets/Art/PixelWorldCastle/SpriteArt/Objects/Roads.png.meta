@@ -1,0 +1,6279 @@
+fileFormatVersion: 2
+guid: 1ddb0e5d334250d8e866b41226b414f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1396483287286313306
+    second: Roads_0
+  - first:
+      213: -2656324371522367893
+    second: Roads_1
+  - first:
+      213: 4369560171034777531
+    second: Roads_2
+  - first:
+      213: 1783640835874756645
+    second: Roads_3
+  - first:
+      213: 7562056680135774178
+    second: Roads_4
+  - first:
+      213: -2056183421091898765
+    second: Roads_5
+  - first:
+      213: -2629896889185678554
+    second: Roads_6
+  - first:
+      213: -7765856634330323922
+    second: Roads_7
+  - first:
+      213: 5543096550932034755
+    second: Roads_8
+  - first:
+      213: 2845323023125515899
+    second: Roads_9
+  - first:
+      213: 2099455033358561672
+    second: Roads_10
+  - first:
+      213: -5645821627479344306
+    second: Roads_11
+  - first:
+      213: -6695753460610039031
+    second: Roads_12
+  - first:
+      213: -8537098635269674396
+    second: Roads_13
+  - first:
+      213: -6636152960094880243
+    second: Roads_14
+  - first:
+      213: 705243467752562521
+    second: Roads_15
+  - first:
+      213: 4275030550697570296
+    second: Roads_16
+  - first:
+      213: -2513342393984808311
+    second: Roads_17
+  - first:
+      213: -900554143196289684
+    second: Roads_18
+  - first:
+      213: -9037648621225469208
+    second: Roads_19
+  - first:
+      213: -18142558373018682
+    second: Roads_20
+  - first:
+      213: 7363905862352832467
+    second: Roads_21
+  - first:
+      213: 5979547136535169663
+    second: Roads_22
+  - first:
+      213: -1353146841550089634
+    second: Roads_23
+  - first:
+      213: -1009266419082099439
+    second: Roads_24
+  - first:
+      213: -8918597162325413191
+    second: Roads_25
+  - first:
+      213: -7499345331971410652
+    second: Roads_26
+  - first:
+      213: 2576157838639773275
+    second: Roads_27
+  - first:
+      213: -7168703135105445781
+    second: Roads_28
+  - first:
+      213: -4908777176166226575
+    second: Roads_29
+  - first:
+      213: -4188104871696863624
+    second: Roads_30
+  - first:
+      213: 4687391419636858045
+    second: Roads_31
+  - first:
+      213: -3204104498838935875
+    second: Roads_32
+  - first:
+      213: 5234290898609361670
+    second: Roads_33
+  - first:
+      213: 2478967807289543144
+    second: Roads_34
+  - first:
+      213: 4917524142831094728
+    second: Roads_35
+  - first:
+      213: -289604628298804553
+    second: Roads_36
+  - first:
+      213: -1214497744536628570
+    second: Roads_37
+  - first:
+      213: 5686809987206835724
+    second: Roads_38
+  - first:
+      213: -1805979308589275111
+    second: Roads_39
+  - first:
+      213: -8116246124518503698
+    second: Roads_40
+  - first:
+      213: 4807312809009859452
+    second: Roads_41
+  - first:
+      213: 3323011143210719872
+    second: Roads_42
+  - first:
+      213: 4912384060679907407
+    second: Roads_43
+  - first:
+      213: -6224474575325943374
+    second: Roads_44
+  - first:
+      213: -7286345873151287868
+    second: Roads_45
+  - first:
+      213: 1220999117960944989
+    second: Roads_46
+  - first:
+      213: 8137026149323482768
+    second: Roads_47
+  - first:
+      213: 2739781336283180214
+    second: Roads_48
+  - first:
+      213: -6624339678859510570
+    second: Roads_49
+  - first:
+      213: 7482990557128312968
+    second: Roads_50
+  - first:
+      213: -8126787294063731730
+    second: Roads_51
+  - first:
+      213: -8018971694864997479
+    second: Roads_52
+  - first:
+      213: -4932230247938078962
+    second: Roads_53
+  - first:
+      213: -1555937008646010516
+    second: Roads_54
+  - first:
+      213: -8037449131122092702
+    second: Roads_55
+  - first:
+      213: 2397895157627586230
+    second: Roads_56
+  - first:
+      213: -4984040870074355671
+    second: Roads_57
+  - first:
+      213: -2350770535844003100
+    second: Roads_58
+  - first:
+      213: -500828730818100503
+    second: Roads_59
+  - first:
+      213: 8943879297120118432
+    second: Roads_60
+  - first:
+      213: 3807004598397497803
+    second: Roads_61
+  - first:
+      213: -6433476746712678809
+    second: Roads_62
+  - first:
+      213: -7935925712209909502
+    second: Roads_63
+  - first:
+      213: 2263094440726032267
+    second: Roads_64
+  - first:
+      213: -255961720181009532
+    second: Roads_65
+  - first:
+      213: 1793271157956090185
+    second: Roads_66
+  - first:
+      213: 4315631635485865201
+    second: Roads_67
+  - first:
+      213: -8553437998628073625
+    second: Roads_68
+  - first:
+      213: 4431093760447916448
+    second: Roads_69
+  - first:
+      213: -5741462757059239999
+    second: Roads_70
+  - first:
+      213: 4116097549661930541
+    second: Roads_71
+  - first:
+      213: -2853993460985025139
+    second: Roads_72
+  - first:
+      213: 2683938403622977441
+    second: Roads_73
+  - first:
+      213: -7846736014090226290
+    second: Roads_74
+  - first:
+      213: 1026223550393640174
+    second: Roads_75
+  - first:
+      213: 3424291311328622335
+    second: Roads_76
+  - first:
+      213: -8150771764493848143
+    second: Roads_77
+  - first:
+      213: -1940870558461522673
+    second: Roads_78
+  - first:
+      213: 7813740843432167734
+    second: Roads_79
+  - first:
+      213: 3808468651087657740
+    second: Roads_80
+  - first:
+      213: 7653221877024412481
+    second: Roads_81
+  - first:
+      213: -6217075571121022132
+    second: Roads_82
+  - first:
+      213: 5531328993722112314
+    second: Roads_83
+  - first:
+      213: 2669962369149881536
+    second: Roads_84
+  - first:
+      213: -1076479515955498701
+    second: Roads_85
+  - first:
+      213: -2655429297632327687
+    second: Roads_86
+  - first:
+      213: 3742417842177922643
+    second: Roads_87
+  - first:
+      213: -7579602123454651855
+    second: Roads_88
+  - first:
+      213: -261225638853943545
+    second: Roads_89
+  - first:
+      213: 3792130276866216535
+    second: Roads_90
+  - first:
+      213: 9056846101551585439
+    second: Roads_91
+  - first:
+      213: 7005801619605275794
+    second: Roads_92
+  - first:
+      213: -6416582204345248295
+    second: Roads_93
+  - first:
+      213: 248617395226932853
+    second: Roads_94
+  - first:
+      213: -397138756886897157
+    second: Roads_95
+  - first:
+      213: -2312768329067955555
+    second: Roads_96
+  - first:
+      213: 5955934128747867926
+    second: Roads_97
+  - first:
+      213: 4674851138810903582
+    second: Roads_98
+  - first:
+      213: 756221884182987230
+    second: Roads_99
+  - first:
+      213: 8855741536943476545
+    second: Roads_100
+  - first:
+      213: 4488573522364946335
+    second: Roads_101
+  - first:
+      213: -4772862991036558178
+    second: Roads_102
+  - first:
+      213: 7558672948227157087
+    second: Roads_103
+  - first:
+      213: -3884423005214730483
+    second: Roads_104
+  - first:
+      213: 2405519452676987000
+    second: Roads_105
+  - first:
+      213: 4259842912653188490
+    second: Roads_106
+  - first:
+      213: -5469837188201578658
+    second: Roads_107
+  - first:
+      213: 8065483666974630054
+    second: Roads_108
+  - first:
+      213: -7027766210382742419
+    second: Roads_109
+  - first:
+      213: 2625294607950868808
+    second: Roads_110
+  - first:
+      213: -5011454013379319429
+    second: Roads_111
+  - first:
+      213: 1053994643002885682
+    second: Roads_112
+  - first:
+      213: -6839565991291720157
+    second: Roads_113
+  - first:
+      213: 8137898503998682150
+    second: Roads_114
+  - first:
+      213: 965005024115477971
+    second: Roads_115
+  - first:
+      213: 2163670302931506907
+    second: Roads_116
+  - first:
+      213: -6211391264939328031
+    second: Roads_117
+  - first:
+      213: 6504717052429490709
+    second: Roads_118
+  - first:
+      213: -6829393061648843651
+    second: Roads_119
+  - first:
+      213: 3150745149882508295
+    second: Roads_120
+  - first:
+      213: 2633769341907227562
+    second: Roads_121
+  - first:
+      213: 7081088148068532009
+    second: Roads_122
+  - first:
+      213: 5419453805607245809
+    second: Roads_123
+  - first:
+      213: 29715777607538409
+    second: Roads_124
+  - first:
+      213: -5407528759975998407
+    second: Roads_125
+  - first:
+      213: -3412085914481085242
+    second: Roads_126
+  - first:
+      213: -7226931634244875807
+    second: Roads_127
+  - first:
+      213: -5175293182370057087
+    second: Roads_128
+  - first:
+      213: -765635711494511574
+    second: Roads_129
+  - first:
+      213: 5784157278775089066
+    second: Roads_130
+  - first:
+      213: 3340519514356311765
+    second: Roads_131
+  - first:
+      213: -5489739569812036905
+    second: Roads_132
+  - first:
+      213: -697180029784026644
+    second: Roads_133
+  - first:
+      213: 437361127924400362
+    second: Roads_134
+  - first:
+      213: -8396117337535086274
+    second: Roads_135
+  - first:
+      213: 2735441793076342895
+    second: Roads_136
+  - first:
+      213: 4624119216795783904
+    second: Roads_137
+  - first:
+      213: 5617031493744052254
+    second: Roads_138
+  - first:
+      213: -1018779759990723360
+    second: Roads_139
+  - first:
+      213: 2741582916158281881
+    second: Roads_140
+  - first:
+      213: -4256888164167669560
+    second: Roads_141
+  - first:
+      213: -2487089548414825764
+    second: Roads_142
+  - first:
+      213: -2520277649066336508
+    second: Roads_143
+  - first:
+      213: 1505040326122175643
+    second: Roads_144
+  - first:
+      213: 2976156940227454458
+    second: Roads_145
+  - first:
+      213: -8465700742080634695
+    second: Roads_146
+  - first:
+      213: 2731032905884790451
+    second: Roads_147
+  - first:
+      213: 8404920555665359169
+    second: Roads_148
+  - first:
+      213: -1957635573000343680
+    second: Roads_149
+  - first:
+      213: 7488262662693538053
+    second: Roads_150
+  - first:
+      213: -8216968212902420823
+    second: Roads_151
+  - first:
+      213: 2181895510033030800
+    second: Roads_152
+  - first:
+      213: -7869508384902761246
+    second: Roads_153
+  - first:
+      213: 386431870846516596
+    second: Roads_154
+  - first:
+      213: -8479381083414072175
+    second: Roads_155
+  - first:
+      213: -5242553756715730435
+    second: Roads_156
+  - first:
+      213: 48694534413693825
+    second: Roads_157
+  - first:
+      213: -941547081132918816
+    second: Roads_158
+  - first:
+      213: -6513828664855664564
+    second: Roads_159
+  - first:
+      213: -958498078345174556
+    second: Roads_160
+  - first:
+      213: 8841174988376888025
+    second: Roads_161
+  - first:
+      213: -9136022186124197502
+    second: Roads_162
+  - first:
+      213: -2481590913379847785
+    second: Roads_163
+  - first:
+      213: -7962434651389342470
+    second: Roads_164
+  - first:
+      213: 1169979607296924751
+    second: Roads_165
+  - first:
+      213: -3326182082030811763
+    second: Roads_166
+  - first:
+      213: 1931267222582632579
+    second: Roads_167
+  - first:
+      213: 3506821039648150216
+    second: Roads_168
+  - first:
+      213: -7865658524548519871
+    second: Roads_169
+  - first:
+      213: 8256740281367892375
+    second: Roads_170
+  - first:
+      213: -621228287916803434
+    second: Roads_171
+  - first:
+      213: -3512841384109986573
+    second: Roads_172
+  - first:
+      213: 4859442086218921460
+    second: Roads_173
+  - first:
+      213: 1732724262027029703
+    second: Roads_174
+  - first:
+      213: -3166638731713218089
+    second: Roads_175
+  - first:
+      213: 7025977480944984739
+    second: Roads_176
+  - first:
+      213: 4537730816244658181
+    second: Roads_177
+  - first:
+      213: -3587943174051997441
+    second: Roads_178
+  - first:
+      213: 7486123759897814254
+    second: Roads_179
+  - first:
+      213: -4859631440731010735
+    second: Roads_180
+  - first:
+      213: -6596921800445879957
+    second: Roads_181
+  - first:
+      213: -3704430122038092578
+    second: Roads_182
+  - first:
+      213: -7858741931522371990
+    second: Roads_183
+  - first:
+      213: -5557794418043402661
+    second: Roads_184
+  - first:
+      213: -1635083211426752055
+    second: Roads_185
+  - first:
+      213: 3878311555201275732
+    second: Roads_186
+  - first:
+      213: 5569632571143020163
+    second: Roads_187
+  - first:
+      213: -7028487612765925009
+    second: Roads_188
+  - first:
+      213: -8082808376679713560
+    second: Roads_189
+  - first:
+      213: -1951773039032559328
+    second: Roads_190
+  - first:
+      213: -8499743583101665433
+    second: Roads_191
+  - first:
+      213: 4785308998585298339
+    second: Roads_192
+  - first:
+      213: 6176991749951443610
+    second: Roads_193
+  - first:
+      213: -4930725906270436809
+    second: Roads_194
+  - first:
+      213: 2278071281021634166
+    second: Roads_195
+  - first:
+      213: -745128936852892630
+    second: Roads_196
+  - first:
+      213: -3231543090816466412
+    second: Roads_197
+  - first:
+      213: 4316492814020953471
+    second: Roads_198
+  - first:
+      213: 5394156326573110135
+    second: Roads_199
+  - first:
+      213: -482816918770818719
+    second: Roads_200
+  - first:
+      213: 4068100358774255770
+    second: Roads_201
+  - first:
+      213: 3271954675137979415
+    second: Roads_202
+  - first:
+      213: 4561272519420869612
+    second: Roads_203
+  - first:
+      213: -5674508950541922107
+    second: Roads_204
+  - first:
+      213: -6680358349619509495
+    second: Roads_205
+  - first:
+      213: -5966309294194213959
+    second: Roads_206
+  - first:
+      213: -8054808990643114850
+    second: Roads_207
+  - first:
+      213: -5287649284206760545
+    second: Roads_208
+  - first:
+      213: -7787749713477213884
+    second: Roads_209
+  - first:
+      213: -7310435762051225745
+    second: Roads_210
+  - first:
+      213: -5528147637837543008
+    second: Roads_211
+  - first:
+      213: 3506440681113073132
+    second: Roads_212
+  - first:
+      213: -8977072451661091072
+    second: Roads_213
+  - first:
+      213: -2980857322289983802
+    second: Roads_214
+  - first:
+      213: -3968767164372280764
+    second: Roads_215
+  - first:
+      213: 5781603446353890625
+    second: Roads_216
+  - first:
+      213: 8353748575050081304
+    second: Roads_217
+  - first:
+      213: -2610027055772252700
+    second: Roads_218
+  - first:
+      213: -7655987931224990517
+    second: Roads_219
+  - first:
+      213: -6242534917192941413
+    second: Roads_220
+  - first:
+      213: -6080128466306530743
+    second: Roads_221
+  - first:
+      213: 5456974243050912194
+    second: Roads_222
+  - first:
+      213: -5112234142002356459
+    second: Roads_223
+  - first:
+      213: -1617663483051807014
+    second: Roads_224
+  - first:
+      213: 6681887328028415480
+    second: Roads_225
+  - first:
+      213: 2248659945098798111
+    second: Roads_226
+  - first:
+      213: -7900892562093453558
+    second: Roads_227
+  - first:
+      213: 6024581967647741840
+    second: Roads_228
+  - first:
+      213: -4659478472788760353
+    second: Roads_229
+  - first:
+      213: -2019004951072789063
+    second: Roads_230
+  - first:
+      213: 8693745112719478424
+    second: Roads_231
+  - first:
+      213: -8207992637329220137
+    second: Roads_232
+  - first:
+      213: 1917826600732014202
+    second: Roads_233
+  - first:
+      213: -7734077536135238766
+    second: Roads_234
+  - first:
+      213: -4078967620250080405
+    second: Roads_235
+  - first:
+      213: -5857843602221150788
+    second: Roads_236
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Roads_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 927
+        width: 164
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae878e59d1be9ce0800000000000000
+      internalID: -1396483287286313306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_1
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 926
+        width: 163
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e4233de07d22bd0800000000000000
+      internalID: -2656324371522367893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_2
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 799
+        width: 258
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7193b13dbc3ac30800000000000000
+      internalID: 4369560171034777531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_3
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 925
+        width: 257
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528123dd3e3c0c810800000000000000
+      internalID: 1783640835874756645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 764
+        width: 159
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efccde2c72d1f860800000000000000
+      internalID: 7562056680135774178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 761
+        width: 167
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a15c89218f673e0800000000000000
+      internalID: -2056183421091898765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_6
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 735
+        width: 257
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bce2c86bab08bd0800000000000000
+      internalID: -2629896889185678554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_7
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 637
+        width: 258
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24612e49822a3490800000000000000
+      internalID: -7765856634330323922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 638
+        width: 35
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c43ff9c1f80dec40800000000000000
+      internalID: 5543096550932034755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 500
+        width: 68
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e03a0e63e9c7720800000000000000
+      internalID: 2845323023125515899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_10
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 500
+        width: 68
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8813e3dba33c22d10800000000000000
+      internalID: 2099455033358561672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_11
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 473
+        width: 133
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b30e4842306a1b0800000000000000
+      internalID: -5645821627479344306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_12
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 571
+        width: 55
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9030fb404b7e313a0800000000000000
+      internalID: -6695753460610039031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 571
+        width: 60
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a6740d502268980800000000000000
+      internalID: -8537098635269674396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_14
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 550
+        width: 258
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e336aea06a7e3a0800000000000000
+      internalID: -6636152960094880243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_15
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 552
+        width: 35
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f5e87823789c900800000000000000
+      internalID: 705243467752562521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_16
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 495
+        width: 54
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff6542c2a5f35b30800000000000000
+      internalID: 4275030550697570296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_17
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 507
+        width: 62
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a0b9fa860de1dd0800000000000000
+      internalID: -2513342393984808311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_18
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 507
+        width: 62
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6567c137c69083f0800000000000000
+      internalID: -900554143196289684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_19
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 460
+        width: 127
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea9e076672d39280800000000000000
+      internalID: -9037648621225469208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_20
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 500
+        width: 128
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c30cd4707b8fbff0800000000000000
+      internalID: -18142558373018682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_21
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 457
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d705fcbd59d13660800000000000000
+      internalID: 7363905862352832467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_22
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 327
+        width: 258
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a02ee807e9bf250800000000000000
+      internalID: 5979547136535169663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_23
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 327
+        width: 257
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52177ced18a83de0800000000000000
+      internalID: -1353146841550089634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_24
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 431
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11581e60a8d5ef1f0800000000000000
+      internalID: -1009266419082099439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_25
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 433
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b279c43227ca3480800000000000000
+      internalID: -8918597162325413191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_26
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 424
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4253cdf5729fce790800000000000000
+      internalID: -7499345331971410652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_27
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 410
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b563679b7e950c320800000000000000
+      internalID: 2576157838639773275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_28
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 435
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b609fc3ea76a38c90800000000000000
+      internalID: -7168703135105445781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_29
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 432
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17521158a2580ebb0800000000000000
+      internalID: -4908777176166226575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_30
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 437
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87eec680fccd0e5c0800000000000000
+      internalID: -4188104871696863624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_31
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 432
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc3baa49a5fc0140800000000000000
+      internalID: 4687391419636858045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_32
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 415
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db669733febb883d0800000000000000
+      internalID: -3204104498838935875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_33
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 428
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603dbaef6dfe3a840800000000000000
+      internalID: 5234290898609361670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_34
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 417
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e94f1b2610176220800000000000000
+      internalID: 2478967807289543144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_35
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 418
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbcadb572e8e3440800000000000000
+      internalID: 4917524142831094728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_36
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 424
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2d0fcff1e1bfbf0800000000000000
+      internalID: -289604628298804553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_37
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 418
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2916c6cbc352fe0800000000000000
+      internalID: -1214497744536628570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_38
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 391
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e6b98ad8b9bee40800000000000000
+      internalID: 5686809987206835724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_39
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 420
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918a4d7236fdfe6e0800000000000000
+      internalID: -1805979308589275111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_40
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 412
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea0f66c62d4d5f80800000000000000
+      internalID: -8116246124518503698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_41
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 412
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bc731978107b240800000000000000
+      internalID: 4807312809009859452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_42
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 409
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a5db75705bd1e20800000000000000
+      internalID: 3323011143210719872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_43
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 413
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48ed19b64b4c2440800000000000000
+      internalID: 4912384060679907407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_44
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 410
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b92f383a593e99a0800000000000000
+      internalID: -6224474575325943374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_45
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 415
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd1f287803b1ea90800000000000000
+      internalID: -7286345873151287868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_46
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 410
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d90298a3cd1f010800000000000000
+      internalID: 1220999117960944989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_47
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 399
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096ad76cb268ce070800000000000000
+      internalID: 8137026149323482768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_48
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 403
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc676ffb98a50620800000000000000
+      internalID: 2739781336283180214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_49
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 400
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcbd0ac82e9114a0800000000000000
+      internalID: -6624339678859510570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_50
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 405
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8884c3fd34ce8d760800000000000000
+      internalID: 7482990557128312968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_51
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb5c2c730ad73f80800000000000000
+      internalID: -8126787294063731730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_52
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 399
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993e8a7dab3e6b090800000000000000
+      internalID: -8018971694864997479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_53
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 380
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07c639b8b23d8bb0800000000000000
+      internalID: -4932230247938078962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_54
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 374
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6945cac883386ae0800000000000000
+      internalID: -1555937008646010516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_55
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 397
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2651237799e357090800000000000000
+      internalID: -8037449131122092702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_56
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 403
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b68507f0f8074120800000000000000
+      internalID: 2397895157627586230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_57
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 398
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92070393c3125dab0800000000000000
+      internalID: -4984040870074355671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_58
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 403
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2409e07a2606fd0800000000000000
+      internalID: -2350770535844003100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_59
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 394
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2074e3ce2bc09f0800000000000000
+      internalID: -500828730818100503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_60
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 363
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6a0d285da0f1c70800000000000000
+      internalID: 8943879297120118432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_61
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 380
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1f2c9038235d430800000000000000
+      internalID: 3807004598397497803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_62
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 397
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e74712cf2b7b6a0800000000000000
+      internalID: -6433476746712678809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_63
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 394
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209e6df6c9dedd190800000000000000
+      internalID: -7935925712209909502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_64
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 394
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fe2a84760286f10800000000000000
+      internalID: 2263094440726032267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_65
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 381
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4835380fb24a27cf0800000000000000
+      internalID: -255961720181009532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_66
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 386
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9491de3fd9af2e810800000000000000
+      internalID: 1793271157956090185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_67
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 382
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4b2967b1434eb30800000000000000
+      internalID: 4315631635485865201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_68
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 387
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f027355751c4980800000000000000
+      internalID: -8553437998628073625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_69
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 393
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9a2f55c486e7d30800000000000000
+      internalID: 4431093760447916448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_70
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 367
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf5952ca0a3250b0800000000000000
+      internalID: -5741462757059239999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_71
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 383
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d248474d9e05f1930800000000000000
+      internalID: 4116097549661930541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_72
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 387
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d23be71149468d0800000000000000
+      internalID: -2853993460985025139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_73
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 376
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aff9fa02c34f3520800000000000000
+      internalID: 2683938403622977441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_74
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 387
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8533e14b2bca1390800000000000000
+      internalID: -7846736014090226290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_75
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 382
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee46a55c1e0ed3e00800000000000000
+      internalID: 1026223550393640174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_76
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 387
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6f2331ec6858f20800000000000000
+      internalID: 3424291311328622335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_77
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 378
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b17f0cc344a2ee80800000000000000
+      internalID: -8150771764493848143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_78
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 368
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d03ef9284a015e0800000000000000
+      internalID: -1940870558461522673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_79
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 388
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6394cbbe5ebff6c60800000000000000
+      internalID: 7813740843432167734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_80
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 378
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b7a4e5f066ad430800000000000000
+      internalID: 3808468651087657740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_81
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 382
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143d947afb4b53a60800000000000000
+      internalID: 7653221877024412481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_82
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 387
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b929125b288b9a0800000000000000
+      internalID: -6217075571121022132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_83
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 374
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3910aed96a33cc40800000000000000
+      internalID: 5531328993722112314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_84
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 367
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccc6d0f0ac9d0520800000000000000
+      internalID: 2669962369149881536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_85
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 367
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331fc7b65939f01f0800000000000000
+      internalID: -1076479515955498701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_86
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 371
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7c5747f15062bd0800000000000000
+      internalID: -2655429297632327687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_87
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 364
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3565914033dbfe330800000000000000
+      internalID: 3742417842177922643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_88
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 380
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13260b4f608dfc690800000000000000
+      internalID: -7579602123454651855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_89
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 377
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fd2ed5aa0ff5cf0800000000000000
+      internalID: -261225638853943545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_90
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 373
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7525d9e256a50a430800000000000000
+      internalID: 3792130276866216535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_91
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 372
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f981d5c4b8160bd70800000000000000
+      internalID: 9056846101551585439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_92
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 358
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294cd67647b993160800000000000000
+      internalID: 7005801619605275794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_93
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 371
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d598ed4b78b3f6a0800000000000000
+      internalID: -6416582204345248295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_94
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 360
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576fb772434437300800000000000000
+      internalID: 248617395226932853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_95
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 367
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd573d97641d7af0800000000000000
+      internalID: -397138756886897157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_96
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 372
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a7122557567efd0800000000000000
+      internalID: -2312768329067955555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_97
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 339
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f64a1c88ab7a250800000000000000
+      internalID: 5955934128747867926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_98
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 341
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c77a2a75860e040800000000000000
+      internalID: 4674851138810903582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_99
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 332
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed18a1a0cc3ae7a00800000000000000
+      internalID: 756221884182987230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_100
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 318
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f0034120ae5ea70800000000000000
+      internalID: 8855741536943476545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_101
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 343
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9759cc46dd9a4e30800000000000000
+      internalID: 4488573522364946335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_102
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 340
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9458a9b56263cdb0800000000000000
+      internalID: -4772862991036558178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_103
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 345
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c2f64bffcc5e860800000000000000
+      internalID: 7558672948227157087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_104
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 340
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0712d87bd1c71ac0800000000000000
+      internalID: -3884423005214730483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_105
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 323
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8789a1d723f126120800000000000000
+      internalID: 2405519452676987000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_106
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 336
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d98a73f800e1b30800000000000000
+      internalID: 4259842912653188490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_107
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 325
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ff50ace0c3714b0800000000000000
+      internalID: -5469837188201578658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_108
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 326
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0ecbf89aa5eef60800000000000000
+      internalID: 8065483666974630054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_109
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 332
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cb4a9cddb587e90800000000000000
+      internalID: -7027766210382742419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_110
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 326
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841f8a9598bee6420800000000000000
+      internalID: 2625294607950868808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_111
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 299
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79e15c602db37ab0800000000000000
+      internalID: -5011454013379319429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_112
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 328
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2360a532b8a80ae00800000000000000
+      internalID: 1053994643002885682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_113
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 320
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ee63fe7faf411a0800000000000000
+      internalID: -6839565991291720157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_114
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 320
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624360da29f9fe070800000000000000
+      internalID: 8137898503998682150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_115
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 317
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddced4e4f2646d00800000000000000
+      internalID: 965005024115477971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_116
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 321
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd65b494da6e60e10800000000000000
+      internalID: 2163670302931506907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_117
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 318
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edb35ccd84bcc9a0800000000000000
+      internalID: -6211391264939328031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_118
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 323
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a5c7a12b5654a50800000000000000
+      internalID: 6504717052429490709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_119
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 318
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c37e0b13f1931a0800000000000000
+      internalID: -6829393061648843651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_120
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 307
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704288c3502b9bb20800000000000000
+      internalID: 3150745149882508295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_121
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 311
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3d1bc13470d8420800000000000000
+      internalID: 2633769341907227562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_122
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 308
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f7ad84724154260800000000000000
+      internalID: 7081088148068532009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_123
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 313
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7dbdfc584c53b40800000000000000
+      internalID: 5419453805607245809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_124
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 308
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e69580a752996000800000000000000
+      internalID: 29715777607538409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_125
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 307
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c0cec3e3994f4b0800000000000000
+      internalID: -5407528759975998407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_126
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 288
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4bd3450f5d5a0d0800000000000000
+      internalID: -3412085914481085242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_127
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 282
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e90dc4f7f7c4bb90800000000000000
+      internalID: -7226931634244875807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_128
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 305
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184f450454aad28b0800000000000000
+      internalID: -5175293182370057087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_129
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 311
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24240d706aef55f0800000000000000
+      internalID: -765635711494511574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_130
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 306
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa711663664754050800000000000000
+      internalID: 5784157278775089066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_131
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 311
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6e77aacc8eb5e20800000000000000
+      internalID: 3340519514356311765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_132
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 302
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2a2f772f680d3b0800000000000000
+      internalID: -5489739569812036905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_133
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 271
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce11a3ce47e1356f0800000000000000
+      internalID: -697180029784026644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_134
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 288
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae08f7ce0a1d11600800000000000000
+      internalID: 437361127924400362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_135
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3109bb14cffa7b80800000000000000
+      internalID: -8396117337535086274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_136
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 302
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60b21c51dd36f520800000000000000
+      internalID: 2735441793076342895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_137
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 302
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e29b249deb2c2040800000000000000
+      internalID: 4624119216795783904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_138
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 289
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18cbcc1264b3fd40800000000000000
+      internalID: 5617031493744052254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_139
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 294
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec256db4319cd1f0800000000000000
+      internalID: -1018779759990723360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_140
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 290
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998d4eff22f0c0620800000000000000
+      internalID: 2741582916158281881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_141
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 295
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8a836c4ce7ce4c0800000000000000
+      internalID: -4256888164167669560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_142
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 301
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdac52e9b351c7dd0800000000000000
+      internalID: -2487089548414825764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_143
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 275
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f5b08c4dc260dd0800000000000000
+      internalID: -2520277649066336508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_144
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 291
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c762bd33af2e410800000000000000
+      internalID: 1505040326122175643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_145
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 295
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5221208fe6d4920800000000000000
+      internalID: 2976156940227454458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_146
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 284
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0e58d370ac38a80800000000000000
+      internalID: -8465700742080634695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_147
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 295
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be6a2155f396e520800000000000000
+      internalID: 2731032905884790451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_148
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 290
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14100d5d6b644a470800000000000000
+      internalID: 8404920555665359169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_149
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 295
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f65af71d415d4e0800000000000000
+      internalID: -1957635573000343680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_150
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 286
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5094baa9737abe760800000000000000
+      internalID: 7488262662693538053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_151
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 276
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae564b12f677fd80800000000000000
+      internalID: -8216968212902420823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_152
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 296
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ed98cf766a74e10800000000000000
+      internalID: 2181895510033030800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_153
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 286
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4b9e081d3e9c290800000000000000
+      internalID: -7869508384902761246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_154
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 290
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d32b73db1ec5500800000000000000
+      internalID: 386431870846516596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_155
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 295
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194ffef84df235a80800000000000000
+      internalID: -8479381083414072175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_156
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 282
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9b11f6225be37b0800000000000000
+      internalID: -5242553756715730435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_157
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 275
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1833b3acb6ffca000800000000000000
+      internalID: 48694534413693825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_158
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 275
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e734c11be3fee2f0800000000000000
+      internalID: -941547081132918816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_159
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 279
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48658f475b3a95a0800000000000000
+      internalID: -6513828664855664564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_160
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 272
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1675a731bb2b2f0800000000000000
+      internalID: -958498078345174556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_161
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 288
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2d5433fc922ba70800000000000000
+      internalID: 8841174988376888025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_162
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 285
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281caf7f934563180800000000000000
+      internalID: -9136022186124197502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_163
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 281
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791382a563e9f8dd0800000000000000
+      internalID: -2481590913379847785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_164
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 280
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc4da01fdfbf7190800000000000000
+      internalID: -7962434651389342470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_165
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 266
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c5267014a9c3010800000000000000
+      internalID: 1169979607296924751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_166
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 279
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85c84ee40707d1d0800000000000000
+      internalID: -3326182082030811763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_167
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 268
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380a4608e4d3dca10800000000000000
+      internalID: 1931267222582632579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_168
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 275
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c21817d72bbaa030800000000000000
+      internalID: 3506821039648150216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_169
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14823c7fe3197d290800000000000000
+      internalID: -7865658524548519871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_170
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 221
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79197913a85d59270800000000000000
+      internalID: 8256740281367892375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_171
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 218
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a7b4ed924f067f0800000000000000
+      internalID: -621228287916803434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_172
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 223
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc25db7f51ef3fc0800000000000000
+      internalID: -3512841384109986573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_173
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 217
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f579abb4d4307340800000000000000
+      internalID: 4859442086218921460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_174
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 220
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc62d3398fdb0810800000000000000
+      internalID: 1732724262027029703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_175
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 216
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d97d30e9d6dd04d0800000000000000
+      internalID: -3166638731713218089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_176
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 228
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2ae9f2b49418160800000000000000
+      internalID: 7025977480944984739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_177
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 224
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5003b9ca22249fe30800000000000000
+      internalID: 4537730816244658181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_178
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 212
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8d75461b0153ec0800000000000000
+      internalID: -3587943174051997441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_179
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 204
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4225d75ed04e760800000000000000
+      internalID: 7486123759897814254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_180
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 206
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15988ebb3fe1f8cb0800000000000000
+      internalID: -4859631440731010735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_181
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 190
+        width: 86
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69946113960374a0800000000000000
+      internalID: -6596921800445879957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_182
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 206
+        width: 59
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc99a05e68379cc0800000000000000
+      internalID: -3704430122038092578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_183
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 114
+        width: 11
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e4426c9d320f290800000000000000
+      internalID: -7858741931522371990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_184
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 217
+        width: 12
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56cfd95c6fbed2b0800000000000000
+      internalID: -5557794418043402661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_185
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 216
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c914b47b740f49e0800000000000000
+      internalID: -1635083211426752055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_186
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 218
+        width: 108
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4579010bfc782d530800000000000000
+      internalID: 3878311555201275732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_187
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 132
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38edc64705f4b4d40800000000000000
+      internalID: 5569632571143020163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_188
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 132
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f619ad431cbc57e90800000000000000
+      internalID: -7028487612765925009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_189
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 213
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e434702b9814df80800000000000000
+      internalID: -8082808376679713560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_190
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 204
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029974e03c8e9e4e0800000000000000
+      internalID: -1951773039032559328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_191
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 206
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fb157ae38da0a80800000000000000
+      internalID: -8499743583101665433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_192
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 206
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad28293e25d86240800000000000000
+      internalID: 4785308998585298339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_193
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 201
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92df5cf44519b550800000000000000
+      internalID: 6176991749951443610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_194
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 209
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7324fef89ea829bb0800000000000000
+      internalID: -4930725906270436809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_195
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 211
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6764056a2c55d9f10800000000000000
+      internalID: 2278071281021634166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_196
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 212
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24d4070e25c8a5f0800000000000000
+      internalID: -745128936852892630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_197
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 206
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412448b2ea04723d0800000000000000
+      internalID: -3231543090816466412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_198
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 207
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75ce37385347eb30800000000000000
+      internalID: 4316492814020953471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_199
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 213
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773f05c7994ebda40800000000000000
+      internalID: 5394156326573110135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_200
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 214
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161ed190290bc49f0800000000000000
+      internalID: -482816918770818719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_201
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 205
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90f06bf8bbc47830800000000000000
+      internalID: 4068100358774255770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_202
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 215
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71427c40171586d20800000000000000
+      internalID: 3271954675137979415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_203
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 206
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebf4d39035ec4f30800000000000000
+      internalID: 4561272519420869612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_204
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 215
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c09c20ac281041b0800000000000000
+      internalID: -5674508950541922107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_205
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 210
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9074d9e99799a43a0800000000000000
+      internalID: -6680358349619509495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_206
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 197
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb317bce49633da0800000000000000
+      internalID: -5966309294194213959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_207
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 205
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c281336e1973090800000000000000
+      internalID: -8054808990643114850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_208
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 196
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9de10ebdfe7e96b0800000000000000
+      internalID: -5287649284206760545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_209
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 197
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4416a8895ea5ce390800000000000000
+      internalID: -7787749713477213884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_210
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 203
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67ef91286d1c8a90800000000000000
+      internalID: -7310435762051225745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_211
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 193
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a947c443031843b0800000000000000
+      internalID: -5528147637837543008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_212
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 188
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce539b7b83169a030800000000000000
+      internalID: 3506440681113073132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_213
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 167
+        width: 166
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fabc3fa280b6380800000000000000
+      internalID: -8977072451661091072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_214
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 124
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce88c20f0ed1a6d0800000000000000
+      internalID: -2980857322289983802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_215
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 124
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a1b5b9a4b1ce8c0800000000000000
+      internalID: -3968767164372280764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_216
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 125
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d0914c3b16c3050800000000000000
+      internalID: 5781603446353890625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_217
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 146
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81429c6a11a7ee370800000000000000
+      internalID: 8353748575050081304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_218
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 127
+        width: 192
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e54986a83257cbd0800000000000000
+      internalID: -2610027055772252700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_219
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 114
+        width: 92
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc18aa2a8770c590800000000000000
+      internalID: -7655987931224990517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_220
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 127
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b900eb2319f0e59a0800000000000000
+      internalID: -6242534917192941413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_221
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9420f01bf5b0f9ba0800000000000000
+      internalID: -6080128466306530743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_222
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9718969211bbb40800000000000000
+      internalID: 5456974243050912194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_223
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 130
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f53553222bd09b0800000000000000
+      internalID: -5112234142002356459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_224
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 19
+        width: 162
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade639602a7ec89e0800000000000000
+      internalID: -1617663483051807014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_225
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 27
+        width: 101
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f551586f15dabc50800000000000000
+      internalID: 6681887328028415480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_226
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 66
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1463406e48d43f10800000000000000
+      internalID: 2248659945098798111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_227
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 35
+        width: 71
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fc4e353146a5290800000000000000
+      internalID: -7900892562093453558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_228
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 61
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0971ed5416d9b9350800000000000000
+      internalID: 6024581967647741840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_229
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 60
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8a8d61405365fb0800000000000000
+      internalID: -4659478472788760353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_230
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 61
+        width: 9
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd2d83b1bd0bf3e0800000000000000
+      internalID: -2019004951072789063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_231
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 43
+        width: 11
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ece6b5e1366a870800000000000000
+      internalID: 8693745112719478424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_232
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 43
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd58f42f2a571e80800000000000000
+      internalID: -8207992637329220137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_233
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 44
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a763d6dd12d7d9a10800000000000000
+      internalID: 1917826600732014202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_234
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 44
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba45135790ba490800000000000000
+      internalID: -7734077536135238766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_235
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 43
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b6ca88f889467c0800000000000000
+      internalID: -4078967620250080405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Roads_236
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 12
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd40dba742c4bea0800000000000000
+      internalID: -5857843602221150788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Roads_0: -1396483287286313306
+      Roads_1: -2656324371522367893
+      Roads_10: 2099455033358561672
+      Roads_100: 8855741536943476545
+      Roads_101: 4488573522364946335
+      Roads_102: -4772862991036558178
+      Roads_103: 7558672948227157087
+      Roads_104: -3884423005214730483
+      Roads_105: 2405519452676987000
+      Roads_106: 4259842912653188490
+      Roads_107: -5469837188201578658
+      Roads_108: 8065483666974630054
+      Roads_109: -7027766210382742419
+      Roads_11: -5645821627479344306
+      Roads_110: 2625294607950868808
+      Roads_111: -5011454013379319429
+      Roads_112: 1053994643002885682
+      Roads_113: -6839565991291720157
+      Roads_114: 8137898503998682150
+      Roads_115: 965005024115477971
+      Roads_116: 2163670302931506907
+      Roads_117: -6211391264939328031
+      Roads_118: 6504717052429490709
+      Roads_119: -6829393061648843651
+      Roads_12: -6695753460610039031
+      Roads_120: 3150745149882508295
+      Roads_121: 2633769341907227562
+      Roads_122: 7081088148068532009
+      Roads_123: 5419453805607245809
+      Roads_124: 29715777607538409
+      Roads_125: -5407528759975998407
+      Roads_126: -3412085914481085242
+      Roads_127: -7226931634244875807
+      Roads_128: -5175293182370057087
+      Roads_129: -765635711494511574
+      Roads_13: -8537098635269674396
+      Roads_130: 5784157278775089066
+      Roads_131: 3340519514356311765
+      Roads_132: -5489739569812036905
+      Roads_133: -697180029784026644
+      Roads_134: 437361127924400362
+      Roads_135: -8396117337535086274
+      Roads_136: 2735441793076342895
+      Roads_137: 4624119216795783904
+      Roads_138: 5617031493744052254
+      Roads_139: -1018779759990723360
+      Roads_14: -6636152960094880243
+      Roads_140: 2741582916158281881
+      Roads_141: -4256888164167669560
+      Roads_142: -2487089548414825764
+      Roads_143: -2520277649066336508
+      Roads_144: 1505040326122175643
+      Roads_145: 2976156940227454458
+      Roads_146: -8465700742080634695
+      Roads_147: 2731032905884790451
+      Roads_148: 8404920555665359169
+      Roads_149: -1957635573000343680
+      Roads_15: 705243467752562521
+      Roads_150: 7488262662693538053
+      Roads_151: -8216968212902420823
+      Roads_152: 2181895510033030800
+      Roads_153: -7869508384902761246
+      Roads_154: 386431870846516596
+      Roads_155: -8479381083414072175
+      Roads_156: -5242553756715730435
+      Roads_157: 48694534413693825
+      Roads_158: -941547081132918816
+      Roads_159: -6513828664855664564
+      Roads_16: 4275030550697570296
+      Roads_160: -958498078345174556
+      Roads_161: 8841174988376888025
+      Roads_162: -9136022186124197502
+      Roads_163: -2481590913379847785
+      Roads_164: -7962434651389342470
+      Roads_165: 1169979607296924751
+      Roads_166: -3326182082030811763
+      Roads_167: 1931267222582632579
+      Roads_168: 3506821039648150216
+      Roads_169: -7865658524548519871
+      Roads_17: -2513342393984808311
+      Roads_170: 8256740281367892375
+      Roads_171: -621228287916803434
+      Roads_172: -3512841384109986573
+      Roads_173: 4859442086218921460
+      Roads_174: 1732724262027029703
+      Roads_175: -3166638731713218089
+      Roads_176: 7025977480944984739
+      Roads_177: 4537730816244658181
+      Roads_178: -3587943174051997441
+      Roads_179: 7486123759897814254
+      Roads_18: -900554143196289684
+      Roads_180: -4859631440731010735
+      Roads_181: -6596921800445879957
+      Roads_182: -3704430122038092578
+      Roads_183: -7858741931522371990
+      Roads_184: -5557794418043402661
+      Roads_185: -1635083211426752055
+      Roads_186: 3878311555201275732
+      Roads_187: 5569632571143020163
+      Roads_188: -7028487612765925009
+      Roads_189: -8082808376679713560
+      Roads_19: -9037648621225469208
+      Roads_190: -1951773039032559328
+      Roads_191: -8499743583101665433
+      Roads_192: 4785308998585298339
+      Roads_193: 6176991749951443610
+      Roads_194: -4930725906270436809
+      Roads_195: 2278071281021634166
+      Roads_196: -745128936852892630
+      Roads_197: -3231543090816466412
+      Roads_198: 4316492814020953471
+      Roads_199: 5394156326573110135
+      Roads_2: 4369560171034777531
+      Roads_20: -18142558373018682
+      Roads_200: -482816918770818719
+      Roads_201: 4068100358774255770
+      Roads_202: 3271954675137979415
+      Roads_203: 4561272519420869612
+      Roads_204: -5674508950541922107
+      Roads_205: -6680358349619509495
+      Roads_206: -5966309294194213959
+      Roads_207: -8054808990643114850
+      Roads_208: -5287649284206760545
+      Roads_209: -7787749713477213884
+      Roads_21: 7363905862352832467
+      Roads_210: -7310435762051225745
+      Roads_211: -5528147637837543008
+      Roads_212: 3506440681113073132
+      Roads_213: -8977072451661091072
+      Roads_214: -2980857322289983802
+      Roads_215: -3968767164372280764
+      Roads_216: 5781603446353890625
+      Roads_217: 8353748575050081304
+      Roads_218: -2610027055772252700
+      Roads_219: -7655987931224990517
+      Roads_22: 5979547136535169663
+      Roads_220: -6242534917192941413
+      Roads_221: -6080128466306530743
+      Roads_222: 5456974243050912194
+      Roads_223: -5112234142002356459
+      Roads_224: -1617663483051807014
+      Roads_225: 6681887328028415480
+      Roads_226: 2248659945098798111
+      Roads_227: -7900892562093453558
+      Roads_228: 6024581967647741840
+      Roads_229: -4659478472788760353
+      Roads_23: -1353146841550089634
+      Roads_230: -2019004951072789063
+      Roads_231: 8693745112719478424
+      Roads_232: -8207992637329220137
+      Roads_233: 1917826600732014202
+      Roads_234: -7734077536135238766
+      Roads_235: -4078967620250080405
+      Roads_236: -5857843602221150788
+      Roads_24: -1009266419082099439
+      Roads_25: -8918597162325413191
+      Roads_26: -7499345331971410652
+      Roads_27: 2576157838639773275
+      Roads_28: -7168703135105445781
+      Roads_29: -4908777176166226575
+      Roads_3: 1783640835874756645
+      Roads_30: -4188104871696863624
+      Roads_31: 4687391419636858045
+      Roads_32: -3204104498838935875
+      Roads_33: 5234290898609361670
+      Roads_34: 2478967807289543144
+      Roads_35: 4917524142831094728
+      Roads_36: -289604628298804553
+      Roads_37: -1214497744536628570
+      Roads_38: 5686809987206835724
+      Roads_39: -1805979308589275111
+      Roads_4: 7562056680135774178
+      Roads_40: -8116246124518503698
+      Roads_41: 4807312809009859452
+      Roads_42: 3323011143210719872
+      Roads_43: 4912384060679907407
+      Roads_44: -6224474575325943374
+      Roads_45: -7286345873151287868
+      Roads_46: 1220999117960944989
+      Roads_47: 8137026149323482768
+      Roads_48: 2739781336283180214
+      Roads_49: -6624339678859510570
+      Roads_5: -2056183421091898765
+      Roads_50: 7482990557128312968
+      Roads_51: -8126787294063731730
+      Roads_52: -8018971694864997479
+      Roads_53: -4932230247938078962
+      Roads_54: -1555937008646010516
+      Roads_55: -8037449131122092702
+      Roads_56: 2397895157627586230
+      Roads_57: -4984040870074355671
+      Roads_58: -2350770535844003100
+      Roads_59: -500828730818100503
+      Roads_6: -2629896889185678554
+      Roads_60: 8943879297120118432
+      Roads_61: 3807004598397497803
+      Roads_62: -6433476746712678809
+      Roads_63: -7935925712209909502
+      Roads_64: 2263094440726032267
+      Roads_65: -255961720181009532
+      Roads_66: 1793271157956090185
+      Roads_67: 4315631635485865201
+      Roads_68: -8553437998628073625
+      Roads_69: 4431093760447916448
+      Roads_7: -7765856634330323922
+      Roads_70: -5741462757059239999
+      Roads_71: 4116097549661930541
+      Roads_72: -2853993460985025139
+      Roads_73: 2683938403622977441
+      Roads_74: -7846736014090226290
+      Roads_75: 1026223550393640174
+      Roads_76: 3424291311328622335
+      Roads_77: -8150771764493848143
+      Roads_78: -1940870558461522673
+      Roads_79: 7813740843432167734
+      Roads_8: 5543096550932034755
+      Roads_80: 3808468651087657740
+      Roads_81: 7653221877024412481
+      Roads_82: -6217075571121022132
+      Roads_83: 5531328993722112314
+      Roads_84: 2669962369149881536
+      Roads_85: -1076479515955498701
+      Roads_86: -2655429297632327687
+      Roads_87: 3742417842177922643
+      Roads_88: -7579602123454651855
+      Roads_89: -261225638853943545
+      Roads_9: 2845323023125515899
+      Roads_90: 3792130276866216535
+      Roads_91: 9056846101551585439
+      Roads_92: 7005801619605275794
+      Roads_93: -6416582204345248295
+      Roads_94: 248617395226932853
+      Roads_95: -397138756886897157
+      Roads_96: -2312768329067955555
+      Roads_97: 5955934128747867926
+      Roads_98: 4674851138810903582
+      Roads_99: 756221884182987230
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

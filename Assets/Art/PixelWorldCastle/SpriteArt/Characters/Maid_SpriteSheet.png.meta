@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 7196c76a6e5a5673d8bd653a04db3f2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -182572125491730585
+    second: Maid_SpriteSheet_0
+  - first:
+      213: -3047437798821619990
+    second: Maid_SpriteSheet_1
+  - first:
+      213: -5631905709763081652
+    second: Maid_SpriteSheet_2
+  - first:
+      213: 1862870772569783461
+    second: Maid_SpriteSheet_3
+  - first:
+      213: 2563437272380303281
+    second: Maid_SpriteSheet_4
+  - first:
+      213: -4233813051699957490
+    second: Maid_SpriteSheet_5
+  - first:
+      213: -5669305494532474757
+    second: Maid_SpriteSheet_6
+  - first:
+      213: -4765753365111928890
+    second: Maid_SpriteSheet_7
+  - first:
+      213: 4192221525357542511
+    second: Maid_SpriteSheet_8
+  - first:
+      213: -5659727036960138849
+    second: Maid_SpriteSheet_9
+  - first:
+      213: -4043281632201868610
+    second: Maid_SpriteSheet_10
+  - first:
+      213: 9210416077888886066
+    second: Maid_SpriteSheet_11
+  - first:
+      213: -1555056476544536492
+    second: Maid_SpriteSheet_12
+  - first:
+      213: 7929848172512819274
+    second: Maid_SpriteSheet_13
+  - first:
+      213: 7423389599855250541
+    second: Maid_SpriteSheet_14
+  - first:
+      213: 2728928148583367071
+    second: Maid_SpriteSheet_15
+  - first:
+      213: 9076473179599299096
+    second: Maid_SpriteSheet_16
+  - first:
+      213: 6208763234690638369
+    second: Maid_SpriteSheet_17
+  - first:
+      213: -2342296295832878763
+    second: Maid_SpriteSheet_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 268
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7676d228e9f577df0800000000000000
+      internalID: -182572125491730585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 268
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6932ec77355b5d0800000000000000
+      internalID: -3047437798821619990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 197
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ac319989377d1b0800000000000000
+      internalID: -5631905709763081652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 198
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acba75091f3ad910800000000000000
+      internalID: 1862870772569783461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 198
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b769381e98239320800000000000000
+      internalID: 2563437272380303281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 198
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01f20016797e35c0800000000000000
+      internalID: -4233813051699957490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 198
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78b833a0b49251b0800000000000000
+      internalID: -5669305494532474757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 202
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c781618094acddb0800000000000000
+      internalID: -4765753365111928890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 134
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cbea61443cd2a30800000000000000
+      internalID: 4192221525357542511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 134
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9911541f3c9471b0800000000000000
+      internalID: -5659727036960138849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 133
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebafeb917c063e7c0800000000000000
+      internalID: -4043281632201868610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 133
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2351d1cbf98f1df70800000000000000
+      internalID: 9210416077888886066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 133
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45074e5af545b6ae0800000000000000
+      internalID: -1555056476544536492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 76
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48386516ea7c0e60800000000000000
+      internalID: 7929848172512819274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 76
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c83b0a28d250760800000000000000
+      internalID: 7423389599855250541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 76
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9140e151b91fd520800000000000000
+      internalID: 2728928148583367071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 12
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8126063844c16fd70800000000000000
+      internalID: 9076473179599299096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 12
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122ad3a3445f92650800000000000000
+      internalID: 6208763234690638369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maid_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5510b20dded7e7fd0800000000000000
+      internalID: -2342296295832878763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maid_SpriteSheet_0: -182572125491730585
+      Maid_SpriteSheet_1: -3047437798821619990
+      Maid_SpriteSheet_10: -4043281632201868610
+      Maid_SpriteSheet_11: 9210416077888886066
+      Maid_SpriteSheet_12: -1555056476544536492
+      Maid_SpriteSheet_13: 7929848172512819274
+      Maid_SpriteSheet_14: 7423389599855250541
+      Maid_SpriteSheet_15: 2728928148583367071
+      Maid_SpriteSheet_16: 9076473179599299096
+      Maid_SpriteSheet_17: 6208763234690638369
+      Maid_SpriteSheet_18: -2342296295832878763
+      Maid_SpriteSheet_2: -5631905709763081652
+      Maid_SpriteSheet_3: 1862870772569783461
+      Maid_SpriteSheet_4: 2563437272380303281
+      Maid_SpriteSheet_5: -4233813051699957490
+      Maid_SpriteSheet_6: -5669305494532474757
+      Maid_SpriteSheet_7: -4765753365111928890
+      Maid_SpriteSheet_8: 4192221525357542511
+      Maid_SpriteSheet_9: -5659727036960138849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

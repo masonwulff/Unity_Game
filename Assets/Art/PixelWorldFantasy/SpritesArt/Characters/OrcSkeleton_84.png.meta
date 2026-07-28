@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 5fb1c4a49ca4ccc7ba643ff5cdbc3129
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9033927605085885574
+    second: OrcSkeleton_84_0
+  - first:
+      213: 824144504834206118
+    second: OrcSkeleton_84_1
+  - first:
+      213: -1159475935970786028
+    second: OrcSkeleton_84_2
+  - first:
+      213: -3043245245768811966
+    second: OrcSkeleton_84_3
+  - first:
+      213: 9115365073287114670
+    second: OrcSkeleton_84_4
+  - first:
+      213: -5312007843412592471
+    second: OrcSkeleton_84_5
+  - first:
+      213: 8816214881907996977
+    second: OrcSkeleton_84_6
+  - first:
+      213: 3766026782392656173
+    second: OrcSkeleton_84_7
+  - first:
+      213: -6087700620198101567
+    second: OrcSkeleton_84_8
+  - first:
+      213: 5170741944463654462
+    second: OrcSkeleton_84_9
+  - first:
+      213: -7964833917400189296
+    second: OrcSkeleton_84_10
+  - first:
+      213: 2654880050183574904
+    second: OrcSkeleton_84_11
+  - first:
+      213: -1102699275629966988
+    second: OrcSkeleton_84_12
+  - first:
+      213: 8776751543356702041
+    second: OrcSkeleton_84_13
+  - first:
+      213: 7764458963146636973
+    second: OrcSkeleton_84_14
+  - first:
+      213: 4219677397495522680
+    second: OrcSkeleton_84_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OrcSkeleton_84_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 259
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ba24cf4ba01a280800000000000000
+      internalID: -9033927605085885574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 259
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9ab368f03ff6b00800000000000000
+      internalID: 824144504834206118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 259
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41509d687c6b8efe0800000000000000
+      internalID: -1159475935970786028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_3
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 259
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24abd81a29834c5d0800000000000000
+      internalID: -3043245245768811966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 178
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafe7472d38408e70800000000000000
+      internalID: 9115365073287114670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_5
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 178
+        width: 50
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8bd49b205f746b0800000000000000
+      internalID: -5312007843412592471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 178
+        width: 47
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13973ab89bc795a70800000000000000
+      internalID: 8816214881907996977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_7
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 178
+        width: 45
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d212f13c76d934430800000000000000
+      internalID: 3766026782392656173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 94
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cdba2a3a84248ba0800000000000000
+      internalID: -6087700620198101567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_9
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 94
+        width: 51
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ef7f8176a22c740800000000000000
+      internalID: 5170741944463654462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_10
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 94
+        width: 49
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096f06a60c9377190800000000000000
+      internalID: -7964833917400189296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_11
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 94
+        width: 59
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8759678e65708d420800000000000000
+      internalID: 2654880050183574904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_12
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 10
+        width: 49
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479cef5e9dc62b0f0800000000000000
+      internalID: -1102699275629966988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 9
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d33a707094dc970800000000000000
+      internalID: 8776751543356702041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_14
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 7
+        width: 63
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daef3730a46e0cb60800000000000000
+      internalID: 7764458963146636973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OrcSkeleton_84_15
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 7
+        width: 63
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87527787c3e4f8a30800000000000000
+      internalID: 4219677397495522680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OrcSkeleton_84_0: -9033927605085885574
+      OrcSkeleton_84_1: 824144504834206118
+      OrcSkeleton_84_10: -7964833917400189296
+      OrcSkeleton_84_11: 2654880050183574904
+      OrcSkeleton_84_12: -1102699275629966988
+      OrcSkeleton_84_13: 8776751543356702041
+      OrcSkeleton_84_14: 7764458963146636973
+      OrcSkeleton_84_15: 4219677397495522680
+      OrcSkeleton_84_2: -1159475935970786028
+      OrcSkeleton_84_3: -3043245245768811966
+      OrcSkeleton_84_4: 9115365073287114670
+      OrcSkeleton_84_5: -5312007843412592471
+      OrcSkeleton_84_6: 8816214881907996977
+      OrcSkeleton_84_7: 3766026782392656173
+      OrcSkeleton_84_8: -6087700620198101567
+      OrcSkeleton_84_9: 5170741944463654462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

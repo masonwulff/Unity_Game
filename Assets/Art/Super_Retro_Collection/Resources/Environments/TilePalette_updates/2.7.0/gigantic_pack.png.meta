@@ -1,0 +1,1833 @@
+fileFormatVersion: 2
+guid: f8412bc994818c595957a54be8ce17a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7555129511253035913
+    second: gigantic_pack_0
+  - first:
+      213: -1780695676350217593
+    second: gigantic_pack_1
+  - first:
+      213: 6829972427216859954
+    second: gigantic_pack_2
+  - first:
+      213: 282618268055191034
+    second: gigantic_pack_3
+  - first:
+      213: -1634120617819040132
+    second: gigantic_pack_4
+  - first:
+      213: 8434665291664963339
+    second: gigantic_pack_5
+  - first:
+      213: 6874428786668478454
+    second: gigantic_pack_6
+  - first:
+      213: 4947976615440129936
+    second: gigantic_pack_7
+  - first:
+      213: -5589055396361128111
+    second: gigantic_pack_8
+  - first:
+      213: -7657553026875258494
+    second: gigantic_pack_9
+  - first:
+      213: 7386080817506263674
+    second: gigantic_pack_10
+  - first:
+      213: -2356724697111157562
+    second: gigantic_pack_11
+  - first:
+      213: -2828415590902205782
+    second: gigantic_pack_12
+  - first:
+      213: 2181121297544513776
+    second: gigantic_pack_13
+  - first:
+      213: 1475151141141055044
+    second: gigantic_pack_14
+  - first:
+      213: -3437198287536540351
+    second: gigantic_pack_15
+  - first:
+      213: 1417080363722189330
+    second: gigantic_pack_16
+  - first:
+      213: 2708760468283101460
+    second: gigantic_pack_17
+  - first:
+      213: -6109878172672811077
+    second: gigantic_pack_18
+  - first:
+      213: 3544570298703952249
+    second: gigantic_pack_19
+  - first:
+      213: 27220312402312020
+    second: gigantic_pack_20
+  - first:
+      213: 62643724211540067
+    second: gigantic_pack_21
+  - first:
+      213: 8399077655530427793
+    second: gigantic_pack_22
+  - first:
+      213: 8489425132733141549
+    second: gigantic_pack_23
+  - first:
+      213: -6315582957404478501
+    second: gigantic_pack_24
+  - first:
+      213: 3487894398084911784
+    second: gigantic_pack_25
+  - first:
+      213: 2242158988553443247
+    second: gigantic_pack_26
+  - first:
+      213: 4681982609540816593
+    second: gigantic_pack_27
+  - first:
+      213: -4920062963219415249
+    second: gigantic_pack_28
+  - first:
+      213: 3810230995472402352
+    second: gigantic_pack_29
+  - first:
+      213: 7829229913738305384
+    second: gigantic_pack_30
+  - first:
+      213: 1202048546138843937
+    second: gigantic_pack_31
+  - first:
+      213: 3622537270987609849
+    second: gigantic_pack_32
+  - first:
+      213: 9125287180385169626
+    second: gigantic_pack_33
+  - first:
+      213: 3935225794386186692
+    second: gigantic_pack_34
+  - first:
+      213: -4293214897263612817
+    second: gigantic_pack_35
+  - first:
+      213: 1295177986588530002
+    second: gigantic_pack_36
+  - first:
+      213: -7473225203828008270
+    second: gigantic_pack_37
+  - first:
+      213: -181979541635021348
+    second: gigantic_pack_38
+  - first:
+      213: 532730571290704371
+    second: gigantic_pack_39
+  - first:
+      213: -5681175516368577564
+    second: gigantic_pack_40
+  - first:
+      213: -7640810597024846316
+    second: gigantic_pack_41
+  - first:
+      213: -3874132992104939745
+    second: gigantic_pack_42
+  - first:
+      213: 2823307426925006306
+    second: gigantic_pack_43
+  - first:
+      213: -8646924761398705385
+    second: gigantic_pack_44
+  - first:
+      213: 8262633370887363003
+    second: gigantic_pack_45
+  - first:
+      213: -8585128001190741346
+    second: gigantic_pack_46
+  - first:
+      213: 1588843855128836519
+    second: gigantic_pack_47
+  - first:
+      213: 1307663380983368197
+    second: gigantic_pack_48
+  - first:
+      213: 6995863540060084931
+    second: gigantic_pack_49
+  - first:
+      213: -3145308445421500733
+    second: gigantic_pack_50
+  - first:
+      213: 1546409218756634072
+    second: gigantic_pack_51
+  - first:
+      213: 4606140133663295808
+    second: gigantic_pack_52
+  - first:
+      213: -5865349737826353089
+    second: gigantic_pack_53
+  - first:
+      213: 2100002463887520727
+    second: gigantic_pack_54
+  - first:
+      213: 8660940350576718689
+    second: gigantic_pack_55
+  - first:
+      213: -7389151946518385607
+    second: gigantic_pack_56
+  - first:
+      213: -6272060999557203023
+    second: gigantic_pack_57
+  - first:
+      213: 5280193945251863559
+    second: gigantic_pack_58
+  - first:
+      213: 9001776568750713699
+    second: gigantic_pack_59
+  - first:
+      213: 2603251258713837553
+    second: gigantic_pack_60
+  - first:
+      213: 423045641401853871
+    second: gigantic_pack_61
+  - first:
+      213: 7607491723302675321
+    second: gigantic_pack_62
+  - first:
+      213: -65435533647771385
+    second: gigantic_pack_63
+  - first:
+      213: 1947709045089718318
+    second: gigantic_pack_64
+  - first:
+      213: -3393149504646399874
+    second: gigantic_pack_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gigantic_pack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77431b10db9c62790800000000000000
+      internalID: -7555129511253035913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_1
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 175
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782421687b2b947e0800000000000000
+      internalID: -1780695676350217593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 193
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23339fd5cbfe8ce50800000000000000
+      internalID: 6829972427216859954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_3
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 199
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd377241df0ce300800000000000000
+      internalID: 282618268055191034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 210
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7611ceb4ff6259e0800000000000000
+      internalID: -1634120617819040132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_5
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 212
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07b10dd463fd0570800000000000000
+      internalID: 8434665291664963339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 81
+        width: 162
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff18172f80e66f50800000000000000
+      internalID: 6874428786668478454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_7
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 192
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f9f38248ebaa440800000000000000
+      internalID: 4947976615440129936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 164
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1573ae5aabfaf62b0800000000000000
+      internalID: -5589055396361128111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_9
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 159
+        width: 50
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2890260f718eab590800000000000000
+      internalID: -7657553026875258494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_10
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 177
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72a9c1de51a08660800000000000000
+      internalID: 7386080817506263674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 162
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4ac4bdf5b3b4fd0800000000000000
+      internalID: -2356724697111157562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_12
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 168
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2f81371037fb8d0800000000000000
+      internalID: -2828415590902205782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 178
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f80e289346e44e10800000000000000
+      internalID: 2181121297544513776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_14
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 180
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44689bda52ac87410800000000000000
+      internalID: 1475151141141055044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_15
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 112
+        width: 34
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145bdc85e5e9c40d0800000000000000
+      internalID: -3437198287536540351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 169
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21aa7d1351b7aa310800000000000000
+      internalID: 1417080363722189330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_17
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 161
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41192a55b43779520800000000000000
+      internalID: 2708760468283101460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_18
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 166
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf9ce86c2a553ba0800000000000000
+      internalID: -6109878172672811077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_19
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 164
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97936af18e7d03130800000000000000
+      internalID: 3544570298703952249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_20
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 79
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b3a6bdab4b06000800000000000000
+      internalID: 27220312402312020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_21
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 159
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3605901a22e8ed000800000000000000
+      internalID: 62643724211540067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_22
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 135
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195dfc2a0a48f8470800000000000000
+      internalID: 8399077655530427793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_23
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 84
+        width: 56
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2215d7ed2f70d570800000000000000
+      internalID: 8489425132733141549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_24
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 71
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3256af2ca8a58a0800000000000000
+      internalID: -6315582957404478501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_25
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 79
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a21de3b97d776030800000000000000
+      internalID: 3487894398084911784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 31
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa75daa78bfbd1f10800000000000000
+      internalID: 2242158988553443247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_27
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 39
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de9c3e806eb9f040800000000000000
+      internalID: 4681982609540816593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_28
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 70
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f30c47dcc68bbb0800000000000000
+      internalID: -4920062963219415249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_29
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 70
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7c05527e8a0e430800000000000000
+      internalID: 3810230995472402352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_30
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 47
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fdb31202307ac60800000000000000
+      internalID: 7829229913738305384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_31
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 49
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b6163b8c88ea010800000000000000
+      internalID: 1202048546138843937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 50
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f654d67476d54230800000000000000
+      internalID: 3622537270987609849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_33
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 52
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0b84cb75883ae70800000000000000
+      internalID: 9125287180385169626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_34
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 39
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1d751a20bbc9630800000000000000
+      internalID: 3935225794386186692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_35
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 63
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cef202ccf6b64c0800000000000000
+      internalID: -4293214897263612817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 63
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255d383448569f110800000000000000
+      internalID: 1295177986588530002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_37
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 64
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bad55f9545c94890800000000000000
+      internalID: -7473225203828008270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_38
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 65
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5c470329a797df0800000000000000
+      internalID: -181979541635021348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_39
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 39
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9f5cec1a3a46700800000000000000
+      internalID: 532730571290704371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_40
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 39
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb5430d7f86821b0800000000000000
+      internalID: -5681175516368577564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_41
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 40
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e2b48ae3366f590800000000000000
+      internalID: -7640810597024846316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_42
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 52
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fb6f8d1905c3ac0800000000000000
+      internalID: -3874132992104939745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_43
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 50
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed469175276e2720800000000000000
+      internalID: 2823307426925006306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_44
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 48
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7130d4d2eb3fff780800000000000000
+      internalID: -8646924761398705385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_45
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 47
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb997050645caa270800000000000000
+      internalID: 8262633370887363003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_46
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 34
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a34c1a19f7bd880800000000000000
+      internalID: -8585128001190741346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_47
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 17
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a934847115bc0610800000000000000
+      internalID: 1588843855128836519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_48
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50acc4daae0c52210800000000000000
+      internalID: 1307663380983368197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_49
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 18
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca5362f2dc461160800000000000000
+      internalID: 6995863540060084931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_50
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 20
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c68d9922ae9954d0800000000000000
+      internalID: -3145308445421500733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_51
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 16
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5e061cdf2f57510800000000000000
+      internalID: 1546409218756634072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_52
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 33
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049cba41c0c4cef30800000000000000
+      internalID: 4606140133663295808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_53
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 32
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f300e694d771a9ea0800000000000000
+      internalID: -5865349737826353089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_54
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 32
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3f5775d15b42d10800000000000000
+      internalID: 2100002463887520727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_55
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 31
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163f8f87c57d13870800000000000000
+      internalID: 8660940350576718689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_56
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0
+        width: 66
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ca26c3475747990800000000000000
+      internalID: -7389151946518385607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_57
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 16
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbbfcf60c925f8a0800000000000000
+      internalID: -6272060999557203023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_58
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cd7e3ea64074940800000000000000
+      internalID: 5280193945251863559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b22d7881cbcec70800000000000000
+      internalID: 9001776568750713699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_60
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff0ab82a3b902420800000000000000
+      internalID: 2603251258713837553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_61
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7e88bf4c5fed500800000000000000
+      internalID: 423045641401853871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_62
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 9
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9732e278a6d339960800000000000000
+      internalID: 7607491723302675321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_63
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7098c359ab6871ff0800000000000000
+      internalID: -65435533647771385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_64
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20536e9e07a70b10800000000000000
+      internalID: 1947709045089718318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gigantic_pack_65
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7832c1d08c19e0d0800000000000000
+      internalID: -3393149504646399874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gigantic_pack_0: -7555129511253035913
+      gigantic_pack_1: -1780695676350217593
+      gigantic_pack_10: 7386080817506263674
+      gigantic_pack_11: -2356724697111157562
+      gigantic_pack_12: -2828415590902205782
+      gigantic_pack_13: 2181121297544513776
+      gigantic_pack_14: 1475151141141055044
+      gigantic_pack_15: -3437198287536540351
+      gigantic_pack_16: 1417080363722189330
+      gigantic_pack_17: 2708760468283101460
+      gigantic_pack_18: -6109878172672811077
+      gigantic_pack_19: 3544570298703952249
+      gigantic_pack_2: 6829972427216859954
+      gigantic_pack_20: 27220312402312020
+      gigantic_pack_21: 62643724211540067
+      gigantic_pack_22: 8399077655530427793
+      gigantic_pack_23: 8489425132733141549
+      gigantic_pack_24: -6315582957404478501
+      gigantic_pack_25: 3487894398084911784
+      gigantic_pack_26: 2242158988553443247
+      gigantic_pack_27: 4681982609540816593
+      gigantic_pack_28: -4920062963219415249
+      gigantic_pack_29: 3810230995472402352
+      gigantic_pack_3: 282618268055191034
+      gigantic_pack_30: 7829229913738305384
+      gigantic_pack_31: 1202048546138843937
+      gigantic_pack_32: 3622537270987609849
+      gigantic_pack_33: 9125287180385169626
+      gigantic_pack_34: 3935225794386186692
+      gigantic_pack_35: -4293214897263612817
+      gigantic_pack_36: 1295177986588530002
+      gigantic_pack_37: -7473225203828008270
+      gigantic_pack_38: -181979541635021348
+      gigantic_pack_39: 532730571290704371
+      gigantic_pack_4: -1634120617819040132
+      gigantic_pack_40: -5681175516368577564
+      gigantic_pack_41: -7640810597024846316
+      gigantic_pack_42: -3874132992104939745
+      gigantic_pack_43: 2823307426925006306
+      gigantic_pack_44: -8646924761398705385
+      gigantic_pack_45: 8262633370887363003
+      gigantic_pack_46: -8585128001190741346
+      gigantic_pack_47: 1588843855128836519
+      gigantic_pack_48: 1307663380983368197
+      gigantic_pack_49: 6995863540060084931
+      gigantic_pack_5: 8434665291664963339
+      gigantic_pack_50: -3145308445421500733
+      gigantic_pack_51: 1546409218756634072
+      gigantic_pack_52: 4606140133663295808
+      gigantic_pack_53: -5865349737826353089
+      gigantic_pack_54: 2100002463887520727
+      gigantic_pack_55: 8660940350576718689
+      gigantic_pack_56: -7389151946518385607
+      gigantic_pack_57: -6272060999557203023
+      gigantic_pack_58: 5280193945251863559
+      gigantic_pack_59: 9001776568750713699
+      gigantic_pack_6: 6874428786668478454
+      gigantic_pack_60: 2603251258713837553
+      gigantic_pack_61: 423045641401853871
+      gigantic_pack_62: 7607491723302675321
+      gigantic_pack_63: -65435533647771385
+      gigantic_pack_64: 1947709045089718318
+      gigantic_pack_65: -3393149504646399874
+      gigantic_pack_7: 4947976615440129936
+      gigantic_pack_8: -5589055396361128111
+      gigantic_pack_9: -7657553026875258494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

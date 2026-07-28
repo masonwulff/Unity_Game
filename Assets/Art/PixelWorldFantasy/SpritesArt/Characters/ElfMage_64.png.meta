@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 180f38e0e0b1f73dc85736bfdd336efe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2448956820936534596
+    second: ElfMage_64_0
+  - first:
+      213: 94257726093099104
+    second: ElfMage_64_1
+  - first:
+      213: -4415217988279580644
+    second: ElfMage_64_2
+  - first:
+      213: 4262017676310630739
+    second: ElfMage_64_3
+  - first:
+      213: 9110057120575642373
+    second: ElfMage_64_4
+  - first:
+      213: 8013521770572664236
+    second: ElfMage_64_5
+  - first:
+      213: 3672884794014025875
+    second: ElfMage_64_6
+  - first:
+      213: -11569010103928269
+    second: ElfMage_64_7
+  - first:
+      213: -8299446039608599204
+    second: ElfMage_64_8
+  - first:
+      213: -6250658945670500132
+    second: ElfMage_64_9
+  - first:
+      213: 5879655021323920637
+    second: ElfMage_64_10
+  - first:
+      213: -3348396959399070230
+    second: ElfMage_64_11
+  - first:
+      213: 7375952584287161667
+    second: ElfMage_64_12
+  - first:
+      213: 42121366867707626
+    second: ElfMage_64_13
+  - first:
+      213: 3057683442393799080
+    second: ElfMage_64_14
+  - first:
+      213: -1800213305403927394
+    second: ElfMage_64_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ElfMage_64_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 269
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a2136e0417cf120800000000000000
+      internalID: 2448956820936534596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 269
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0608d1907eede4100800000000000000
+      internalID: 94257726093099104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_2
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 205
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c184eaae1aef9b2c0800000000000000
+      internalID: -4415217988279580644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 205
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3515ee6de7ab52b30800000000000000
+      internalID: 4262017676310630739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_4
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 204
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bdd6b1fac6d6e70800000000000000
+      internalID: 9110057120575642373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 141
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadc7d6c79fb53f60800000000000000
+      internalID: 8013521770572664236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 141
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398c328a245b8f230800000000000000
+      internalID: 3672884794014025875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_7
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 141
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a3a5eeb06e6dff0800000000000000
+      internalID: -11569010103928269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 77
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d5b90acc172dc80800000000000000
+      internalID: -8299446039608599204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 77
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0313b6ec23149a0800000000000000
+      internalID: -6250658945670500132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 77
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4aad3171bb89150800000000000000
+      internalID: 5879655021323920637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 77
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5350cb4ba1881d0800000000000000
+      internalID: -3348396959399070230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 13
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d8f82cbc5ac5660800000000000000
+      internalID: 7375952584287161667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_13
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 13
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae68a95f825a59000800000000000000
+      internalID: 42121366867707626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 12
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9d97bf3e21f6a20800000000000000
+      internalID: 3057683442393799080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElfMage_64_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 7
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e949773698b5407e0800000000000000
+      internalID: -1800213305403927394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ElfMage_64_0: 2448956820936534596
+      ElfMage_64_1: 94257726093099104
+      ElfMage_64_10: 5879655021323920637
+      ElfMage_64_11: -3348396959399070230
+      ElfMage_64_12: 7375952584287161667
+      ElfMage_64_13: 42121366867707626
+      ElfMage_64_14: 3057683442393799080
+      ElfMage_64_15: -1800213305403927394
+      ElfMage_64_2: -4415217988279580644
+      ElfMage_64_3: 4262017676310630739
+      ElfMage_64_4: 9110057120575642373
+      ElfMage_64_5: 8013521770572664236
+      ElfMage_64_6: 3672884794014025875
+      ElfMage_64_7: -11569010103928269
+      ElfMage_64_8: -8299446039608599204
+      ElfMage_64_9: -6250658945670500132
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

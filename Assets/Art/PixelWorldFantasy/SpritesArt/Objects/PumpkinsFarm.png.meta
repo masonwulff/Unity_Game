@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 1984d5141848ff89a8fb78f2ebcfee91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3633285102694174803
+    second: PumpkinsFarm_0
+  - first:
+      213: -5144730569880287445
+    second: PumpkinsFarm_1
+  - first:
+      213: 2302484627322028079
+    second: PumpkinsFarm_2
+  - first:
+      213: -8296185413593531273
+    second: PumpkinsFarm_3
+  - first:
+      213: -1259624602591486507
+    second: PumpkinsFarm_4
+  - first:
+      213: 3375051676765007651
+    second: PumpkinsFarm_5
+  - first:
+      213: 1605121334552538971
+    second: PumpkinsFarm_6
+  - first:
+      213: -53474462479727291
+    second: PumpkinsFarm_7
+  - first:
+      213: -2653291492844359476
+    second: PumpkinsFarm_8
+  - first:
+      213: -2106488880053163223
+    second: PumpkinsFarm_9
+  - first:
+      213: 6552426688470662602
+    second: PumpkinsFarm_10
+  - first:
+      213: 1420174448801020655
+    second: PumpkinsFarm_11
+  - first:
+      213: -5739975282726245506
+    second: PumpkinsFarm_12
+  - first:
+      213: -7807898146410466177
+    second: PumpkinsFarm_13
+  - first:
+      213: 5821750283601657420
+    second: PumpkinsFarm_14
+  - first:
+      213: -4794586571007134010
+    second: PumpkinsFarm_15
+  - first:
+      213: -3505398066564196842
+    second: PumpkinsFarm_16
+  - first:
+      213: 1001619396487612590
+    second: PumpkinsFarm_17
+  - first:
+      213: 5146838556429574609
+    second: PumpkinsFarm_18
+  - first:
+      213: -1529969488619511605
+    second: PumpkinsFarm_19
+  - first:
+      213: -876087604581242289
+    second: PumpkinsFarm_20
+  - first:
+      213: -2701051280297136934
+    second: PumpkinsFarm_21
+  - first:
+      213: -1119586012410554688
+    second: PumpkinsFarm_22
+  - first:
+      213: -5282341714649254704
+    second: PumpkinsFarm_23
+  - first:
+      213: 519709109369000323
+    second: PumpkinsFarm_24
+  - first:
+      213: 4422511874561500145
+    second: PumpkinsFarm_25
+  - first:
+      213: -1679299088672678002
+    second: PumpkinsFarm_26
+  - first:
+      213: 2701478773693124700
+    second: PumpkinsFarm_27
+  - first:
+      213: 7551630397983509300
+    second: PumpkinsFarm_28
+  - first:
+      213: -1929193365720107725
+    second: PumpkinsFarm_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PumpkinsFarm_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 294
+        width: 93
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafe136f27af39dc0800000000000000
+      internalID: -3633285102694174803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 290
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27413dfdce3a98b0800000000000000
+      internalID: -5144730569880287445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 234
+        width: 86
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20c358c19114ff10800000000000000
+      internalID: 2302484627322028079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_3
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 260
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cfaf742570edc80800000000000000
+      internalID: -8296185413593531273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 231
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd1134091ae48ee0800000000000000
+      internalID: -1259624602591486507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_5
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 260
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f2a244e9796de20800000000000000
+      internalID: 3375051676765007651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_6
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 242
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fa7677959864610800000000000000
+      internalID: 1605121334552538971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_7
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 258
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545475b7245024ff0800000000000000
+      internalID: -53474462479727291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_8
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 259
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0327be17d9d2bd0800000000000000
+      internalID: -2653291492844359476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_9
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 235
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92bee15368f34c2e0800000000000000
+      internalID: -2106488880053163223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_10
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 217
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd351f5b55eeea50800000000000000
+      internalID: 6552426688470662602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_11
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 216
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feafed3032975b310800000000000000
+      internalID: 1420174448801020655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_12
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 234
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b649d54e28750b0800000000000000
+      internalID: -5739975282726245506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_13
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 232
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74f5ccf006c4a390800000000000000
+      internalID: -7807898146410466177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_14
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 205
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e3b19b9030bc050800000000000000
+      internalID: 5821750283601657420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_15
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 207
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6f24e9ae4367db0800000000000000
+      internalID: -4794586571007134010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_16
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 211
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6169916e7035a5fc0800000000000000
+      internalID: -3505398066564196842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_17
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 208
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea809c7c88776ed00800000000000000
+      internalID: 1001619396487612590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_18
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 205
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1e440e56e3d6740800000000000000
+      internalID: 5146838556429574609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_19
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 117
+        width: 87
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0e5a13bd474cae0800000000000000
+      internalID: -1529969488619511605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 151
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4aefc027f287d3f0800000000000000
+      internalID: -876087604581242289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_21
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 151
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc66cddb20f38ad0800000000000000
+      internalID: -2701051280297136934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_22
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 155
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6d5ca147e6670f0800000000000000
+      internalID: -1119586012410554688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 154
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d47a14923a51b6b0800000000000000
+      internalID: -5282341714649254704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_24
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 145
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38159727ea0663700800000000000000
+      internalID: 519709109369000323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_25
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 103
+        width: 203
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f36f225e1bef5d30800000000000000
+      internalID: 4422511874561500145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_26
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 11
+        width: 86
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f170c406ee1b8e0800000000000000
+      internalID: -1679299088672678002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_27
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 66
+        width: 200
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c509c32b1a49d7520800000000000000
+      internalID: 2701478773693124700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_28
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 28
+        width: 195
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b49d236d7ccc860800000000000000
+      internalID: 7551630397983509300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinsFarm_29
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 6
+        width: 195
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335763dead02a35e0800000000000000
+      internalID: -1929193365720107725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PumpkinsFarm_0: -3633285102694174803
+      PumpkinsFarm_1: -5144730569880287445
+      PumpkinsFarm_10: 6552426688470662602
+      PumpkinsFarm_11: 1420174448801020655
+      PumpkinsFarm_12: -5739975282726245506
+      PumpkinsFarm_13: -7807898146410466177
+      PumpkinsFarm_14: 5821750283601657420
+      PumpkinsFarm_15: -4794586571007134010
+      PumpkinsFarm_16: -3505398066564196842
+      PumpkinsFarm_17: 1001619396487612590
+      PumpkinsFarm_18: 5146838556429574609
+      PumpkinsFarm_19: -1529969488619511605
+      PumpkinsFarm_2: 2302484627322028079
+      PumpkinsFarm_20: -876087604581242289
+      PumpkinsFarm_21: -2701051280297136934
+      PumpkinsFarm_22: -1119586012410554688
+      PumpkinsFarm_23: -5282341714649254704
+      PumpkinsFarm_24: 519709109369000323
+      PumpkinsFarm_25: 4422511874561500145
+      PumpkinsFarm_26: -1679299088672678002
+      PumpkinsFarm_27: 2701478773693124700
+      PumpkinsFarm_28: 7551630397983509300
+      PumpkinsFarm_29: -1929193365720107725
+      PumpkinsFarm_3: -8296185413593531273
+      PumpkinsFarm_4: -1259624602591486507
+      PumpkinsFarm_5: 3375051676765007651
+      PumpkinsFarm_6: 1605121334552538971
+      PumpkinsFarm_7: -53474462479727291
+      PumpkinsFarm_8: -2653291492844359476
+      PumpkinsFarm_9: -2106488880053163223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

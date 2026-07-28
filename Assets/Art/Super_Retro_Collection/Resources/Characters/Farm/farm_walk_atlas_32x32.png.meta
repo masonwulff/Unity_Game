@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 29c789de4932a089299803a40fb1f083
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4917853385478039096
+    second: farm_walk_atlas_32x32_0
+  - first:
+      213: 7052353386057346080
+    second: farm_walk_atlas_32x32_1
+  - first:
+      213: 3446010718562155784
+    second: farm_walk_atlas_32x32_2
+  - first:
+      213: 5313056612194348260
+    second: farm_walk_atlas_32x32_3
+  - first:
+      213: 2788254193793639476
+    second: farm_walk_atlas_32x32_4
+  - first:
+      213: 8966120921914487694
+    second: farm_walk_atlas_32x32_5
+  - first:
+      213: 3461671752096307151
+    second: farm_walk_atlas_32x32_6
+  - first:
+      213: -17761453012315159
+    second: farm_walk_atlas_32x32_7
+  - first:
+      213: 8493278134131651547
+    second: farm_walk_atlas_32x32_8
+  - first:
+      213: 4075067186467997055
+    second: farm_walk_atlas_32x32_9
+  - first:
+      213: -8768392334544253445
+    second: farm_walk_atlas_32x32_10
+  - first:
+      213: 6944919917139989672
+    second: farm_walk_atlas_32x32_11
+  - first:
+      213: 8504584479522571759
+    second: farm_walk_atlas_32x32_12
+  - first:
+      213: 197224847835371989
+    second: farm_walk_atlas_32x32_13
+  - first:
+      213: 550700992661677876
+    second: farm_walk_atlas_32x32_14
+  - first:
+      213: 5312582193386820404
+    second: farm_walk_atlas_32x32_15
+  - first:
+      213: 2381503586869040204
+    second: farm_walk_atlas_32x32_16
+  - first:
+      213: 6604737332781710734
+    second: farm_walk_atlas_32x32_17
+  - first:
+      213: -1795257205863565574
+    second: farm_walk_atlas_32x32_18
+  - first:
+      213: 6118683256586081139
+    second: farm_walk_atlas_32x32_19
+  - first:
+      213: -276532864676001666
+    second: farm_walk_atlas_32x32_20
+  - first:
+      213: -1991263024979470665
+    second: farm_walk_atlas_32x32_21
+  - first:
+      213: -2701975832364795302
+    second: farm_walk_atlas_32x32_22
+  - first:
+      213: 6585268599262721166
+    second: farm_walk_atlas_32x32_23
+  - first:
+      213: 6928764510721030229
+    second: farm_walk_atlas_32x32_24
+  - first:
+      213: -5761537360343142139
+    second: farm_walk_atlas_32x32_25
+  - first:
+      213: -5940210970680619268
+    second: farm_walk_atlas_32x32_26
+  - first:
+      213: 2148616324704996402
+    second: farm_walk_atlas_32x32_27
+  - first:
+      213: -7698187494585575101
+    second: farm_walk_atlas_32x32_28
+  - first:
+      213: 7580731638507378585
+    second: farm_walk_atlas_32x32_29
+  - first:
+      213: 2275425190332146817
+    second: farm_walk_atlas_32x32_30
+  - first:
+      213: 9070974378748719487
+    second: farm_walk_atlas_32x32_31
+  - first:
+      213: -1787958769328540216
+    second: farm_walk_atlas_32x32_32
+  - first:
+      213: -4149283895355570421
+    second: farm_walk_atlas_32x32_33
+  - first:
+      213: 1036578448323537526
+    second: farm_walk_atlas_32x32_34
+  - first:
+      213: -8526924632030886085
+    second: farm_walk_atlas_32x32_35
+  - first:
+      213: 1149129655571737123
+    second: farm_walk_atlas_32x32_36
+  - first:
+      213: 2753786261656904718
+    second: farm_walk_atlas_32x32_37
+  - first:
+      213: -4282395475434535558
+    second: farm_walk_atlas_32x32_38
+  - first:
+      213: 5862547315940797296
+    second: farm_walk_atlas_32x32_39
+  - first:
+      213: 7343435027550113595
+    second: farm_walk_atlas_32x32_40
+  - first:
+      213: -6870716209983286232
+    second: farm_walk_atlas_32x32_41
+  - first:
+      213: 1655471639503995290
+    second: farm_walk_atlas_32x32_42
+  - first:
+      213: -7171845746358699373
+    second: farm_walk_atlas_32x32_43
+  - first:
+      213: -4937135166115637957
+    second: farm_walk_atlas_32x32_44
+  - first:
+      213: 6520243288313554294
+    second: farm_walk_atlas_32x32_45
+  - first:
+      213: -5340026658823061727
+    second: farm_walk_atlas_32x32_46
+  - first:
+      213: 5076436432169765984
+    second: farm_walk_atlas_32x32_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 231
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9112dd66640cbb0800000000000000
+      internalID: -4917853385478039096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 231
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ca8762a0efed160800000000000000
+      internalID: 7052353386057346080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 231
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80df514ad70b2df20800000000000000
+      internalID: 3446010718562155784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 231
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec6269c6d4cbb940800000000000000
+      internalID: 5313056612194348260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 231
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434209c9a6ed1b620800000000000000
+      internalID: 2788254193793639476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 231
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8339e3597f0e6c70800000000000000
+      internalID: 8966120921914487694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc754b82e145a0030800000000000000
+      internalID: 3461671752096307151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 231
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e391867d06e0cff0800000000000000
+      internalID: -17761453012315159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd37283b67f2ed570800000000000000
+      internalID: 8493278134131651547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f758645f30c8d8830800000000000000
+      internalID: 4075067186467997055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 231
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd4b30f0a9605680800000000000000
+      internalID: -8768392334544253445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a41aae6edf416060800000000000000
+      internalID: 6944919917139989672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 199
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe54e30668a560670800000000000000
+      internalID: 8504584479522571759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 199
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d99b1444feacb200800000000000000
+      internalID: 197224847835371989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 199
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437ed0592ab74a700800000000000000
+      internalID: 550700992661677876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43313ec8b551ab940800000000000000
+      internalID: 5312582193386820404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44d5aef4eccc0120800000000000000
+      internalID: 2381503586869040204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8df63b5c9db8ab50800000000000000
+      internalID: 6604737332781710734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 199
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6ba0c3517f517e0800000000000000
+      internalID: -1795257205863565574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37391f1f00ee9e450800000000000000
+      internalID: 6118683256586081139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 199
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78044023de892cf0800000000000000
+      internalID: -276532864676001666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 199
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b69ab534dc9d54e0800000000000000
+      internalID: -1991263024979470665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 199
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ab430db47a08ad0800000000000000
+      internalID: -2701975832364795302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 199
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84b69996e2936b50800000000000000
+      internalID: 6585268599262721166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 167
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5583cd1cc9ae72060800000000000000
+      internalID: 6928764510721030229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 167
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501fa94fb48ea00b0800000000000000
+      internalID: -5761537360343142139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 167
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe04b14891209da0800000000000000
+      internalID: -5940210970680619268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 167
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c85a8d92b61dd10800000000000000
+      internalID: 2148616324704996402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 167
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3495fdaa24b8a2590800000000000000
+      internalID: -7698187494585575101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 167
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9971cc2c24b243960800000000000000
+      internalID: 7580731638507378585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 167
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18429b6a72fe39f10800000000000000
+      internalID: 2275425190332146817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 167
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71bcfb232392ed70800000000000000
+      internalID: 9070974378748719487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 167
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5b029e8f4ef27e0800000000000000
+      internalID: -1787958769328540216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 167
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b070511f748ca66c0800000000000000
+      internalID: -4149283895355570421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 167
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a66225b9aa26e00800000000000000
+      internalID: 1036578448323537526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 167
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37454989374aa980800000000000000
+      internalID: -8526924632030886085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 135
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a6839555782ff00800000000000000
+      internalID: 1149129655571737123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 135
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e042969c30a673620800000000000000
+      internalID: 2753786261656904718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 135
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a750cf21100e194c0800000000000000
+      internalID: -4282395475434535558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 135
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b229509b3fb5150800000000000000
+      internalID: 5862547315940797296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 135
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f0948104f19e560800000000000000
+      internalID: 7343435027550113595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 135
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8249d67720056a0a0800000000000000
+      internalID: -6870716209983286232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a918e506faa69f610800000000000000
+      internalID: 1655471639503995290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 135
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ab460ba4c787c90800000000000000
+      internalID: -7171845746358699373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35969779b5cb7bb0800000000000000
+      internalID: -4937135166115637957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675ed0999be8c7a50800000000000000
+      internalID: 6520243288313554294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 135
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f3cb5eb0a64e5b0800000000000000
+      internalID: -5340026658823061727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_walk_atlas_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c8458f900237640800000000000000
+      internalID: 5076436432169765984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      farm_walk_atlas_32x32_0: -4917853385478039096
+      farm_walk_atlas_32x32_1: 7052353386057346080
+      farm_walk_atlas_32x32_10: -8768392334544253445
+      farm_walk_atlas_32x32_11: 6944919917139989672
+      farm_walk_atlas_32x32_12: 8504584479522571759
+      farm_walk_atlas_32x32_13: 197224847835371989
+      farm_walk_atlas_32x32_14: 550700992661677876
+      farm_walk_atlas_32x32_15: 5312582193386820404
+      farm_walk_atlas_32x32_16: 2381503586869040204
+      farm_walk_atlas_32x32_17: 6604737332781710734
+      farm_walk_atlas_32x32_18: -1795257205863565574
+      farm_walk_atlas_32x32_19: 6118683256586081139
+      farm_walk_atlas_32x32_2: 3446010718562155784
+      farm_walk_atlas_32x32_20: -276532864676001666
+      farm_walk_atlas_32x32_21: -1991263024979470665
+      farm_walk_atlas_32x32_22: -2701975832364795302
+      farm_walk_atlas_32x32_23: 6585268599262721166
+      farm_walk_atlas_32x32_24: 6928764510721030229
+      farm_walk_atlas_32x32_25: -5761537360343142139
+      farm_walk_atlas_32x32_26: -5940210970680619268
+      farm_walk_atlas_32x32_27: 2148616324704996402
+      farm_walk_atlas_32x32_28: -7698187494585575101
+      farm_walk_atlas_32x32_29: 7580731638507378585
+      farm_walk_atlas_32x32_3: 5313056612194348260
+      farm_walk_atlas_32x32_30: 2275425190332146817
+      farm_walk_atlas_32x32_31: 9070974378748719487
+      farm_walk_atlas_32x32_32: -1787958769328540216
+      farm_walk_atlas_32x32_33: -4149283895355570421
+      farm_walk_atlas_32x32_34: 1036578448323537526
+      farm_walk_atlas_32x32_35: -8526924632030886085
+      farm_walk_atlas_32x32_36: 1149129655571737123
+      farm_walk_atlas_32x32_37: 2753786261656904718
+      farm_walk_atlas_32x32_38: -4282395475434535558
+      farm_walk_atlas_32x32_39: 5862547315940797296
+      farm_walk_atlas_32x32_4: 2788254193793639476
+      farm_walk_atlas_32x32_40: 7343435027550113595
+      farm_walk_atlas_32x32_41: -6870716209983286232
+      farm_walk_atlas_32x32_42: 1655471639503995290
+      farm_walk_atlas_32x32_43: -7171845746358699373
+      farm_walk_atlas_32x32_44: -4937135166115637957
+      farm_walk_atlas_32x32_45: 6520243288313554294
+      farm_walk_atlas_32x32_46: -5340026658823061727
+      farm_walk_atlas_32x32_47: 5076436432169765984
+      farm_walk_atlas_32x32_5: 8966120921914487694
+      farm_walk_atlas_32x32_6: 3461671752096307151
+      farm_walk_atlas_32x32_7: -17761453012315159
+      farm_walk_atlas_32x32_8: 8493278134131651547
+      farm_walk_atlas_32x32_9: 4075067186467997055
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 3f2daca87499dc508a9e59a13a0d087d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8203405725924195921
+    second: Guard_g_SpriteSheet_0
+  - first:
+      213: -146439310933801773
+    second: Guard_g_SpriteSheet_1
+  - first:
+      213: 1641878648334309755
+    second: Guard_g_SpriteSheet_2
+  - first:
+      213: -4734695267969580084
+    second: Guard_g_SpriteSheet_3
+  - first:
+      213: -8503878279408282557
+    second: Guard_g_SpriteSheet_4
+  - first:
+      213: 5410145548392842640
+    second: Guard_g_SpriteSheet_5
+  - first:
+      213: 3374347627850356505
+    second: Guard_g_SpriteSheet_6
+  - first:
+      213: 1171310856980861034
+    second: Guard_g_SpriteSheet_7
+  - first:
+      213: -2204255237336778776
+    second: Guard_g_SpriteSheet_8
+  - first:
+      213: -4577379281999326992
+    second: Guard_g_SpriteSheet_9
+  - first:
+      213: 2596213252693741870
+    second: Guard_g_SpriteSheet_10
+  - first:
+      213: 6589870234051014605
+    second: Guard_g_SpriteSheet_11
+  - first:
+      213: -5086745276110028796
+    second: Guard_g_SpriteSheet_12
+  - first:
+      213: -7949404997684221708
+    second: Guard_g_SpriteSheet_13
+  - first:
+      213: -5693227470588238942
+    second: Guard_g_SpriteSheet_14
+  - first:
+      213: 9163328521289090527
+    second: Guard_g_SpriteSheet_15
+  - first:
+      213: -2701380843918593486
+    second: Guard_g_SpriteSheet_16
+  - first:
+      213: -8881174770665328059
+    second: Guard_g_SpriteSheet_17
+  - first:
+      213: 5599650957314827425
+    second: Guard_g_SpriteSheet_18
+  - first:
+      213: -3570031155267680040
+    second: Guard_g_SpriteSheet_19
+  - first:
+      213: 3277470860891331053
+    second: Guard_g_SpriteSheet_20
+  - first:
+      213: -9127601292526736134
+    second: Guard_g_SpriteSheet_21
+  - first:
+      213: -2698770285028658944
+    second: Guard_g_SpriteSheet_22
+  - first:
+      213: 3238737579730004761
+    second: Guard_g_SpriteSheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 331
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15efd125b0a58d170800000000000000
+      internalID: 8203405725924195921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 331
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d443aaf83eb7fdf0800000000000000
+      internalID: -146439310933801773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 333
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79d34e7eef19c610800000000000000
+      internalID: 1641878648334309755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 333
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc343f04dbbfa4eb0800000000000000
+      internalID: -4734695267969580084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 267
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34495b6a2c72cf980800000000000000
+      internalID: -8503878279408282557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 267
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095cd1b46b2b41b40800000000000000
+      internalID: 5410145548392842640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 267
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917d3ba1a4714de20800000000000000
+      internalID: 3374347627850356505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 267
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6017efb405514010800000000000000
+      internalID: 1171310856980861034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 267
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e73f305a89e861e0800000000000000
+      internalID: -2204255237336778776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 203
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f092368bc1e970c0800000000000000
+      internalID: -4577379281999326992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 203
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21d8ffa23a970420800000000000000
+      internalID: 2596213252693741870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 203
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfe780301ce37b50800000000000000
+      internalID: 6589870234051014605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 203
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400c0924f104869b0800000000000000
+      internalID: -5086745276110028796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 139
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f82159b54a0ea190800000000000000
+      internalID: -7949404997684221708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 139
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3a71e87c79df0b0800000000000000
+      internalID: -5693227470588238942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 139
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd544af9dbeaa2f70800000000000000
+      internalID: 9163328521289090527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 75
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232ff2b5f64c28ad0800000000000000
+      internalID: -2701380843918593486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 75
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542f45eb99abfb480800000000000000
+      internalID: -8881174770665328059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 75
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a42de0a0e4f5bd40800000000000000
+      internalID: 5599650957314827425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 75
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d841314493b47ec0800000000000000
+      internalID: -3570031155267680040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 11
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de91f19126aeb7d20800000000000000
+      internalID: 3277470860891331053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 7
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc2c8b0cfe345180800000000000000
+      internalID: -9127601292526736134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 4
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001bc7679ba0c8ad0800000000000000
+      internalID: -2698770285028658944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guard_g_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 2
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91be3805bae42fc20800000000000000
+      internalID: 3238737579730004761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Guard_g_SpriteSheet_0: 8203405725924195921
+      Guard_g_SpriteSheet_1: -146439310933801773
+      Guard_g_SpriteSheet_10: 2596213252693741870
+      Guard_g_SpriteSheet_11: 6589870234051014605
+      Guard_g_SpriteSheet_12: -5086745276110028796
+      Guard_g_SpriteSheet_13: -7949404997684221708
+      Guard_g_SpriteSheet_14: -5693227470588238942
+      Guard_g_SpriteSheet_15: 9163328521289090527
+      Guard_g_SpriteSheet_16: -2701380843918593486
+      Guard_g_SpriteSheet_17: -8881174770665328059
+      Guard_g_SpriteSheet_18: 5599650957314827425
+      Guard_g_SpriteSheet_19: -3570031155267680040
+      Guard_g_SpriteSheet_2: 1641878648334309755
+      Guard_g_SpriteSheet_20: 3277470860891331053
+      Guard_g_SpriteSheet_21: -9127601292526736134
+      Guard_g_SpriteSheet_22: -2698770285028658944
+      Guard_g_SpriteSheet_23: 3238737579730004761
+      Guard_g_SpriteSheet_3: -4734695267969580084
+      Guard_g_SpriteSheet_4: -8503878279408282557
+      Guard_g_SpriteSheet_5: 5410145548392842640
+      Guard_g_SpriteSheet_6: 3374347627850356505
+      Guard_g_SpriteSheet_7: 1171310856980861034
+      Guard_g_SpriteSheet_8: -2204255237336778776
+      Guard_g_SpriteSheet_9: -4577379281999326992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

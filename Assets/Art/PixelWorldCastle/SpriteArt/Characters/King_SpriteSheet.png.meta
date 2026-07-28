@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: a427069386f079f2486107463446adc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8509564101161283426
+    second: King_SpriteSheet_0
+  - first:
+      213: 2714677477302843163
+    second: King_SpriteSheet_1
+  - first:
+      213: -1982213924626927909
+    second: King_SpriteSheet_2
+  - first:
+      213: -5135669459550102739
+    second: King_SpriteSheet_3
+  - first:
+      213: 353173363099191907
+    second: King_SpriteSheet_4
+  - first:
+      213: 1350883988871580443
+    second: King_SpriteSheet_5
+  - first:
+      213: -5156505054750338619
+    second: King_SpriteSheet_6
+  - first:
+      213: -4183315870907054703
+    second: King_SpriteSheet_7
+  - first:
+      213: -1135528416762471707
+    second: King_SpriteSheet_8
+  - first:
+      213: 4148190912121342263
+    second: King_SpriteSheet_9
+  - first:
+      213: -2063279050290304718
+    second: King_SpriteSheet_10
+  - first:
+      213: 7320831696993777417
+    second: King_SpriteSheet_11
+  - first:
+      213: 8631508710775663657
+    second: King_SpriteSheet_12
+  - first:
+      213: -8799054630578993472
+    second: King_SpriteSheet_13
+  - first:
+      213: 1953050920219270986
+    second: King_SpriteSheet_14
+  - first:
+      213: 6670407110730595195
+    second: King_SpriteSheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: King_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 267
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f6223e67b081670800000000000000
+      internalID: 8509564101161283426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 267
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17b36a58c87ca520800000000000000
+      internalID: 2714677477302843163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 267
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde67c110f2cd74e0800000000000000
+      internalID: -1982213924626927909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 203
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b91b326df6ab8b0800000000000000
+      internalID: -5135669459550102739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 203
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a48a37d49b6e400800000000000000
+      internalID: 353173363099191907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 139
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b0471a4dd4fb210800000000000000
+      internalID: 1350883988871580443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 139
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1991919f96078b0800000000000000
+      internalID: -5156505054750338619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 139
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195c45b2160e1f5c0800000000000000
+      internalID: -4183315870907054703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 147
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ead286dbeacd30f0800000000000000
+      internalID: -1135528416762471707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 75
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7390f7118a5519930800000000000000
+      internalID: 4148190912121342263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 75
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239e0fea2a2cd53e0800000000000000
+      internalID: -2063279050290304718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 75
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907fbb714a1d89560800000000000000
+      internalID: 7320831696993777417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 11
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c2975d07749c770800000000000000
+      internalID: 8631508710775663657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 11
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c64511de6a73e580800000000000000
+      internalID: -8799054630578993472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 8
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f5be7d671aa1b10800000000000000
+      internalID: 1953050920219270986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: King_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 3
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b36560deb029c50800000000000000
+      internalID: 6670407110730595195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      King_SpriteSheet_0: 8509564101161283426
+      King_SpriteSheet_1: 2714677477302843163
+      King_SpriteSheet_10: -2063279050290304718
+      King_SpriteSheet_11: 7320831696993777417
+      King_SpriteSheet_12: 8631508710775663657
+      King_SpriteSheet_13: -8799054630578993472
+      King_SpriteSheet_14: 1953050920219270986
+      King_SpriteSheet_15: 6670407110730595195
+      King_SpriteSheet_2: -1982213924626927909
+      King_SpriteSheet_3: -5135669459550102739
+      King_SpriteSheet_4: 353173363099191907
+      King_SpriteSheet_5: 1350883988871580443
+      King_SpriteSheet_6: -5156505054750338619
+      King_SpriteSheet_7: -4183315870907054703
+      King_SpriteSheet_8: -1135528416762471707
+      King_SpriteSheet_9: 4148190912121342263
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

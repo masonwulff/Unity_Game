@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 0bfb21665501961fa88fd451cde7a3a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 104833169358642160
+    second: Knight2SpriteSheet_0
+  - first:
+      213: 4005216853261591889
+    second: Knight2SpriteSheet_1
+  - first:
+      213: -7381247713278026850
+    second: Knight2SpriteSheet_2
+  - first:
+      213: 6130755019257857641
+    second: Knight2SpriteSheet_3
+  - first:
+      213: 4531046748665002862
+    second: Knight2SpriteSheet_4
+  - first:
+      213: 3881089116658061354
+    second: Knight2SpriteSheet_5
+  - first:
+      213: 4216833151492809413
+    second: Knight2SpriteSheet_6
+  - first:
+      213: 4444741930383918392
+    second: Knight2SpriteSheet_7
+  - first:
+      213: -1801970419586574862
+    second: Knight2SpriteSheet_8
+  - first:
+      213: -8337714842301231671
+    second: Knight2SpriteSheet_9
+  - first:
+      213: -2731261339401521061
+    second: Knight2SpriteSheet_10
+  - first:
+      213: -9012775379813072417
+    second: Knight2SpriteSheet_11
+  - first:
+      213: 1741185799560377003
+    second: Knight2SpriteSheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 202
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbdc4c4631747100800000000000000
+      internalID: 104833169358642160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 202
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155a01be183659730800000000000000
+      internalID: 4005216853261591889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 138
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b16e2ff4a809990800000000000000
+      internalID: -7381247713278026850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 138
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966cec73531d41550800000000000000
+      internalID: 6130755019257857641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 138
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bbddae20381ee30800000000000000
+      internalID: 4531046748665002862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 138
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20d90c1df56cd530800000000000000
+      internalID: 3881089116658061354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 74
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2e1d7d863358a30800000000000000
+      internalID: 4216833151492809413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 74
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83541d68c35eead30800000000000000
+      internalID: 4444741930383918392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 74
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5d7cc537d1ef6e0800000000000000
+      internalID: -1801970419586574862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 74
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd022aa68c7a4c80800000000000000
+      internalID: -8337714842301231671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 10
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58f63c584c981ad0800000000000000
+      internalID: -2731261339401521061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 10
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd10bd53b803ce280800000000000000
+      internalID: -9012775379813072417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight2SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 10
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba230ce624fe92810800000000000000
+      internalID: 1741185799560377003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Knight2SpriteSheet_0: 104833169358642160
+      Knight2SpriteSheet_1: 4005216853261591889
+      Knight2SpriteSheet_10: -2731261339401521061
+      Knight2SpriteSheet_11: -9012775379813072417
+      Knight2SpriteSheet_12: 1741185799560377003
+      Knight2SpriteSheet_2: -7381247713278026850
+      Knight2SpriteSheet_3: 6130755019257857641
+      Knight2SpriteSheet_4: 4531046748665002862
+      Knight2SpriteSheet_5: 3881089116658061354
+      Knight2SpriteSheet_6: 4216833151492809413
+      Knight2SpriteSheet_7: 4444741930383918392
+      Knight2SpriteSheet_8: -1801970419586574862
+      Knight2SpriteSheet_9: -8337714842301231671
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

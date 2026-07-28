@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: 2d62c52b49763e6ddafec84cec0f9eaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6826916249303409292
+    second: RoadsEvilSpriteSheet_0
+  - first:
+      213: 2407115269983893386
+    second: RoadsEvilSpriteSheet_1
+  - first:
+      213: -3357431043057507460
+    second: RoadsEvilSpriteSheet_2
+  - first:
+      213: -4215189143107771518
+    second: RoadsEvilSpriteSheet_3
+  - first:
+      213: -3882302549713254829
+    second: RoadsEvilSpriteSheet_4
+  - first:
+      213: 9169654645761922491
+    second: RoadsEvilSpriteSheet_5
+  - first:
+      213: 1221660911075325569
+    second: RoadsEvilSpriteSheet_6
+  - first:
+      213: -6575325230039749302
+    second: RoadsEvilSpriteSheet_7
+  - first:
+      213: 7240531055884887649
+    second: RoadsEvilSpriteSheet_8
+  - first:
+      213: -3790740318997387247
+    second: RoadsEvilSpriteSheet_9
+  - first:
+      213: 3770996133561597555
+    second: RoadsEvilSpriteSheet_10
+  - first:
+      213: 9162851429917910456
+    second: RoadsEvilSpriteSheet_11
+  - first:
+      213: 1617580925160447617
+    second: RoadsEvilSpriteSheet_12
+  - first:
+      213: -1652548110333551140
+    second: RoadsEvilSpriteSheet_13
+  - first:
+      213: 3433973221730884244
+    second: RoadsEvilSpriteSheet_14
+  - first:
+      213: -685777013532955057
+    second: RoadsEvilSpriteSheet_15
+  - first:
+      213: -6020034024430327958
+    second: RoadsEvilSpriteSheet_16
+  - first:
+      213: -2674504642377765837
+    second: RoadsEvilSpriteSheet_17
+  - first:
+      213: 6506980122616108076
+    second: RoadsEvilSpriteSheet_18
+  - first:
+      213: 4736408626288464519
+    second: RoadsEvilSpriteSheet_19
+  - first:
+      213: -880263892911869638
+    second: RoadsEvilSpriteSheet_20
+  - first:
+      213: -8591214575592922449
+    second: RoadsEvilSpriteSheet_21
+  - first:
+      213: 1871847943599870697
+    second: RoadsEvilSpriteSheet_22
+  - first:
+      213: -5900013379108845601
+    second: RoadsEvilSpriteSheet_23
+  - first:
+      213: 1111256524960240743
+    second: RoadsEvilSpriteSheet_24
+  - first:
+      213: -5180923042547449174
+    second: RoadsEvilSpriteSheet_25
+  - first:
+      213: -7941850371559417774
+    second: RoadsEvilSpriteSheet_26
+  - first:
+      213: 6174808765460128852
+    second: RoadsEvilSpriteSheet_27
+  - first:
+      213: -4244228844841943660
+    second: RoadsEvilSpriteSheet_28
+  - first:
+      213: -7438817660980716525
+    second: RoadsEvilSpriteSheet_29
+  - first:
+      213: -5436849556332677983
+    second: RoadsEvilSpriteSheet_30
+  - first:
+      213: 8687752726277474893
+    second: RoadsEvilSpriteSheet_31
+  - first:
+      213: 7807186988676403464
+    second: RoadsEvilSpriteSheet_32
+  - first:
+      213: -8455946083678256536
+    second: RoadsEvilSpriteSheet_33
+  - first:
+      213: 604122465239571523
+    second: RoadsEvilSpriteSheet_34
+  - first:
+      213: -3221701643187815818
+    second: RoadsEvilSpriteSheet_35
+  - first:
+      213: -2335937537244538522
+    second: RoadsEvilSpriteSheet_36
+  - first:
+      213: 5441805022118698767
+    second: RoadsEvilSpriteSheet_37
+  - first:
+      213: 1042476992390124322
+    second: RoadsEvilSpriteSheet_38
+  - first:
+      213: -1054401311468452944
+    second: RoadsEvilSpriteSheet_39
+  - first:
+      213: -4827987140045576261
+    second: RoadsEvilSpriteSheet_40
+  - first:
+      213: 541666317388745442
+    second: RoadsEvilSpriteSheet_41
+  - first:
+      213: 7884414857351288307
+    second: RoadsEvilSpriteSheet_42
+  - first:
+      213: -5244996624798764164
+    second: RoadsEvilSpriteSheet_43
+  - first:
+      213: -3764013647991027497
+    second: RoadsEvilSpriteSheet_44
+  - first:
+      213: 2040009198423536947
+    second: RoadsEvilSpriteSheet_45
+  - first:
+      213: -1785580867770661092
+    second: RoadsEvilSpriteSheet_46
+  - first:
+      213: -5697086334542632494
+    second: RoadsEvilSpriteSheet_47
+  - first:
+      213: 3694626884455915027
+    second: RoadsEvilSpriteSheet_48
+  - first:
+      213: -5033756338076141823
+    second: RoadsEvilSpriteSheet_49
+  - first:
+      213: 8685595777680738770
+    second: RoadsEvilSpriteSheet_50
+  - first:
+      213: 5038183756166850470
+    second: RoadsEvilSpriteSheet_51
+  - first:
+      213: -3803381937437754866
+    second: RoadsEvilSpriteSheet_52
+  - first:
+      213: 4961104479333310637
+    second: RoadsEvilSpriteSheet_53
+  - first:
+      213: 5955113878235661819
+    second: RoadsEvilSpriteSheet_54
+  - first:
+      213: 2902847376561842016
+    second: RoadsEvilSpriteSheet_55
+  - first:
+      213: -6942717748426520198
+    second: RoadsEvilSpriteSheet_56
+  - first:
+      213: 9183175872719870938
+    second: RoadsEvilSpriteSheet_57
+  - first:
+      213: -4068569585021767676
+    second: RoadsEvilSpriteSheet_58
+  - first:
+      213: 6916698740189430705
+    second: RoadsEvilSpriteSheet_59
+  - first:
+      213: -6996658979360368466
+    second: RoadsEvilSpriteSheet_60
+  - first:
+      213: 7124128653589543861
+    second: RoadsEvilSpriteSheet_61
+  - first:
+      213: 5281360302093555021
+    second: RoadsEvilSpriteSheet_62
+  - first:
+      213: 8957434679986209154
+    second: RoadsEvilSpriteSheet_63
+  - first:
+      213: -4559877656669144102
+    second: RoadsEvilSpriteSheet_64
+  - first:
+      213: -4664374996099636175
+    second: RoadsEvilSpriteSheet_65
+  - first:
+      213: -6180637649491438822
+    second: RoadsEvilSpriteSheet_66
+  - first:
+      213: 5271541495968862207
+    second: RoadsEvilSpriteSheet_67
+  - first:
+      213: -6546696053293188823
+    second: RoadsEvilSpriteSheet_68
+  - first:
+      213: -8709032060284943623
+    second: RoadsEvilSpriteSheet_69
+  - first:
+      213: 6320394008541954923
+    second: RoadsEvilSpriteSheet_70
+  - first:
+      213: 4042122582179637523
+    second: RoadsEvilSpriteSheet_71
+  - first:
+      213: 7663453702701364324
+    second: RoadsEvilSpriteSheet_72
+  - first:
+      213: -5233712051781295419
+    second: RoadsEvilSpriteSheet_73
+  - first:
+      213: 771241945769149327
+    second: RoadsEvilSpriteSheet_74
+  - first:
+      213: -7459850849868010517
+    second: RoadsEvilSpriteSheet_75
+  - first:
+      213: 1041931889797168834
+    second: RoadsEvilSpriteSheet_76
+  - first:
+      213: -2417106615925051222
+    second: RoadsEvilSpriteSheet_77
+  - first:
+      213: 4614068783840788578
+    second: RoadsEvilSpriteSheet_78
+  - first:
+      213: 5993089049925769160
+    second: RoadsEvilSpriteSheet_79
+  - first:
+      213: 1393078453509861298
+    second: RoadsEvilSpriteSheet_80
+  - first:
+      213: 431535816404442553
+    second: RoadsEvilSpriteSheet_81
+  - first:
+      213: -4994520427528365878
+    second: RoadsEvilSpriteSheet_82
+  - first:
+      213: -4170282643685415406
+    second: RoadsEvilSpriteSheet_83
+  - first:
+      213: 1080441502735419478
+    second: RoadsEvilSpriteSheet_84
+  - first:
+      213: 7215226205628276628
+    second: RoadsEvilSpriteSheet_85
+  - first:
+      213: -2145965254843947448
+    second: RoadsEvilSpriteSheet_86
+  - first:
+      213: -6674026063108821074
+    second: RoadsEvilSpriteSheet_87
+  - first:
+      213: 5576254217952720218
+    second: RoadsEvilSpriteSheet_88
+  - first:
+      213: 6707326173748917362
+    second: RoadsEvilSpriteSheet_89
+  - first:
+      213: -8221669878912189291
+    second: RoadsEvilSpriteSheet_90
+  - first:
+      213: -4135116181390048168
+    second: RoadsEvilSpriteSheet_91
+  - first:
+      213: 7825279743057937177
+    second: RoadsEvilSpriteSheet_92
+  - first:
+      213: 6155307093287668150
+    second: RoadsEvilSpriteSheet_93
+  - first:
+      213: -3545222749556127407
+    second: RoadsEvilSpriteSheet_94
+  - first:
+      213: 1178380325801378708
+    second: RoadsEvilSpriteSheet_95
+  - first:
+      213: 2999563372140930860
+    second: RoadsEvilSpriteSheet_96
+  - first:
+      213: 6094723278395725835
+    second: RoadsEvilSpriteSheet_97
+  - first:
+      213: -309993744127070826
+    second: RoadsEvilSpriteSheet_98
+  - first:
+      213: 838981231414226409
+    second: RoadsEvilSpriteSheet_99
+  - first:
+      213: 827529654017138341
+    second: RoadsEvilSpriteSheet_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 638
+        width: 195
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82621f78241ebe50800000000000000
+      internalID: 6826916249303409292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 667
+        width: 171
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87fec8a59ac76120800000000000000
+      internalID: 2407115269983893386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 740
+        width: 195
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7320b831420861d0800000000000000
+      internalID: -3357431043057507460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 638
+        width: 60
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2836affaec3a085c0800000000000000
+      internalID: -4215189143107771518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 638
+        width: 60
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3568fbd766a4f1ac0800000000000000
+      internalID: -3882302549713254829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 749
+        width: 127
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb556a14158214f70800000000000000
+      internalID: 9169654645761922491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 793
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186ff90402634f010800000000000000
+      internalID: 1221660911075325569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 790
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d21d47a80cfb4a0800000000000000
+      internalID: -6575325230039749302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 795
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166e33322a88b7460800000000000000
+      internalID: 7240531055884887649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 790
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118e86a93c5946bc0800000000000000
+      internalID: -3790740318997387247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 782
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e7f4ef005455430800000000000000
+      internalID: 3770996133561597555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 776
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5efe124dcf82f70800000000000000
+      internalID: 9162851429917910456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 749
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ed2a7f74dc27610800000000000000
+      internalID: 1617580925160447617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 778
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd535dcf38f019e0800000000000000
+      internalID: -1652548110333551140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 770
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a1971837ce7af20800000000000000
+      internalID: 3433973221730884244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 770
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e6d398071ab76f0800000000000000
+      internalID: -685777013532955057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 767
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67a01643fa847ca0800000000000000
+      internalID: -6020034024430327958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 771
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ca0f8a23042ead0800000000000000
+      internalID: -2674504642377765837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 768
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c249f0132ff6d4a50800000000000000
+      internalID: 6506980122616108076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 773
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78215011d8a1bb140800000000000000
+      internalID: 4736408626288464519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 768
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31b26a37aca8c3f0800000000000000
+      internalID: -880263892911869638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 761
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa220a89cdfd5c880800000000000000
+      internalID: -8591214575592922449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 758
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2d0d789c32af910800000000000000
+      internalID: 1871847943599870697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 763
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd74a206711fe1ea0800000000000000
+      internalID: -5900013379108845601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 758
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7641798fbe9fb6f00800000000000000
+      internalID: 1111256524960240743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 757
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2c25841f9a918b0800000000000000
+      internalID: -5180923042547449174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 738
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25895ef2a21e8c190800000000000000
+      internalID: -7941850371559417774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 732
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454283d4bd351b550800000000000000
+      internalID: 6174808765460128852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 755
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dbabd3a587915c0800000000000000
+      internalID: -4244228844841943660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 761
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c9758ffb204c890800000000000000
+      internalID: -7438817660980716525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 756
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4fc89522e6c84b0800000000000000
+      internalID: -5436849556332677983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 761
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a433a2319119870800000000000000
+      internalID: 8687752726277474893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 752
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801db13b333b85c60800000000000000
+      internalID: 7807186988676403464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 746
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8628082a6d176aa80800000000000000
+      internalID: -8455946083678256536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 744
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c107d6e26426800800000000000000
+      internalID: 604122465239571523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 740
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a7f71cc673a43d0800000000000000
+      internalID: -3221701643187815818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 745
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669d90baf25159fd0800000000000000
+      internalID: -2335937537244538522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 751
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f5250f5dc258b40800000000000000
+      internalID: 5441805022118698767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 746
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2235ee12d4f977e00800000000000000
+      internalID: 1042476992390124322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 725
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3873bf7930e51f0800000000000000
+      internalID: -1054401311468452944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 740
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7ed61a64b8ffcb0800000000000000
+      internalID: -4827987140045576261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 745
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea00c255a2648700800000000000000
+      internalID: 541666317388745442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 741
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f55c321a811b6d60800000000000000
+      internalID: 7884414857351288307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 745
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c733fb2eb570637b0800000000000000
+      internalID: -5244996624798764164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 704
+        width: 62
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8c5cd978983cbc0800000000000000
+      internalID: -3764013647991027497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 722
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335709abe819f4c10800000000000000
+      internalID: 2040009198423536947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 738
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17cbc249a75837e0800000000000000
+      internalID: -1785580867770661092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 735
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9aad6c922efe0b0800000000000000
+      internalID: -5697086334542632494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 731
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e5a919393f54330800000000000000
+      internalID: 3694626884455915027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 726
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107b91fc741842ab0800000000000000
+      internalID: -5033756338076141823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 736
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d90b4f675f698870800000000000000
+      internalID: 8685595777680738770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 730
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7e77bce693be540800000000000000
+      internalID: 5038183756166850470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 670
+        width: 195
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ab2e1774ca73bc0800000000000000
+      internalID: -3803381937437754866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 725
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0e2482d3269d440800000000000000
+      internalID: 4961104479333310637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 730
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf54c3d4580d4a250800000000000000
+      internalID: 5955113878235661819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 684
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067a42d1f4cf84820800000000000000
+      internalID: 2902847376561842016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 686
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79cc3dedf286af90800000000000000
+      internalID: -6942717748426520198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 691
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbd76b3dc1317f70800000000000000
+      internalID: 9183175872719870938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 694
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400b1d4c4898987c0800000000000000
+      internalID: -4068569585021767676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 697
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b30263abdc0dff50800000000000000
+      internalID: 6916698740189430705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 702
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea89da86abfd6ee90800000000000000
+      internalID: -6996658979360368466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 693
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbf263e34dfdd260800000000000000
+      internalID: 7124128653589543861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 687
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45d22186392b4940800000000000000
+      internalID: 5281360302093555021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 659
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281c75702633f4c70800000000000000
+      internalID: 8957434679986209154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 658
+        width: 64
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbbef63e6f08b0c0800000000000000
+      internalID: -4559877656669144102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 688
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134644a67afc44fb0800000000000000
+      internalID: -4664374996099636175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 677
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1358a0edc6f93aa0800000000000000
+      internalID: -6180637649491438822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 681
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff84fd8f07482940800000000000000
+      internalID: 5271541495968862207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 684
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929f10b10a67525a0800000000000000
+      internalID: -6546696053293188823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 687
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f24a3dcb7d432780800000000000000
+      internalID: -8709032060284943623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 567
+        width: 134
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6386a72ddc86b750800000000000000
+      internalID: 6320394008541954923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 566
+        width: 170
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319e6698211881830800000000000000
+      internalID: 4042122582179637523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 644
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464ba263a8e0a5a60800000000000000
+      internalID: 7663453702701364324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 653
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c225e84e9e1e57b0800000000000000
+      internalID: -5233712051781295419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 414
+        width: 127
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f838375a67004ba00800000000000000
+      internalID: 771241945769149327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 415
+        width: 128
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beba8301d29497890800000000000000
+      internalID: -7459850849868010517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 591
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cef28b888fa57e00800000000000000
+      internalID: 1041931889797168834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 600
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa07a85d656b47ed0800000000000000
+      internalID: -2417106615925051222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 576
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2608c0ecc17780040800000000000000
+      internalID: 4614068783840788578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 592
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7db18fcbabb2350800000000000000
+      internalID: 5993089049925769160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 597
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfa4bdf875355310800000000000000
+      internalID: 1393078453509861298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 511
+        width: 215
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd15a4e98f1df500800000000000000
+      internalID: 431535816404442553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 549
+        width: 68
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac85dbd1226efaab0800000000000000
+      internalID: -4994520427528365878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 579
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216672ad70e2026c0800000000000000
+      internalID: -4170282643685415406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 563
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658422382df7efe00800000000000000
+      internalID: 1080441502735419478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 413
+        width: 195
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f10909102a12460800000000000000
+      internalID: 7215226205628276628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 414
+        width: 195
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84622b478fff732e0800000000000000
+      internalID: -2145965254843947448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 377
+        width: 219
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf23b6f7a81163a0800000000000000
+      internalID: -6674026063108821074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 212
+        width: 187
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55785ebaa5d26d40800000000000000
+      internalID: 5576254217952720218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 212
+        width: 192
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274fbfa3e95351d50800000000000000
+      internalID: 6707326173748917362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 200
+        width: 153
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cf8ee2ec2c6ed80800000000000000
+      internalID: -8221669878912189291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 207
+        width: 195
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854c647edbd1d96c0800000000000000
+      internalID: -4135116181390048168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 315
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9134709577af89c60800000000000000
+      internalID: 7825279743057937177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 318
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b98ada603b0c6550800000000000000
+      internalID: 6155307093287668150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 338
+        width: 55
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159c21351b6dccec0800000000000000
+      internalID: -3545222749556127407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 335
+        width: 53
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49343b9b9a27a5010800000000000000
+      internalID: 1178380325801378708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 13
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27abbd9ef690a920800000000000000
+      internalID: 2999563372140930860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 193
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08d41dc78ec49450800000000000000
+      internalID: 6094723278395725835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 154
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d66b6055ea2bbf0800000000000000
+      internalID: -309993744127070826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 7
+        width: 195
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed2aaf1cf8a4ab00800000000000000
+      internalID: 838981231414226409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsEvilSpriteSheet_100
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 3
+        width: 163
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae1bccf5d9fb7b00800000000000000
+      internalID: 827529654017138341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RoadsEvilSpriteSheet_0: 6826916249303409292
+      RoadsEvilSpriteSheet_1: 2407115269983893386
+      RoadsEvilSpriteSheet_10: 3770996133561597555
+      RoadsEvilSpriteSheet_100: 827529654017138341
+      RoadsEvilSpriteSheet_11: 9162851429917910456
+      RoadsEvilSpriteSheet_12: 1617580925160447617
+      RoadsEvilSpriteSheet_13: -1652548110333551140
+      RoadsEvilSpriteSheet_14: 3433973221730884244
+      RoadsEvilSpriteSheet_15: -685777013532955057
+      RoadsEvilSpriteSheet_16: -6020034024430327958
+      RoadsEvilSpriteSheet_17: -2674504642377765837
+      RoadsEvilSpriteSheet_18: 6506980122616108076
+      RoadsEvilSpriteSheet_19: 4736408626288464519
+      RoadsEvilSpriteSheet_2: -3357431043057507460
+      RoadsEvilSpriteSheet_20: -880263892911869638
+      RoadsEvilSpriteSheet_21: -8591214575592922449
+      RoadsEvilSpriteSheet_22: 1871847943599870697
+      RoadsEvilSpriteSheet_23: -5900013379108845601
+      RoadsEvilSpriteSheet_24: 1111256524960240743
+      RoadsEvilSpriteSheet_25: -5180923042547449174
+      RoadsEvilSpriteSheet_26: -7941850371559417774
+      RoadsEvilSpriteSheet_27: 6174808765460128852
+      RoadsEvilSpriteSheet_28: -4244228844841943660
+      RoadsEvilSpriteSheet_29: -7438817660980716525
+      RoadsEvilSpriteSheet_3: -4215189143107771518
+      RoadsEvilSpriteSheet_30: -5436849556332677983
+      RoadsEvilSpriteSheet_31: 8687752726277474893
+      RoadsEvilSpriteSheet_32: 7807186988676403464
+      RoadsEvilSpriteSheet_33: -8455946083678256536
+      RoadsEvilSpriteSheet_34: 604122465239571523
+      RoadsEvilSpriteSheet_35: -3221701643187815818
+      RoadsEvilSpriteSheet_36: -2335937537244538522
+      RoadsEvilSpriteSheet_37: 5441805022118698767
+      RoadsEvilSpriteSheet_38: 1042476992390124322
+      RoadsEvilSpriteSheet_39: -1054401311468452944
+      RoadsEvilSpriteSheet_4: -3882302549713254829
+      RoadsEvilSpriteSheet_40: -4827987140045576261
+      RoadsEvilSpriteSheet_41: 541666317388745442
+      RoadsEvilSpriteSheet_42: 7884414857351288307
+      RoadsEvilSpriteSheet_43: -5244996624798764164
+      RoadsEvilSpriteSheet_44: -3764013647991027497
+      RoadsEvilSpriteSheet_45: 2040009198423536947
+      RoadsEvilSpriteSheet_46: -1785580867770661092
+      RoadsEvilSpriteSheet_47: -5697086334542632494
+      RoadsEvilSpriteSheet_48: 3694626884455915027
+      RoadsEvilSpriteSheet_49: -5033756338076141823
+      RoadsEvilSpriteSheet_5: 9169654645761922491
+      RoadsEvilSpriteSheet_50: 8685595777680738770
+      RoadsEvilSpriteSheet_51: 5038183756166850470
+      RoadsEvilSpriteSheet_52: -3803381937437754866
+      RoadsEvilSpriteSheet_53: 4961104479333310637
+      RoadsEvilSpriteSheet_54: 5955113878235661819
+      RoadsEvilSpriteSheet_55: 2902847376561842016
+      RoadsEvilSpriteSheet_56: -6942717748426520198
+      RoadsEvilSpriteSheet_57: 9183175872719870938
+      RoadsEvilSpriteSheet_58: -4068569585021767676
+      RoadsEvilSpriteSheet_59: 6916698740189430705
+      RoadsEvilSpriteSheet_6: 1221660911075325569
+      RoadsEvilSpriteSheet_60: -6996658979360368466
+      RoadsEvilSpriteSheet_61: 7124128653589543861
+      RoadsEvilSpriteSheet_62: 5281360302093555021
+      RoadsEvilSpriteSheet_63: 8957434679986209154
+      RoadsEvilSpriteSheet_64: -4559877656669144102
+      RoadsEvilSpriteSheet_65: -4664374996099636175
+      RoadsEvilSpriteSheet_66: -6180637649491438822
+      RoadsEvilSpriteSheet_67: 5271541495968862207
+      RoadsEvilSpriteSheet_68: -6546696053293188823
+      RoadsEvilSpriteSheet_69: -8709032060284943623
+      RoadsEvilSpriteSheet_7: -6575325230039749302
+      RoadsEvilSpriteSheet_70: 6320394008541954923
+      RoadsEvilSpriteSheet_71: 4042122582179637523
+      RoadsEvilSpriteSheet_72: 7663453702701364324
+      RoadsEvilSpriteSheet_73: -5233712051781295419
+      RoadsEvilSpriteSheet_74: 771241945769149327
+      RoadsEvilSpriteSheet_75: -7459850849868010517
+      RoadsEvilSpriteSheet_76: 1041931889797168834
+      RoadsEvilSpriteSheet_77: -2417106615925051222
+      RoadsEvilSpriteSheet_78: 4614068783840788578
+      RoadsEvilSpriteSheet_79: 5993089049925769160
+      RoadsEvilSpriteSheet_8: 7240531055884887649
+      RoadsEvilSpriteSheet_80: 1393078453509861298
+      RoadsEvilSpriteSheet_81: 431535816404442553
+      RoadsEvilSpriteSheet_82: -4994520427528365878
+      RoadsEvilSpriteSheet_83: -4170282643685415406
+      RoadsEvilSpriteSheet_84: 1080441502735419478
+      RoadsEvilSpriteSheet_85: 7215226205628276628
+      RoadsEvilSpriteSheet_86: -2145965254843947448
+      RoadsEvilSpriteSheet_87: -6674026063108821074
+      RoadsEvilSpriteSheet_88: 5576254217952720218
+      RoadsEvilSpriteSheet_89: 6707326173748917362
+      RoadsEvilSpriteSheet_9: -3790740318997387247
+      RoadsEvilSpriteSheet_90: -8221669878912189291
+      RoadsEvilSpriteSheet_91: -4135116181390048168
+      RoadsEvilSpriteSheet_92: 7825279743057937177
+      RoadsEvilSpriteSheet_93: 6155307093287668150
+      RoadsEvilSpriteSheet_94: -3545222749556127407
+      RoadsEvilSpriteSheet_95: 1178380325801378708
+      RoadsEvilSpriteSheet_96: 2999563372140930860
+      RoadsEvilSpriteSheet_97: 6094723278395725835
+      RoadsEvilSpriteSheet_98: -309993744127070826
+      RoadsEvilSpriteSheet_99: 838981231414226409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

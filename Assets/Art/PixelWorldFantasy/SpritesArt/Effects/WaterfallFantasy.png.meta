@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 8c2148c7cf62aac3297bcf172cc6eb58
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7864397384711607904
+    second: WaterfallFantasy_0
+  - first:
+      213: 1396727009993502703
+    second: WaterfallFantasy_1
+  - first:
+      213: -6864311642100551897
+    second: WaterfallFantasy_2
+  - first:
+      213: 6233929704810659812
+    second: WaterfallFantasy_3
+  - first:
+      213: -5632739413116492056
+    second: WaterfallFantasy_4
+  - first:
+      213: 2844602020562480525
+    second: WaterfallFantasy_5
+  - first:
+      213: -6814996949001819824
+    second: WaterfallFantasy_6
+  - first:
+      213: 1839970177699508408
+    second: WaterfallFantasy_7
+  - first:
+      213: -3616893059905168989
+    second: WaterfallFantasy_8
+  - first:
+      213: -4897981376622522005
+    second: WaterfallFantasy_9
+  - first:
+      213: 3845488774937470921
+    second: WaterfallFantasy_10
+  - first:
+      213: -9152626206249921024
+    second: WaterfallFantasy_11
+  - first:
+      213: 1187320498223630724
+    second: WaterfallFantasy_12
+  - first:
+      213: -8247265529045309430
+    second: WaterfallFantasy_13
+  - first:
+      213: -6256941788228418189
+    second: WaterfallFantasy_14
+  - first:
+      213: 8998992611066333520
+    second: WaterfallFantasy_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterfallFantasy_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 36
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9e0c7fe3c0cd290800000000000000
+      internalID: -7864397384711607904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 38
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef2bdeb0db226310800000000000000
+      internalID: 1396727009993502703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_2
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 20
+        width: 76
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fa4012ee01db0a0800000000000000
+      internalID: -6864311642100551897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_3
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 38
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efbef9a90e538650800000000000000
+      internalID: 6233929704810659812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 17
+        width: 76
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e669d8e85d74d1b0800000000000000
+      internalID: -5632739413116492056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_5
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 38
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d2cf2677e0a7720800000000000000
+      internalID: 2844602020562480525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_6
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 14
+        width: 77
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059206dd1644c61a0800000000000000
+      internalID: -6814996949001819824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_7
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 36
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b07717c023e88910800000000000000
+      internalID: 1839970177699508408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_8
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 16
+        width: 78
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9d6c5dce63ecdc0800000000000000
+      internalID: -3616893059905168989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_9
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 17
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b619fe973efd60cb0800000000000000
+      internalID: -4897981376622522005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 11
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c766e1aaabed5530800000000000000
+      internalID: 3845488774937470921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_11
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 15
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006da8645f65bf080800000000000000
+      internalID: -9152626206249921024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_12
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 8
+        width: 37
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489c823d3b53a7010800000000000000
+      internalID: 1187320498223630724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_13
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 11
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a082eec72b3db8d80800000000000000
+      internalID: -8247265529045309430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_14
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 10
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37509542890ea29a0800000000000000
+      internalID: -6256941788228418189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterfallFantasy_15
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 6
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05949fed918d2ec70800000000000000
+      internalID: 8998992611066333520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterfallFantasy_0: -7864397384711607904
+      WaterfallFantasy_1: 1396727009993502703
+      WaterfallFantasy_10: 3845488774937470921
+      WaterfallFantasy_11: -9152626206249921024
+      WaterfallFantasy_12: 1187320498223630724
+      WaterfallFantasy_13: -8247265529045309430
+      WaterfallFantasy_14: -6256941788228418189
+      WaterfallFantasy_15: 8998992611066333520
+      WaterfallFantasy_2: -6864311642100551897
+      WaterfallFantasy_3: 6233929704810659812
+      WaterfallFantasy_4: -5632739413116492056
+      WaterfallFantasy_5: 2844602020562480525
+      WaterfallFantasy_6: -6814996949001819824
+      WaterfallFantasy_7: 1839970177699508408
+      WaterfallFantasy_8: -3616893059905168989
+      WaterfallFantasy_9: -4897981376622522005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

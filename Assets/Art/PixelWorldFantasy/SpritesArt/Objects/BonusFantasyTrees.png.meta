@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 2adcacb9bbeb795459d30fe0a54f9cf3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6874271356637395112
+    second: BonusFantasyTrees_0
+  - first:
+      213: -1543064165094409899
+    second: BonusFantasyTrees_1
+  - first:
+      213: 4423795557267304746
+    second: BonusFantasyTrees_2
+  - first:
+      213: 8593777426882118178
+    second: BonusFantasyTrees_3
+  - first:
+      213: 5973691806651985550
+    second: BonusFantasyTrees_4
+  - first:
+      213: 8577034067605554383
+    second: BonusFantasyTrees_5
+  - first:
+      213: -8703556962471668803
+    second: BonusFantasyTrees_6
+  - first:
+      213: 4276806973516034213
+    second: BonusFantasyTrees_7
+  - first:
+      213: 8934902164753664543
+    second: BonusFantasyTrees_8
+  - first:
+      213: -4243234176666522062
+    second: BonusFantasyTrees_9
+  - first:
+      213: -6157956822461951205
+    second: BonusFantasyTrees_10
+  - first:
+      213: 6091871027114809477
+    second: BonusFantasyTrees_11
+  - first:
+      213: 5370995000169830553
+    second: BonusFantasyTrees_12
+  - first:
+      213: 7358820866397549232
+    second: BonusFantasyTrees_13
+  - first:
+      213: 8618016081274646002
+    second: BonusFantasyTrees_14
+  - first:
+      213: -4452470727694079252
+    second: BonusFantasyTrees_15
+  - first:
+      213: 8059244330541332177
+    second: BonusFantasyTrees_16
+  - first:
+      213: -7737461179481998676
+    second: BonusFantasyTrees_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BonusFantasyTrees_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 211
+        width: 149
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8574cf16f9ea990a0800000000000000
+      internalID: -6874271356637395112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_1
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 298
+        width: 57
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559b9ed315fe59ae0800000000000000
+      internalID: -1543064165094409899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 293
+        width: 68
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a217eddfe9a746d30800000000000000
+      internalID: 4423795557267304746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_3
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 181
+        width: 112
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2224418b90b334770800000000000000
+      internalID: 8593777426882118178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_4
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 224
+        width: 92
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e27255c01d6e250800000000000000
+      internalID: 5973691806651985550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_5
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 150
+        width: 56
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc48d0a9a0fb70770800000000000000
+      internalID: 8577034067605554383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_6
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 50
+        width: 117
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db39f795e01c63780800000000000000
+      internalID: -8703556962471668803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_7
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 8
+        width: 111
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0365d68454a5b30800000000000000
+      internalID: 4276806973516034213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_8
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 152
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ac2010e262ffb70800000000000000
+      internalID: 8934902164753664543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_9
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 154
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23eaef87ff00d15c0800000000000000
+      internalID: -4243234176666522062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_10
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 151
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1356fe65ea8a8aa0800000000000000
+      internalID: -6157956822461951205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_11
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 150
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5881cac4c6caa8450800000000000000
+      internalID: 6091871027114809477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 12
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9989583fe7b998a40800000000000000
+      internalID: 5370995000169830553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_13
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 13
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2bb5bd698cf1660800000000000000
+      internalID: 7358820866397549232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdaaf837f7599770800000000000000
+      internalID: 8618016081274646002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_15
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 4
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea28fe9675a532c0800000000000000
+      internalID: -4452470727694079252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_16
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 15
+        width: 79
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d63ff7d40038df60800000000000000
+      internalID: 8059244330541332177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BonusFantasyTrees_17
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 15
+        width: 79
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caab9955d040f9490800000000000000
+      internalID: -7737461179481998676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BonusFantasyTrees_0: -6874271356637395112
+      BonusFantasyTrees_1: -1543064165094409899
+      BonusFantasyTrees_10: -6157956822461951205
+      BonusFantasyTrees_11: 6091871027114809477
+      BonusFantasyTrees_12: 5370995000169830553
+      BonusFantasyTrees_13: 7358820866397549232
+      BonusFantasyTrees_14: 8618016081274646002
+      BonusFantasyTrees_15: -4452470727694079252
+      BonusFantasyTrees_16: 8059244330541332177
+      BonusFantasyTrees_17: -7737461179481998676
+      BonusFantasyTrees_2: 4423795557267304746
+      BonusFantasyTrees_3: 8593777426882118178
+      BonusFantasyTrees_4: 5973691806651985550
+      BonusFantasyTrees_5: 8577034067605554383
+      BonusFantasyTrees_6: -8703556962471668803
+      BonusFantasyTrees_7: 4276806973516034213
+      BonusFantasyTrees_8: 8934902164753664543
+      BonusFantasyTrees_9: -4243234176666522062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

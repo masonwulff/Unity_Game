@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 5db3809eb9544dba8ade965720c099d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4552603280752803150
+    second: DungeonTile_Cliff_0
+  - first:
+      213: 311408979383745896
+    second: DungeonTile_Cliff_1
+  - first:
+      213: 928964192429561479
+    second: DungeonTile_Cliff_2
+  - first:
+      213: -182232453848389357
+    second: DungeonTile_Cliff_3
+  - first:
+      213: -4343119293300280044
+    second: DungeonTile_Cliff_4
+  - first:
+      213: -931370187295387843
+    second: DungeonTile_Cliff_5
+  - first:
+      213: 2474702116423256650
+    second: DungeonTile_Cliff_6
+  - first:
+      213: 5172140023969034980
+    second: DungeonTile_Cliff_7
+  - first:
+      213: -1519649235566025575
+    second: DungeonTile_Cliff_8
+  - first:
+      213: 2246347461931501470
+    second: DungeonTile_Cliff_9
+  - first:
+      213: -2669485230708163629
+    second: DungeonTile_Cliff_10
+  - first:
+      213: 2769536724412379746
+    second: DungeonTile_Cliff_11
+  - first:
+      213: 8186547806106591943
+    second: DungeonTile_Cliff_12
+  - first:
+      213: 5813367097886259974
+    second: DungeonTile_Cliff_13
+  - first:
+      213: -8031886431487905127
+    second: DungeonTile_Cliff_14
+  - first:
+      213: 9117654445546925257
+    second: DungeonTile_Cliff_15
+  - first:
+      213: 6294712396214747540
+    second: DungeonTile_Cliff_16
+  - first:
+      213: 5616749962720445393
+    second: DungeonTile_Cliff_17
+  - first:
+      213: -4461812068049642100
+    second: DungeonTile_Cliff_18
+  - first:
+      213: 9168880043892099357
+    second: DungeonTile_Cliff_19
+  - first:
+      213: 395304809435869851
+    second: DungeonTile_Cliff_20
+  - first:
+      213: -364730490898848911
+    second: DungeonTile_Cliff_21
+  - first:
+      213: -5183328696915965217
+    second: DungeonTile_Cliff_22
+  - first:
+      213: -3526300596995521653
+    second: DungeonTile_Cliff_23
+  - first:
+      213: -8121403279734979550
+    second: DungeonTile_Cliff_24
+  - first:
+      213: 6941362746076028536
+    second: DungeonTile_Cliff_25
+  - first:
+      213: -6540535027803106198
+    second: DungeonTile_Cliff_26
+  - first:
+      213: 2559687324516709660
+    second: DungeonTile_Cliff_27
+  - first:
+      213: -6878115213997022748
+    second: DungeonTile_Cliff_28
+  - first:
+      213: 1102503972328684682
+    second: DungeonTile_Cliff_29
+  - first:
+      213: 8109452257194400374
+    second: DungeonTile_Cliff_30
+  - first:
+      213: -936348913188311323
+    second: DungeonTile_Cliff_31
+  - first:
+      213: 2414296019038117505
+    second: DungeonTile_Cliff_32
+  - first:
+      213: 6501516484775258004
+    second: DungeonTile_Cliff_33
+  - first:
+      213: -739003551210811423
+    second: DungeonTile_Cliff_34
+  - first:
+      213: -3527902014770688865
+    second: DungeonTile_Cliff_35
+  - first:
+      213: 5587929627913320624
+    second: DungeonTile_Cliff_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 141
+        width: 76
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d7c8820981e2f30800000000000000
+      internalID: 4552603280752803150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 255
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86df80c11d8525400800000000000000
+      internalID: 311408979383745896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 255
+        width: 76
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78652dad20854ec00800000000000000
+      internalID: 928964192429561479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319a1d97c84987df0800000000000000
+      internalID: -182232453848389357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415f0b973042ab3c0800000000000000
+      internalID: -4343119293300280044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_5
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 141
+        width: 76
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f8edfcfbb1313f0800000000000000
+      internalID: -931370187295387843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_6
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 255
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ac05e9678e75220800000000000000
+      internalID: 2474702116423256650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_7
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 225
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e23149d2f127c740800000000000000
+      internalID: 5172140023969034980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_8
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 223
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994a4ea521f19eae0800000000000000
+      internalID: -1519649235566025575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 223
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97078e6d11ac2f10800000000000000
+      internalID: 2246347461931501470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_10
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 244
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbfc72835514fad0800000000000000
+      internalID: -2669485230708163629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_11
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 244
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262bffa2afe5f6620800000000000000
+      internalID: 2769536724412379746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_12
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 244
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2acbffad57c9170800000000000000
+      internalID: 8186547806106591943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_13
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 244
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b3472339a3da050800000000000000
+      internalID: 5813367097886259974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_14
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 235
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99232e668d1098090800000000000000
+      internalID: -8031886431487905127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_15
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 244
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cce59b296a688e70800000000000000
+      internalID: 9117654445546925257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_16
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 235
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491c0a3d29f4b5750800000000000000
+      internalID: 6294712396214747540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_17
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 244
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d304201554b2fd40800000000000000
+      internalID: 5616749962720445393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_18
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 235
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d995550957412c0800000000000000
+      internalID: -4461812068049642100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_19
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d194b5432d76e3f70800000000000000
+      internalID: 9168880043892099357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_20
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92bd6831a76c7500800000000000000
+      internalID: 395304809435869851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_21
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173683b0d8730faf0800000000000000
+      internalID: -364730490898848911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_22
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 226
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda4c3a330e1118b0800000000000000
+      internalID: -5183328696915965217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_23
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 226
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8385d84a40101fc0800000000000000
+      internalID: -3526300596995521653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_24
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 226
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22444b10fbafa4f80800000000000000
+      internalID: -8121403279734979550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_25
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 226
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87eddf004aca45060800000000000000
+      internalID: 6941362746076028536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_26
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 226
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64dbc2ab0a5b35a0800000000000000
+      internalID: -6540535027803106198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_27
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 226
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1573e15f06d58320800000000000000
+      internalID: 2559687324516709660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 141
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e16f7997a60c80a0800000000000000
+      internalID: -6878115213997022748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_29
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 140
+        width: 12
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cbb128581ec4f00800000000000000
+      internalID: 1102503972328684682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 141
+        width: 19
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67adf09bcdf8a8070800000000000000
+      internalID: 8109452257194400374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_31
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 141
+        width: 18
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee669bdf9b6103f0800000000000000
+      internalID: -936348913188311323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_32
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 141
+        width: 129
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e1865107d418120800000000000000
+      internalID: 2414296019038117505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 193
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4972060ebc60a3a50800000000000000
+      internalID: 6501516484775258004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_34
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 31
+        width: 44
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efc3528f288eb5f0800000000000000
+      internalID: -739003551210811423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_35
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 45
+        width: 225
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c45372fcf5a0fc0800000000000000
+      internalID: -3527902014770688865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DungeonTile_Cliff_36
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 0
+        width: 76
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b877a5f3605c8d40800000000000000
+      internalID: 5587929627913320624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DungeonTile_Cliff_0: 4552603280752803150
+      DungeonTile_Cliff_1: 311408979383745896
+      DungeonTile_Cliff_10: -2669485230708163629
+      DungeonTile_Cliff_11: 2769536724412379746
+      DungeonTile_Cliff_12: 8186547806106591943
+      DungeonTile_Cliff_13: 5813367097886259974
+      DungeonTile_Cliff_14: -8031886431487905127
+      DungeonTile_Cliff_15: 9117654445546925257
+      DungeonTile_Cliff_16: 6294712396214747540
+      DungeonTile_Cliff_17: 5616749962720445393
+      DungeonTile_Cliff_18: -4461812068049642100
+      DungeonTile_Cliff_19: 9168880043892099357
+      DungeonTile_Cliff_2: 928964192429561479
+      DungeonTile_Cliff_20: 395304809435869851
+      DungeonTile_Cliff_21: -364730490898848911
+      DungeonTile_Cliff_22: -5183328696915965217
+      DungeonTile_Cliff_23: -3526300596995521653
+      DungeonTile_Cliff_24: -8121403279734979550
+      DungeonTile_Cliff_25: 6941362746076028536
+      DungeonTile_Cliff_26: -6540535027803106198
+      DungeonTile_Cliff_27: 2559687324516709660
+      DungeonTile_Cliff_28: -6878115213997022748
+      DungeonTile_Cliff_29: 1102503972328684682
+      DungeonTile_Cliff_3: -182232453848389357
+      DungeonTile_Cliff_30: 8109452257194400374
+      DungeonTile_Cliff_31: -936348913188311323
+      DungeonTile_Cliff_32: 2414296019038117505
+      DungeonTile_Cliff_33: 6501516484775258004
+      DungeonTile_Cliff_34: -739003551210811423
+      DungeonTile_Cliff_35: -3527902014770688865
+      DungeonTile_Cliff_36: 5587929627913320624
+      DungeonTile_Cliff_4: -4343119293300280044
+      DungeonTile_Cliff_5: -931370187295387843
+      DungeonTile_Cliff_6: 2474702116423256650
+      DungeonTile_Cliff_7: 5172140023969034980
+      DungeonTile_Cliff_8: -1519649235566025575
+      DungeonTile_Cliff_9: 2246347461931501470
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

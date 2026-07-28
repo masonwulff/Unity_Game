@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 41db6296dd3e470d1bed18aa3299403e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 854952672273673223
+    second: Lieutenant_SpriteSheet_0
+  - first:
+      213: 5214855328642686239
+    second: Lieutenant_SpriteSheet_1
+  - first:
+      213: 1620051857172959753
+    second: Lieutenant_SpriteSheet_2
+  - first:
+      213: -3339504660075623708
+    second: Lieutenant_SpriteSheet_3
+  - first:
+      213: 2525199202166072986
+    second: Lieutenant_SpriteSheet_4
+  - first:
+      213: -2580294096581201784
+    second: Lieutenant_SpriteSheet_5
+  - first:
+      213: -4743952046339943450
+    second: Lieutenant_SpriteSheet_6
+  - first:
+      213: 8295354403921578469
+    second: Lieutenant_SpriteSheet_7
+  - first:
+      213: -7280865267148664099
+    second: Lieutenant_SpriteSheet_8
+  - first:
+      213: 4537773011133677519
+    second: Lieutenant_SpriteSheet_9
+  - first:
+      213: -4484642758144472733
+    second: Lieutenant_SpriteSheet_10
+  - first:
+      213: 2930890504098808458
+    second: Lieutenant_SpriteSheet_11
+  - first:
+      213: -6398275682590440536
+    second: Lieutenant_SpriteSheet_12
+  - first:
+      213: 5516812724298184258
+    second: Lieutenant_SpriteSheet_13
+  - first:
+      213: -3100553132183145357
+    second: Lieutenant_SpriteSheet_14
+  - first:
+      213: 6704110371087750591
+    second: Lieutenant_SpriteSheet_15
+  - first:
+      213: 2991924552797156660
+    second: Lieutenant_SpriteSheet_16
+  - first:
+      213: -5055680529886080805
+    second: Lieutenant_SpriteSheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 351
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ca4aafce66ddb00800000000000000
+      internalID: 854952672273673223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 351
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ddccaba43ee5840800000000000000
+      internalID: 5214855328642686239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 351
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9029188a4949b7610800000000000000
+      internalID: 1620051857172959753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 351
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea4e628432b7a1d0800000000000000
+      internalID: -3339504660075623708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 267
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9665389b4f4b0320800000000000000
+      internalID: 2525199202166072986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 267
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8807d3da034f03cd0800000000000000
+      internalID: -2580294096581201784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 267
+        width: 40
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e39b669fb81a2eb0800000000000000
+      internalID: -4743952046339943450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 183
+        width: 69
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9c7b331e40f1370800000000000000
+      internalID: 8295354403921578469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 183
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2df1e7d9b25fa90800000000000000
+      internalID: -7280865267148664099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 183
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf3affe28869fe30800000000000000
+      internalID: 4537773011133677519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 183
+        width: 69
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36945401c2953c1c0800000000000000
+      internalID: -4484642758144472733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 99
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82006c826d9ca820800000000000000
+      internalID: 2930890504098808458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 96
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a34d2c8a22c437a0800000000000000
+      internalID: -6398275682590440536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 94
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246f52481f7af8c40800000000000000
+      internalID: 5516812724298184258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 89
+        width: 56
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374bffc8a5f98f4d0800000000000000
+      internalID: -3100553132183145357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 15
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb592b3dcd8c90d50800000000000000
+      internalID: 6704110371087750591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 15
+        width: 45
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4357e346783758920800000000000000
+      internalID: 2991924552797156660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lieutenant_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 15
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0184e185d96d9b0800000000000000
+      internalID: -5055680529886080805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lieutenant_SpriteSheet_0: 854952672273673223
+      Lieutenant_SpriteSheet_1: 5214855328642686239
+      Lieutenant_SpriteSheet_10: -4484642758144472733
+      Lieutenant_SpriteSheet_11: 2930890504098808458
+      Lieutenant_SpriteSheet_12: -6398275682590440536
+      Lieutenant_SpriteSheet_13: 5516812724298184258
+      Lieutenant_SpriteSheet_14: -3100553132183145357
+      Lieutenant_SpriteSheet_15: 6704110371087750591
+      Lieutenant_SpriteSheet_16: 2991924552797156660
+      Lieutenant_SpriteSheet_17: -5055680529886080805
+      Lieutenant_SpriteSheet_2: 1620051857172959753
+      Lieutenant_SpriteSheet_3: -3339504660075623708
+      Lieutenant_SpriteSheet_4: 2525199202166072986
+      Lieutenant_SpriteSheet_5: -2580294096581201784
+      Lieutenant_SpriteSheet_6: -4743952046339943450
+      Lieutenant_SpriteSheet_7: 8295354403921578469
+      Lieutenant_SpriteSheet_8: -7280865267148664099
+      Lieutenant_SpriteSheet_9: 4537773011133677519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

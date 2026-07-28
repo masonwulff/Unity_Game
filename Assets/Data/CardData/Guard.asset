@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad36c8b364ca2b847a4b4fed4a5ab383, type: 3}
+  m_Name: Guard
+  m_EditorClassIdentifier: 
+  <Image>k__BackingField: {fileID: -1864993167511783717, guid: d5568c3aa8842295ba2cce4a08c0e46d, type: 3}
+  <TowerPrefab>k__BackingField: {fileID: 6121685132774846566, guid: a1f78f53652066e42b38720e456d10b3, type: 3}
+  <Cost>k__BackingField: 2

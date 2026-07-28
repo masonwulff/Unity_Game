@@ -1,0 +1,6565 @@
+fileFormatVersion: 2
+guid: 38ff1f1cdd27b0f408eeafc82b2de264
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -525865588723744750
+    second: atlas_frame16x20_0
+  - first:
+      213: 244992065897010652
+    second: atlas_frame16x20_1
+  - first:
+      213: -3970223352061098272
+    second: atlas_frame16x20_2
+  - first:
+      213: 3449251155200735923
+    second: atlas_frame16x20_3
+  - first:
+      213: 3978169883817731423
+    second: atlas_frame16x20_4
+  - first:
+      213: -3068522074172367709
+    second: atlas_frame16x20_5
+  - first:
+      213: 838719685044736622
+    second: atlas_frame16x20_6
+  - first:
+      213: 1169965697993420925
+    second: atlas_frame16x20_7
+  - first:
+      213: -9174718400023425536
+    second: atlas_frame16x20_8
+  - first:
+      213: -7038760447040619175
+    second: atlas_frame16x20_9
+  - first:
+      213: 5689124553411793897
+    second: atlas_frame16x20_10
+  - first:
+      213: -1414710202996673171
+    second: atlas_frame16x20_11
+  - first:
+      213: 5011327257778250812
+    second: atlas_frame16x20_12
+  - first:
+      213: 3133112173705434113
+    second: atlas_frame16x20_13
+  - first:
+      213: 8986520464533020212
+    second: atlas_frame16x20_14
+  - first:
+      213: -1398817000457850175
+    second: atlas_frame16x20_15
+  - first:
+      213: -1730303114340018129
+    second: atlas_frame16x20_16
+  - first:
+      213: 5488234123860508626
+    second: atlas_frame16x20_17
+  - first:
+      213: -1672763415874301088
+    second: atlas_frame16x20_18
+  - first:
+      213: -4601308207406162828
+    second: atlas_frame16x20_19
+  - first:
+      213: 6712636704292814919
+    second: atlas_frame16x20_20
+  - first:
+      213: 1232578507211027009
+    second: atlas_frame16x20_21
+  - first:
+      213: -1709268914580102310
+    second: atlas_frame16x20_22
+  - first:
+      213: -4581392743305911694
+    second: atlas_frame16x20_23
+  - first:
+      213: 6431632110813537493
+    second: atlas_frame16x20_24
+  - first:
+      213: -7879420334352103319
+    second: atlas_frame16x20_25
+  - first:
+      213: -2277135948982961996
+    second: atlas_frame16x20_26
+  - first:
+      213: -5423449901521237122
+    second: atlas_frame16x20_27
+  - first:
+      213: -3315712583780039508
+    second: atlas_frame16x20_28
+  - first:
+      213: 5894180841028067638
+    second: atlas_frame16x20_29
+  - first:
+      213: -7207582179105240351
+    second: atlas_frame16x20_30
+  - first:
+      213: 1331166754719535341
+    second: atlas_frame16x20_31
+  - first:
+      213: -8279016568563383301
+    second: atlas_frame16x20_32
+  - first:
+      213: 4098052747752996705
+    second: atlas_frame16x20_33
+  - first:
+      213: -2262749247729394866
+    second: atlas_frame16x20_34
+  - first:
+      213: 8428718964211980077
+    second: atlas_frame16x20_35
+  - first:
+      213: 5967989018376885653
+    second: atlas_frame16x20_36
+  - first:
+      213: -2925105742401594905
+    second: atlas_frame16x20_37
+  - first:
+      213: -3999774402508151915
+    second: atlas_frame16x20_38
+  - first:
+      213: 1417493067394124314
+    second: atlas_frame16x20_39
+  - first:
+      213: -6086738914339966676
+    second: atlas_frame16x20_40
+  - first:
+      213: 783460280060211442
+    second: atlas_frame16x20_41
+  - first:
+      213: -5292529901290145790
+    second: atlas_frame16x20_42
+  - first:
+      213: -6642148213960808814
+    second: atlas_frame16x20_43
+  - first:
+      213: -935930369965772029
+    second: atlas_frame16x20_44
+  - first:
+      213: -4861361986153152801
+    second: atlas_frame16x20_45
+  - first:
+      213: 2637593618724841974
+    second: atlas_frame16x20_46
+  - first:
+      213: 7139141599648974580
+    second: atlas_frame16x20_47
+  - first:
+      213: 6831513676228877837
+    second: atlas_frame16x20_48
+  - first:
+      213: 3269483095564678950
+    second: atlas_frame16x20_49
+  - first:
+      213: -8963188082162199217
+    second: atlas_frame16x20_50
+  - first:
+      213: -6660218699218468494
+    second: atlas_frame16x20_51
+  - first:
+      213: -1729897844189819113
+    second: atlas_frame16x20_52
+  - first:
+      213: 1800017309200124813
+    second: atlas_frame16x20_53
+  - first:
+      213: 1194576818504617413
+    second: atlas_frame16x20_54
+  - first:
+      213: 8985409559012277606
+    second: atlas_frame16x20_55
+  - first:
+      213: 7793159601502656710
+    second: atlas_frame16x20_56
+  - first:
+      213: 7850076093889435646
+    second: atlas_frame16x20_57
+  - first:
+      213: 8776629170101593680
+    second: atlas_frame16x20_58
+  - first:
+      213: -7404111864763916457
+    second: atlas_frame16x20_59
+  - first:
+      213: 4516458544807898633
+    second: atlas_frame16x20_60
+  - first:
+      213: -8825349730730671988
+    second: atlas_frame16x20_61
+  - first:
+      213: -8499690296393324316
+    second: atlas_frame16x20_62
+  - first:
+      213: 3189697564413607559
+    second: atlas_frame16x20_63
+  - first:
+      213: -4343599339773761021
+    second: atlas_frame16x20_64
+  - first:
+      213: 7579367728215761139
+    second: atlas_frame16x20_65
+  - first:
+      213: -455859826495495260
+    second: atlas_frame16x20_66
+  - first:
+      213: 2176748923134815497
+    second: atlas_frame16x20_67
+  - first:
+      213: -5199012625833207560
+    second: atlas_frame16x20_68
+  - first:
+      213: -2754409427847819383
+    second: atlas_frame16x20_69
+  - first:
+      213: -1813670233898755347
+    second: atlas_frame16x20_70
+  - first:
+      213: 1213267126809434132
+    second: atlas_frame16x20_71
+  - first:
+      213: -7095682989402267457
+    second: atlas_frame16x20_72
+  - first:
+      213: -7305462889735787751
+    second: atlas_frame16x20_73
+  - first:
+      213: 4114329297149648254
+    second: atlas_frame16x20_74
+  - first:
+      213: 531761449422670159
+    second: atlas_frame16x20_75
+  - first:
+      213: -7028773324606683983
+    second: atlas_frame16x20_76
+  - first:
+      213: -3266409441644934803
+    second: atlas_frame16x20_77
+  - first:
+      213: -463192053583389112
+    second: atlas_frame16x20_78
+  - first:
+      213: 5974446268372825500
+    second: atlas_frame16x20_79
+  - first:
+      213: -5874737803106290977
+    second: atlas_frame16x20_80
+  - first:
+      213: -1265168911514820175
+    second: atlas_frame16x20_81
+  - first:
+      213: -746885379714382423
+    second: atlas_frame16x20_82
+  - first:
+      213: -7199511584266736561
+    second: atlas_frame16x20_83
+  - first:
+      213: 3598680259862079661
+    second: atlas_frame16x20_84
+  - first:
+      213: -7163767002350114226
+    second: atlas_frame16x20_85
+  - first:
+      213: -3353448102014350028
+    second: atlas_frame16x20_86
+  - first:
+      213: -7330877581836324156
+    second: atlas_frame16x20_87
+  - first:
+      213: -7858370073267229823
+    second: atlas_frame16x20_88
+  - first:
+      213: 9021915862958566324
+    second: atlas_frame16x20_89
+  - first:
+      213: 2655080387750989200
+    second: atlas_frame16x20_90
+  - first:
+      213: -1307001658887048014
+    second: atlas_frame16x20_91
+  - first:
+      213: 9173949372785783362
+    second: atlas_frame16x20_92
+  - first:
+      213: -6613443754206378128
+    second: atlas_frame16x20_93
+  - first:
+      213: 7616359646366292927
+    second: atlas_frame16x20_94
+  - first:
+      213: -1474566916561123305
+    second: atlas_frame16x20_95
+  - first:
+      213: -7510669065588316453
+    second: atlas_frame16x20_96
+  - first:
+      213: 1732681398502303188
+    second: atlas_frame16x20_97
+  - first:
+      213: -8363518966599841851
+    second: atlas_frame16x20_98
+  - first:
+      213: 1612747566181818677
+    second: atlas_frame16x20_99
+  - first:
+      213: 8377474088481197338
+    second: atlas_frame16x20_100
+  - first:
+      213: 1447112397977439495
+    second: atlas_frame16x20_101
+  - first:
+      213: 7551128550156764763
+    second: atlas_frame16x20_102
+  - first:
+      213: 3555191036496510031
+    second: atlas_frame16x20_103
+  - first:
+      213: -9116077380592510030
+    second: atlas_frame16x20_104
+  - first:
+      213: -5301632653334119284
+    second: atlas_frame16x20_105
+  - first:
+      213: 2044113592544698350
+    second: atlas_frame16x20_106
+  - first:
+      213: -828983155338855170
+    second: atlas_frame16x20_107
+  - first:
+      213: 8727122582582657367
+    second: atlas_frame16x20_108
+  - first:
+      213: -3272508966925796039
+    second: atlas_frame16x20_109
+  - first:
+      213: -6627671322629198436
+    second: atlas_frame16x20_110
+  - first:
+      213: 6237119142850225439
+    second: atlas_frame16x20_111
+  - first:
+      213: 3286166106800789645
+    second: atlas_frame16x20_112
+  - first:
+      213: 1153249818890236179
+    second: atlas_frame16x20_113
+  - first:
+      213: -2766641493020020138
+    second: atlas_frame16x20_114
+  - first:
+      213: 8160860234915025066
+    second: atlas_frame16x20_115
+  - first:
+      213: 7563219224803594953
+    second: atlas_frame16x20_116
+  - first:
+      213: 7272998953020045452
+    second: atlas_frame16x20_117
+  - first:
+      213: -4765857047902557721
+    second: atlas_frame16x20_118
+  - first:
+      213: -2776589557609985747
+    second: atlas_frame16x20_119
+  - first:
+      213: 219997154781697822
+    second: atlas_frame16x20_120
+  - first:
+      213: 6173711701963724690
+    second: atlas_frame16x20_121
+  - first:
+      213: -8377281987615423841
+    second: atlas_frame16x20_122
+  - first:
+      213: -1464020808125755018
+    second: atlas_frame16x20_123
+  - first:
+      213: 2848393714942791964
+    second: atlas_frame16x20_124
+  - first:
+      213: -880771296550577868
+    second: atlas_frame16x20_125
+  - first:
+      213: -7932818032050819142
+    second: atlas_frame16x20_126
+  - first:
+      213: -4899788367699416177
+    second: atlas_frame16x20_127
+  - first:
+      213: 7990389454356939209
+    second: atlas_frame16x20_128
+  - first:
+      213: -7328124426646395331
+    second: atlas_frame16x20_129
+  - first:
+      213: 1498273608001580648
+    second: atlas_frame16x20_130
+  - first:
+      213: 1445763573884280320
+    second: atlas_frame16x20_131
+  - first:
+      213: -9155826700255849452
+    second: atlas_frame16x20_132
+  - first:
+      213: 6225871862527557335
+    second: atlas_frame16x20_133
+  - first:
+      213: -662032201945737781
+    second: atlas_frame16x20_134
+  - first:
+      213: 3252565876802208923
+    second: atlas_frame16x20_135
+  - first:
+      213: -8403419206215107552
+    second: atlas_frame16x20_136
+  - first:
+      213: -5889683573784665057
+    second: atlas_frame16x20_137
+  - first:
+      213: -2084668093604948938
+    second: atlas_frame16x20_138
+  - first:
+      213: 6543106840358738696
+    second: atlas_frame16x20_139
+  - first:
+      213: 5338130954356673719
+    second: atlas_frame16x20_140
+  - first:
+      213: 3178164780784486827
+    second: atlas_frame16x20_141
+  - first:
+      213: -8216296616092762644
+    second: atlas_frame16x20_142
+  - first:
+      213: -3758882097975114405
+    second: atlas_frame16x20_143
+  - first:
+      213: -2440445710550238469
+    second: atlas_frame16x20_144
+  - first:
+      213: 3520280507193392759
+    second: atlas_frame16x20_145
+  - first:
+      213: 6140031589845477611
+    second: atlas_frame16x20_146
+  - first:
+      213: -9016126497260642781
+    second: atlas_frame16x20_147
+  - first:
+      213: 7341068088330223227
+    second: atlas_frame16x20_148
+  - first:
+      213: -6908240019597405011
+    second: atlas_frame16x20_149
+  - first:
+      213: 8441269503415986604
+    second: atlas_frame16x20_150
+  - first:
+      213: -1711193658472223865
+    second: atlas_frame16x20_151
+  - first:
+      213: 4949938040832757361
+    second: atlas_frame16x20_152
+  - first:
+      213: -3411207359525392380
+    second: atlas_frame16x20_153
+  - first:
+      213: 6846191462220133632
+    second: atlas_frame16x20_154
+  - first:
+      213: -4963524717622614756
+    second: atlas_frame16x20_155
+  - first:
+      213: -2113276747832945470
+    second: atlas_frame16x20_156
+  - first:
+      213: -1180999275680218421
+    second: atlas_frame16x20_157
+  - first:
+      213: 7632722986553248862
+    second: atlas_frame16x20_158
+  - first:
+      213: -5042614718854597622
+    second: atlas_frame16x20_159
+  - first:
+      213: 5189204397062924420
+    second: atlas_frame16x20_160
+  - first:
+      213: -2921080077541037499
+    second: atlas_frame16x20_161
+  - first:
+      213: -3707278045950951227
+    second: atlas_frame16x20_162
+  - first:
+      213: -3799187632565487085
+    second: atlas_frame16x20_163
+  - first:
+      213: -9207122133343798733
+    second: atlas_frame16x20_164
+  - first:
+      213: -2546509543450748729
+    second: atlas_frame16x20_165
+  - first:
+      213: -4559440262712652234
+    second: atlas_frame16x20_166
+  - first:
+      213: -8918372495551204251
+    second: atlas_frame16x20_167
+  - first:
+      213: -1866501157356909562
+    second: atlas_frame16x20_168
+  - first:
+      213: -6153552144299433994
+    second: atlas_frame16x20_169
+  - first:
+      213: -8139701726222986706
+    second: atlas_frame16x20_170
+  - first:
+      213: 5831412722223083802
+    second: atlas_frame16x20_171
+  - first:
+      213: -4143371336474779050
+    second: atlas_frame16x20_172
+  - first:
+      213: -876266891898751476
+    second: atlas_frame16x20_173
+  - first:
+      213: -9171466525234082623
+    second: atlas_frame16x20_174
+  - first:
+      213: 8795116920852092768
+    second: atlas_frame16x20_175
+  - first:
+      213: 1055848020596520144
+    second: atlas_frame16x20_176
+  - first:
+      213: -8680363918781057443
+    second: atlas_frame16x20_177
+  - first:
+      213: -2291451110168429863
+    second: atlas_frame16x20_178
+  - first:
+      213: -437134573050363265
+    second: atlas_frame16x20_179
+  - first:
+      213: -6608414067879674832
+    second: atlas_frame16x20_180
+  - first:
+      213: -593847598484450478
+    second: atlas_frame16x20_181
+  - first:
+      213: 3482406403751553568
+    second: atlas_frame16x20_182
+  - first:
+      213: -5961358677950386639
+    second: atlas_frame16x20_183
+  - first:
+      213: -3905920685060888161
+    second: atlas_frame16x20_184
+  - first:
+      213: -7460159090372996162
+    second: atlas_frame16x20_185
+  - first:
+      213: -8875129520564080906
+    second: atlas_frame16x20_186
+  - first:
+      213: 8091348006243550416
+    second: atlas_frame16x20_187
+  - first:
+      213: -5602035564914252006
+    second: atlas_frame16x20_188
+  - first:
+      213: 1238643828175120854
+    second: atlas_frame16x20_189
+  - first:
+      213: -7311546501671170940
+    second: atlas_frame16x20_190
+  - first:
+      213: 9108522027567730656
+    second: atlas_frame16x20_191
+  - first:
+      213: -7131078795820220795
+    second: atlas_frame16x20_192
+  - first:
+      213: 2194138970865531283
+    second: atlas_frame16x20_193
+  - first:
+      213: -1420084878559142310
+    second: atlas_frame16x20_194
+  - first:
+      213: -466276113700719655
+    second: atlas_frame16x20_195
+  - first:
+      213: -4148415175710982495
+    second: atlas_frame16x20_196
+  - first:
+      213: 7310886411332411162
+    second: atlas_frame16x20_197
+  - first:
+      213: -9017377102684030991
+    second: atlas_frame16x20_198
+  - first:
+      213: 4523355937290274872
+    second: atlas_frame16x20_199
+  - first:
+      213: -8215942726612354203
+    second: atlas_frame16x20_200
+  - first:
+      213: -6482067502232316662
+    second: atlas_frame16x20_201
+  - first:
+      213: -8595072249043384076
+    second: atlas_frame16x20_202
+  - first:
+      213: -879754405873339363
+    second: atlas_frame16x20_203
+  - first:
+      213: -5540350827666790360
+    second: atlas_frame16x20_204
+  - first:
+      213: -3778851594022869833
+    second: atlas_frame16x20_205
+  - first:
+      213: 7117275408486703328
+    second: atlas_frame16x20_206
+  - first:
+      213: -9027249621827076990
+    second: atlas_frame16x20_207
+  - first:
+      213: 7631580966720408336
+    second: atlas_frame16x20_208
+  - first:
+      213: -3690152622452018450
+    second: atlas_frame16x20_209
+  - first:
+      213: -3265830028733269454
+    second: atlas_frame16x20_210
+  - first:
+      213: -5190083461497958198
+    second: atlas_frame16x20_211
+  - first:
+      213: 7074565554934326230
+    second: atlas_frame16x20_212
+  - first:
+      213: -6796423126981999920
+    second: atlas_frame16x20_213
+  - first:
+      213: -2336065656130275094
+    second: atlas_frame16x20_214
+  - first:
+      213: 1400739629566057390
+    second: atlas_frame16x20_215
+  - first:
+      213: -9156117810400387125
+    second: atlas_frame16x20_216
+  - first:
+      213: 3214244241168183692
+    second: atlas_frame16x20_217
+  - first:
+      213: 6353968697320377360
+    second: atlas_frame16x20_218
+  - first:
+      213: 4663276751947415605
+    second: atlas_frame16x20_219
+  - first:
+      213: -6591320054693637642
+    second: atlas_frame16x20_220
+  - first:
+      213: -348863224514614165
+    second: atlas_frame16x20_221
+  - first:
+      213: -4569537306797199717
+    second: atlas_frame16x20_222
+  - first:
+      213: 8682165182893140106
+    second: atlas_frame16x20_223
+  - first:
+      213: -5644806605790942032
+    second: atlas_frame16x20_224
+  - first:
+      213: -6098897634220531927
+    second: atlas_frame16x20_225
+  - first:
+      213: 2618922795395496167
+    second: atlas_frame16x20_226
+  - first:
+      213: -8270150991138935817
+    second: atlas_frame16x20_227
+  - first:
+      213: -2977768238335629450
+    second: atlas_frame16x20_228
+  - first:
+      213: -8981596768483574696
+    second: atlas_frame16x20_229
+  - first:
+      213: -6773752243610709232
+    second: atlas_frame16x20_230
+  - first:
+      213: 8474979680753144317
+    second: atlas_frame16x20_231
+  - first:
+      213: -490822934245028528
+    second: atlas_frame16x20_232
+  - first:
+      213: -1365757985816780257
+    second: atlas_frame16x20_233
+  - first:
+      213: -8071223239284424484
+    second: atlas_frame16x20_234
+  - first:
+      213: 4187314691947640374
+    second: atlas_frame16x20_235
+  - first:
+      213: 3855259367799817901
+    second: atlas_frame16x20_236
+  - first:
+      213: 5309766375110069823
+    second: atlas_frame16x20_237
+  - first:
+      213: 2457065521770779378
+    second: atlas_frame16x20_238
+  - first:
+      213: 6467027111035386160
+    second: atlas_frame16x20_239
+  - first:
+      213: -5612685600379961326
+    second: atlas_frame16x20_240
+  - first:
+      213: -2127014885820135465
+    second: atlas_frame16x20_241
+  - first:
+      213: 3906411632168220623
+    second: atlas_frame16x20_242
+  - first:
+      213: -8574977875179049506
+    second: atlas_frame16x20_243
+  - first:
+      213: 1361495624644480271
+    second: atlas_frame16x20_244
+  - first:
+      213: 3215836759882003418
+    second: atlas_frame16x20_245
+  - first:
+      213: -432387344148346234
+    second: atlas_frame16x20_246
+  - first:
+      213: 1749194275356761172
+    second: atlas_frame16x20_247
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: atlas_frame16x20_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 299
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21005808800c3b8f0800000000000000
+      internalID: -525865588723744750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd594946cf2666300800000000000000
+      internalID: 244992065897010652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 299
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6007d75eee6e8c0800000000000000
+      internalID: -3970223352061098272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_3
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba78d696a33edf20800000000000000
+      internalID: 3449251155200735923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 299
+        width: 161
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55ec1d9e6c453730800000000000000
+      internalID: 3978169883817731423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acd2876e6b6a65d0800000000000000
+      internalID: -3068522074172367709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_6
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62183d1c1bb3ab00800000000000000
+      internalID: 838719685044736622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_7
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d703a448a9d8c3010800000000000000
+      internalID: 1169965697993420925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_8
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 279
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e0d54993adca080800000000000000
+      internalID: -9174718400023425536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_9
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 299
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95df2179aac415e90800000000000000
+      internalID: -7038760447040619175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_10
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3101993a4d3fe40800000000000000
+      internalID: 5689124553411793897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_11
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 279
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65334ad090fd5ce0800000000000000
+      internalID: -1414710202996673171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_12
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 299
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34ea1df69fcb8540800000000000000
+      internalID: 5011327257778250812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_13
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1041a2b0cec0b7b20800000000000000
+      internalID: 3133112173705434113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_14
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 299
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ed447ffb886bc70800000000000000
+      internalID: 8986520464533020212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 299
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2beed6957669ce0800000000000000
+      internalID: -1398817000457850175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_16
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 279
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28d20c2c7abcf7e0800000000000000
+      internalID: -1730303114340018129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_17
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 299
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dff1e49bdf1a2c40800000000000000
+      internalID: 5488234123860508626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 299
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0631b83398629c8e0800000000000000
+      internalID: -1672763415874301088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_19
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 299
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c577b609ed420c0800000000000000
+      internalID: -4601308207406162828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_20
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 279
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7404f997483182d50800000000000000
+      internalID: 6712636704292814919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_21
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 299
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14238103f9ffa1110800000000000000
+      internalID: 1232578507211027009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_22
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 299
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53e5d07af47748e0800000000000000
+      internalID: -1709268914580102310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_23
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 299
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272e2beb29f9b60c0800000000000000
+      internalID: -4581392743305911694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_24
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 279
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4690b145fb14950800000000000000
+      internalID: 6431632110813537493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_25
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 299
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96804fee3fca6a290800000000000000
+      internalID: -7879420334352103319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 259
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8399f4becf560e0800000000000000
+      internalID: -2277135948982961996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_27
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b03ba9c090cb4b0800000000000000
+      internalID: -5423449901521237122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_28
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca48f72f8f83cf1d0800000000000000
+      internalID: -3315712583780039508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_29
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 279
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63124670f365cc150800000000000000
+      internalID: 5894180841028067638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_30
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea0ffc023689fb90800000000000000
+      internalID: -7207582179105240351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_31
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 279
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de01edf4c11497210800000000000000
+      internalID: 1331166754719535341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 279
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3c4358b460b1d80800000000000000
+      internalID: -8279016568563383301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_33
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f71acf2453fd830800000000000000
+      internalID: 4098052747752996705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_34
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 279
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b9e493c891990e0800000000000000
+      internalID: -2262749247729394866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_35
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 279
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27147d9d33d8f470800000000000000
+      internalID: 8428718964211980077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_36
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 259
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59559c7746e82d250800000000000000
+      internalID: 5967989018376885653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_37
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 279
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e992bd33dfe767d0800000000000000
+      internalID: -2925105742401594905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_38
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5932dc46f52fd78c0800000000000000
+      internalID: -3999774402508151915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_39
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 259
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a0b914f62fba310800000000000000
+      internalID: 1417493067394124314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_40
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c213832d43f878ba0800000000000000
+      internalID: -6086738914339966676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_41
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 279
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0fd9849f86fda00800000000000000
+      internalID: 783460280060211442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_42
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 259
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208b77688182d86b0800000000000000
+      internalID: -5292529901290145790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_43
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 279
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296ee59146952d3a0800000000000000
+      internalID: -6642148213960808814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_44
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 279
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303b0bb8948e203f0800000000000000
+      internalID: -935930369965772029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_45
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 259
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdef0cab709f88cb0800000000000000
+      internalID: -4861361986153152801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_46
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 279
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f96ee1fb6d9a9420800000000000000
+      internalID: 2637593618724841974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_47
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 279
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f68a48c573531360800000000000000
+      internalID: 7139141599648974580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_48
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 259
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e58dd5e796ece50800000000000000
+      internalID: 6831513676228877837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_49
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 279
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627f64e8d898f5d20800000000000000
+      internalID: 3269483095564678950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_50
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 239
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4515b3adeb5c9380800000000000000
+      internalID: -8963188082162199217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_51
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 259
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2714ba261662293a0800000000000000
+      internalID: -6660218699218468494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_52
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 239
+        width: 98
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f0a5b731b2ef7e0800000000000000
+      internalID: -1729897844189819113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_53
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 259
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b8d60b432faf810800000000000000
+      internalID: 1800017309200124813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_54
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 259
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd42eb894df39010800000000000000
+      internalID: 1194576818504617413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_55
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 259
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d735e136692bc70800000000000000
+      internalID: 8985409559012277606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_56
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 219
+        width: 82
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c89d7d1e5dd62c60800000000000000
+      internalID: 7793159601502656710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_57
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 259
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7d01cad9211fc60800000000000000
+      internalID: 7850076093889435646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_58
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 259
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056ac39cab9dcc970800000000000000
+      internalID: 8776629170101593680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_59
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 239
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fdd77dc7f4f3990800000000000000
+      internalID: -7404111864763916457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_60
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 259
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e6d060e1fadae30800000000000000
+      internalID: 4516458544807898633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_61
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 239
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c808539bd2f068580800000000000000
+      internalID: -8825349730730671988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_62
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 259
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e824ae65b80b0a80800000000000000
+      internalID: -8499690296393324316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_63
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 259
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e3dcbf805144c20800000000000000
+      internalID: 3189697564413607559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_64
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 239
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ae922f96f68b3c0800000000000000
+      internalID: -4343599339773761021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_65
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 259
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f02c56aac25f2960800000000000000
+      internalID: 7579367728215761139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_66
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 259
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a36d5e27e57ca9f0800000000000000
+      internalID: -455859826495495260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_67
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 239
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d2aa8dc9d553e10800000000000000
+      internalID: 2176748923134815497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_68
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 259
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8d076ff8569d7b0800000000000000
+      internalID: -5199012625833207560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fc427083f56c9d0800000000000000
+      internalID: -2754409427847819383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 97
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dead3c0188c84d6e0800000000000000
+      internalID: -1813670233898755347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_71
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 239
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418922f060466d010800000000000000
+      internalID: 1213267126809434132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_72
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 219
+        width: 50
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb065e96ae1178d90800000000000000
+      internalID: -7095682989402267457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_73
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 219
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bef713538cd9a90800000000000000
+      internalID: -7305462889735787751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_74
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 239
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d569572b8091930800000000000000
+      internalID: 4114329297149648254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_75
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 219
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49c51a8832316700800000000000000
+      internalID: 531761449422670159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_76
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 239
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4c31cb6e7c47e90800000000000000
+      internalID: -7028773324606683983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_77
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 239
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6985c34be16ba2d0800000000000000
+      internalID: -3266409441644934803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_78
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 219
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ed06708496299f0800000000000000
+      internalID: -463192053583389112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_79
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 239
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9535042a3f79e250800000000000000
+      internalID: 5974446268372825500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_80
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 239
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd27a41081db87ea0800000000000000
+      internalID: -5874737803106290977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_81
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 219
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1aa400497317ee0800000000000000
+      internalID: -1265168911514820175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_82
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 239
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5013e44b782a5f0800000000000000
+      internalID: -746885379714382423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_83
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ca877db52361c90800000000000000
+      internalID: -7199511584266736561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_84
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da82a4531a411f130800000000000000
+      internalID: 3598680259862079661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_85
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 199
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4aa14bdddf259c90800000000000000
+      internalID: -7163767002350114226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_86
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d0ab2f7b82671d0800000000000000
+      internalID: -3353448102014350028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_87
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 199
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c275c21ead734a90800000000000000
+      internalID: -7330877581836324156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_88
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ba855cd0671f290800000000000000
+      internalID: -7858370073267229823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_89
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb6b1d5da8443d70800000000000000
+      internalID: 9021915862958566324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_90
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 199
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d0102ab8db8d420800000000000000
+      internalID: 2655080387750989200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_91
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4f0318ae89cdde0800000000000000
+      internalID: -1307001658887048014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_92
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 219
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2427050595a605f70800000000000000
+      internalID: 9173949372785783362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_93
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 199
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077c080f1f35834a0800000000000000
+      internalID: -6613443754206378128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_94
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 219
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb5843cebeb2b960800000000000000
+      internalID: 7616359646366292927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_95
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 219
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718c4d4b339498be0800000000000000
+      internalID: -1474566916561123305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_96
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6e710374eb4c790800000000000000
+      internalID: -7510669065588316453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_97
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 219
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d528a24d88bb0810800000000000000
+      internalID: 1732681398502303188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_98
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 219
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7039bcfcfceeb80800000000000000
+      internalID: -8363518966599841851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_99
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 199
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531a4a2ed51a16610800000000000000
+      internalID: 1612747566181818677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_100
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 219
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d06f63c44c24470800000000000000
+      internalID: 8377474088481197338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_101
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d428f0f0d251410800000000000000
+      internalID: 1447112397977439495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_102
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b568765a86ffac860800000000000000
+      internalID: 7551128550156764763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_103
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cf6075963965130800000000000000
+      internalID: 3555191036496510031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_104
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb5fc0ebef2d7180800000000000000
+      internalID: -9116077380592510030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_105
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c7868e031dc66b0800000000000000
+      internalID: -5301632653334119284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_106
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef9c247b762e5c10800000000000000
+      internalID: 2044113592544698350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_107
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 199
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcbe3d563cde74f0800000000000000
+      internalID: -828983155338855170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_108
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 179
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751012620c7fc1970800000000000000
+      internalID: 8727122582582657367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_109
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 199
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d7b1ede66b592d0800000000000000
+      internalID: -3272508966925796039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_110
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9da4a60c08c504a0800000000000000
+      internalID: -6627671322629198436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_111
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 179
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15606390d2be8650800000000000000
+      internalID: 6237119142850225439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_112
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d881accc9aeca9d20800000000000000
+      internalID: 3286166106800789645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_113
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3117c30a99a210010800000000000000
+      internalID: 1153249818890236179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_114
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 179
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6527fab683aea99d0800000000000000
+      internalID: -2766641493020020138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_115
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa098b34523314170800000000000000
+      internalID: 8160860234915025066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_116
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 199
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2d2d430d3f5f860800000000000000
+      internalID: 7563219224803594953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_117
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 179
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c883c868302eee460800000000000000
+      internalID: 7272998953020045452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_118
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 199
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9e979f3464cddb0800000000000000
+      internalID: -4765857047902557721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_119
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 199
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29099322829779d0800000000000000
+      internalID: -2776589557609985747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_120
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e171c562f369d0300800000000000000
+      internalID: 219997154781697822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_121
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 199
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297583d451e6da550800000000000000
+      internalID: 6173711701963724690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_122
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 199
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9287e0ca6aedbb80800000000000000
+      internalID: -8377281987615423841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_123
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 179
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67152ebe4d0ceabe0800000000000000
+      internalID: -1464020808125755018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_124
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 199
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11de970ef6878720800000000000000
+      internalID: 2848393714942791964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 179
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4391ebc1c2fd6c3f0800000000000000
+      internalID: -880771296550577868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 159
+        width: 97
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf2ccb9708f8e190800000000000000
+      internalID: -7932818032050819142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_127
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 179
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b6fa49074700cb0800000000000000
+      internalID: -4899788367699416177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_128
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 179
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c109f3bfd093ee60800000000000000
+      internalID: 7990389454356939209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_129
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 179
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36e0e7f8a54d4a90800000000000000
+      internalID: -7328124426646395331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_130
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 179
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ee64588efeac410800000000000000
+      internalID: 1498273608001580648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_131
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 159
+        width: 48
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e529a7f42601410800000000000000
+      internalID: 1445763573884280320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_132
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 179
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41496323028ffe080800000000000000
+      internalID: -9155826700255849452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_133
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 159
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7defd0f097db66650800000000000000
+      internalID: 6225871862527557335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_134
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 159
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5972d483dffc6f0800000000000000
+      internalID: -662032201945737781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_135
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 159
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b944a5f9e6f632d20800000000000000
+      internalID: 3252565876802208923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_136
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 139
+        width: 145
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c7ad251ce016b80800000000000000
+      internalID: -8403419206215107552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_137
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 179
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14ac199ef3a34ea0800000000000000
+      internalID: -5889683573784665057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_138
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 179
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6341616f965c113e0800000000000000
+      internalID: -2084668093604948938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_139
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 179
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bd2032109cdca50800000000000000
+      internalID: 6543106840358738696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_140
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 179
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc42f202d9d41a40800000000000000
+      internalID: 5338130954356673719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_141
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 179
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9015c870c1b1c20800000000000000
+      internalID: 3178164780784486827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_142
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 179
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedfb8c62c9d9fd80800000000000000
+      internalID: -8216296616092762644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 139
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b554e95b5a4c5dbc0800000000000000
+      internalID: -3758882097975114405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_144
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 119
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfaf6096e8bc12ed0800000000000000
+      internalID: -2440445710550238469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_145
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 139
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e7ef4587c8ad030800000000000000
+      internalID: 3520280507193392759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_146
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 119
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8aa6e1336c53550800000000000000
+      internalID: 6140031589845477611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_147
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 139
+        width: 161
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32edac068b840e280800000000000000
+      internalID: -9016126497260642781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_148
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 119
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ef0ec1886b0e560800000000000000
+      internalID: 7341068088330223227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_149
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 119
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da452c8bd400120a0800000000000000
+      internalID: -6908240019597405011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_150
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 119
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9a27cb3e9652570800000000000000
+      internalID: 8441269503415986604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_151
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bacd41f6e9048e0800000000000000
+      internalID: -1711193658472223865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_152
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 139
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e87081c66b1b440800000000000000
+      internalID: 4949938040832757361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_153
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 119
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4007a48daf4f8a0d0800000000000000
+      internalID: -3411207359525392380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_154
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 139
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00571f9bcde820f50800000000000000
+      internalID: 6846191462220133632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_155
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 119
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15ab3431940e1bb0800000000000000
+      internalID: -4963524717622614756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_156
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 119
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c413559ef12ca2e0800000000000000
+      internalID: -2113276747832945470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_157
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 139
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2461d7a6f3c9fe0800000000000000
+      internalID: -1180999275680218421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_158
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c077acd11ece960800000000000000
+      internalID: 7632722986553248862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_159
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 119
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04f38f41a8050ab0800000000000000
+      internalID: -5042614718854597622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_160
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488a4d1d7e1c30840800000000000000
+      internalID: 5189204397062924420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_161
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a22b1652d3677d0800000000000000
+      internalID: -2921080077541037499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_162
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 119
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c04d7b524a1d8cc0800000000000000
+      internalID: -3707278045950951227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_163
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a70e52af2964bc0800000000000000
+      internalID: -3799187632565487085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_164
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33af76e733bb93080800000000000000
+      internalID: -9207122133343798733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_165
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 119
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8d97def0bf8acd0800000000000000
+      internalID: -2546509543450748729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_166
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 119
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e066eec3d99b0c0800000000000000
+      internalID: -4559440262712652234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_167
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5647e0487739b3480800000000000000
+      internalID: -8918372495551204251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_168
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 99
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cc2e6261bd816e0800000000000000
+      internalID: -1866501157356909562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_169
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 99
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff503c7de03a9aa0800000000000000
+      internalID: -6153552144299433994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_170
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 119
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2258dee768f90f80800000000000000
+      internalID: -8139701726222986706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_171
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 99
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11fcc689f65de050800000000000000
+      internalID: 5831412722223083802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_172
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 119
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652a2e4d8b9cf76c0800000000000000
+      internalID: -4143371336474779050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_173
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 119
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0670fb87efd6d3f0800000000000000
+      internalID: -876266891898751476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_174
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 99
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc490ea9c768b080800000000000000
+      internalID: -9171466525234082623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_175
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 119
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0679a61bd388e0a70800000000000000
+      internalID: 8795116920852092768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_176
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 119
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4747c3e2027ae00800000000000000
+      internalID: 1055848020596520144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_177
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 99
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56ffe3a107298780800000000000000
+      internalID: -8680363918781057443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_178
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 119
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da7c3e1b512330e0800000000000000
+      internalID: -2291451110168429863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_179
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 99
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f728a4efb6cfee9f0800000000000000
+      internalID: -437134573050363265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_180
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 99
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c765b0b623a44a0800000000000000
+      internalID: -6608414067879674832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_181
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 99
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2539d9961ca32c7f0800000000000000
+      internalID: -593847598484450478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_182
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 79
+        width: 145
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a28237c2ef35030800000000000000
+      internalID: 3482406403751553568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_183
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 79
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e2316fddff44da0800000000000000
+      internalID: -5961358677950386639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_184
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 99
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f996816d4d16bc9c0800000000000000
+      internalID: -3905920685060888161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_185
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 79
+        width: 98
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb39a6a35d0387890800000000000000
+      internalID: -7460159090372996162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_186
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 99
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fee13739b435d480800000000000000
+      internalID: -8875129520564080906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_187
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 99
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d44632542e3a4070800000000000000
+      internalID: 8091348006243550416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_188
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 99
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176e26a5529142b0800000000000000
+      internalID: -5602035564914252006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_189
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 59
+        width: 241
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9ab95cffb803110800000000000000
+      internalID: 1238643828175120854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_190
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 99
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cc329e13b288a90800000000000000
+      internalID: -7311546501671170940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_191
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 99
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efcef96688f76e70800000000000000
+      internalID: 9108522027567730656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_192
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 79
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58eb0d50e91590d90800000000000000
+      internalID: -7131078795820220795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_193
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399f74ad4c5237e10800000000000000
+      internalID: 2194138970865531283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_194
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 97
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e149ea358da4ce0800000000000000
+      internalID: -1420084878559142310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_195
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 79
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d37e9358547789f0800000000000000
+      internalID: -466276113700719655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_196
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 59
+        width: 50
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae38ee706edd66c0800000000000000
+      internalID: -4148415175710982495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_197
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 39
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fd2b4d47c757560800000000000000
+      internalID: 7310886411332411162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_198
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 19
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7f6cc1d47dbd280800000000000000
+      internalID: -9017377102684030991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_199
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 39
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83847da524036ce30800000000000000
+      internalID: 4523355937290274872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_200
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 39
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bf05dbe9b1bfd80800000000000000
+      internalID: -8215942726612354203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_201
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 39
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05d65f33f11b06a0800000000000000
+      internalID: -6482067502232316662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_202
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 19
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f883f0045b28b880800000000000000
+      internalID: -8595072249043384076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_203
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 39
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14b55c670c7ac3f0800000000000000
+      internalID: -879754405873339363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_204
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 39
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82821e9b648bc13b0800000000000000
+      internalID: -5540350827666790360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_205
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 39
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b429571f72de8bc0800000000000000
+      internalID: -3778851594022869833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_206
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 19
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0297b6644a5c260800000000000000
+      internalID: 7117275408486703328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_207
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 39
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cb7302c44c8b280800000000000000
+      internalID: -9027249621827076990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_208
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 39
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b80049472d8e960800000000000000
+      internalID: 7631580966720408336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_209
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 19
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee275cbbdb1f9ccc0800000000000000
+      internalID: -3690152622452018450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_210
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 39
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23abc8854e07da2d0800000000000000
+      internalID: -3265830028733269454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_211
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 19
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0d8ca079e19f7b0800000000000000
+      internalID: -5190083461497958198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_212
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 39
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3231ab3e7ed2260800000000000000
+      internalID: 7074565554934326230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_213
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 19
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d20dfccc214ea1a0800000000000000
+      internalID: -6796423126981999920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_214
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 39
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae87d5aa9a0a49fd0800000000000000
+      internalID: -2336065656130275094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_215
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabd81b854d607310800000000000000
+      internalID: 1400739629566057390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_216
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf1575dc5feee080800000000000000
+      internalID: -9156117810400387125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_217
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 19
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81bc288b1a4b9c20800000000000000
+      internalID: 3214244241168183692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_218
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 39
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c8bbd8dd4dd2850800000000000000
+      internalID: 6353968697320377360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_219
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530c921bf7947b040800000000000000
+      internalID: 4663276751947415605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_220
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1d313255de684a0800000000000000
+      internalID: -6591320054693637642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_221
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ceb93eeb6982bf0800000000000000
+      internalID: -348863224514614165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_222
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e2578a70eb590c0800000000000000
+      internalID: -4569537306797199717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_223
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 19
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a882c97db3f3d7870800000000000000
+      internalID: 8682165182893140106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_224
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 39
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc6d0cac4e99a1b0800000000000000
+      internalID: -5644806605790942032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_225
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f90de3aec5c5ba0800000000000000
+      internalID: -6098897634220531927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_226
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8b8b12868485420800000000000000
+      internalID: 2618922795395496167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_227
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fba15e9d758a3d80800000000000000
+      internalID: -8270150991138935817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_228
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677609a6097dca6d0800000000000000
+      internalID: -2977768238335629450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_229
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 19
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c7dba5355fa5380800000000000000
+      internalID: -8981596768483574696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_230
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 39
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013141b293ccef1a0800000000000000
+      internalID: -6773752243610709232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_231
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1d1f50e1d2d9570800000000000000
+      internalID: 8474979680753144317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_232
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dc5bc442f3039f0800000000000000
+      internalID: -490822934245028528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_233
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12ec36195adb0de0800000000000000
+      internalID: -1365757985816780257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_234
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0039f1a314dff80800000000000000
+      internalID: -8071223239284424484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_235
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 19
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6363058e6845c1a30800000000000000
+      internalID: 4187314691947640374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_236
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 39
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da684be08f1a08530800000000000000
+      internalID: 3855259367799817901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_237
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 19
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ecfb4c26410b940800000000000000
+      internalID: 5309766375110069823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_238
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 39
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2d10fe210491220800000000000000
+      internalID: 2457065521770779378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_239
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039b51ac4ee7fb950800000000000000
+      internalID: 6467027111035386160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_240
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 97
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21007690f2cbb12b0800000000000000
+      internalID: -5612685600379961326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_241
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 19
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d709b21b335b72e0800000000000000
+      internalID: -2127014885820135465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_242
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 19
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc737d1beac563630800000000000000
+      internalID: 3906411632168220623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_243
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 19
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd6e110e0f8ff880800000000000000
+      internalID: -8574977875179049506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_244
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 19
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0dce2e9e0105e210800000000000000
+      internalID: 1361495624644480271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_245
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3f860be72f0ac20800000000000000
+      internalID: 3215836759882003418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_246
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 19
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ac9aa500adff9f0800000000000000
+      internalID: -432387344148346234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: atlas_frame16x20_247
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0
+        width: 241
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c59c10de2664810800000000000000
+      internalID: 1749194275356761172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      atlas_frame16x20_0: -525865588723744750
+      atlas_frame16x20_1: 244992065897010652
+      atlas_frame16x20_10: 5689124553411793897
+      atlas_frame16x20_100: 8377474088481197338
+      atlas_frame16x20_101: 1447112397977439495
+      atlas_frame16x20_102: 7551128550156764763
+      atlas_frame16x20_103: 3555191036496510031
+      atlas_frame16x20_104: -9116077380592510030
+      atlas_frame16x20_105: -5301632653334119284
+      atlas_frame16x20_106: 2044113592544698350
+      atlas_frame16x20_107: -828983155338855170
+      atlas_frame16x20_108: 8727122582582657367
+      atlas_frame16x20_109: -3272508966925796039
+      atlas_frame16x20_11: -1414710202996673171
+      atlas_frame16x20_110: -6627671322629198436
+      atlas_frame16x20_111: 6237119142850225439
+      atlas_frame16x20_112: 3286166106800789645
+      atlas_frame16x20_113: 1153249818890236179
+      atlas_frame16x20_114: -2766641493020020138
+      atlas_frame16x20_115: 8160860234915025066
+      atlas_frame16x20_116: 7563219224803594953
+      atlas_frame16x20_117: 7272998953020045452
+      atlas_frame16x20_118: -4765857047902557721
+      atlas_frame16x20_119: -2776589557609985747
+      atlas_frame16x20_12: 5011327257778250812
+      atlas_frame16x20_120: 219997154781697822
+      atlas_frame16x20_121: 6173711701963724690
+      atlas_frame16x20_122: -8377281987615423841
+      atlas_frame16x20_123: -1464020808125755018
+      atlas_frame16x20_124: 2848393714942791964
+      atlas_frame16x20_125: -880771296550577868
+      atlas_frame16x20_126: -7932818032050819142
+      atlas_frame16x20_127: -4899788367699416177
+      atlas_frame16x20_128: 7990389454356939209
+      atlas_frame16x20_129: -7328124426646395331
+      atlas_frame16x20_13: 3133112173705434113
+      atlas_frame16x20_130: 1498273608001580648
+      atlas_frame16x20_131: 1445763573884280320
+      atlas_frame16x20_132: -9155826700255849452
+      atlas_frame16x20_133: 6225871862527557335
+      atlas_frame16x20_134: -662032201945737781
+      atlas_frame16x20_135: 3252565876802208923
+      atlas_frame16x20_136: -8403419206215107552
+      atlas_frame16x20_137: -5889683573784665057
+      atlas_frame16x20_138: -2084668093604948938
+      atlas_frame16x20_139: 6543106840358738696
+      atlas_frame16x20_14: 8986520464533020212
+      atlas_frame16x20_140: 5338130954356673719
+      atlas_frame16x20_141: 3178164780784486827
+      atlas_frame16x20_142: -8216296616092762644
+      atlas_frame16x20_143: -3758882097975114405
+      atlas_frame16x20_144: -2440445710550238469
+      atlas_frame16x20_145: 3520280507193392759
+      atlas_frame16x20_146: 6140031589845477611
+      atlas_frame16x20_147: -9016126497260642781
+      atlas_frame16x20_148: 7341068088330223227
+      atlas_frame16x20_149: -6908240019597405011
+      atlas_frame16x20_15: -1398817000457850175
+      atlas_frame16x20_150: 8441269503415986604
+      atlas_frame16x20_151: -1711193658472223865
+      atlas_frame16x20_152: 4949938040832757361
+      atlas_frame16x20_153: -3411207359525392380
+      atlas_frame16x20_154: 6846191462220133632
+      atlas_frame16x20_155: -4963524717622614756
+      atlas_frame16x20_156: -2113276747832945470
+      atlas_frame16x20_157: -1180999275680218421
+      atlas_frame16x20_158: 7632722986553248862
+      atlas_frame16x20_159: -5042614718854597622
+      atlas_frame16x20_16: -1730303114340018129
+      atlas_frame16x20_160: 5189204397062924420
+      atlas_frame16x20_161: -2921080077541037499
+      atlas_frame16x20_162: -3707278045950951227
+      atlas_frame16x20_163: -3799187632565487085
+      atlas_frame16x20_164: -9207122133343798733
+      atlas_frame16x20_165: -2546509543450748729
+      atlas_frame16x20_166: -4559440262712652234
+      atlas_frame16x20_167: -8918372495551204251
+      atlas_frame16x20_168: -1866501157356909562
+      atlas_frame16x20_169: -6153552144299433994
+      atlas_frame16x20_17: 5488234123860508626
+      atlas_frame16x20_170: -8139701726222986706
+      atlas_frame16x20_171: 5831412722223083802
+      atlas_frame16x20_172: -4143371336474779050
+      atlas_frame16x20_173: -876266891898751476
+      atlas_frame16x20_174: -9171466525234082623
+      atlas_frame16x20_175: 8795116920852092768
+      atlas_frame16x20_176: 1055848020596520144
+      atlas_frame16x20_177: -8680363918781057443
+      atlas_frame16x20_178: -2291451110168429863
+      atlas_frame16x20_179: -437134573050363265
+      atlas_frame16x20_18: -1672763415874301088
+      atlas_frame16x20_180: -6608414067879674832
+      atlas_frame16x20_181: -593847598484450478
+      atlas_frame16x20_182: 3482406403751553568
+      atlas_frame16x20_183: -5961358677950386639
+      atlas_frame16x20_184: -3905920685060888161
+      atlas_frame16x20_185: -7460159090372996162
+      atlas_frame16x20_186: -8875129520564080906
+      atlas_frame16x20_187: 8091348006243550416
+      atlas_frame16x20_188: -5602035564914252006
+      atlas_frame16x20_189: 1238643828175120854
+      atlas_frame16x20_19: -4601308207406162828
+      atlas_frame16x20_190: -7311546501671170940
+      atlas_frame16x20_191: 9108522027567730656
+      atlas_frame16x20_192: -7131078795820220795
+      atlas_frame16x20_193: 2194138970865531283
+      atlas_frame16x20_194: -1420084878559142310
+      atlas_frame16x20_195: -466276113700719655
+      atlas_frame16x20_196: -4148415175710982495
+      atlas_frame16x20_197: 7310886411332411162
+      atlas_frame16x20_198: -9017377102684030991
+      atlas_frame16x20_199: 4523355937290274872
+      atlas_frame16x20_2: -3970223352061098272
+      atlas_frame16x20_20: 6712636704292814919
+      atlas_frame16x20_200: -8215942726612354203
+      atlas_frame16x20_201: -6482067502232316662
+      atlas_frame16x20_202: -8595072249043384076
+      atlas_frame16x20_203: -879754405873339363
+      atlas_frame16x20_204: -5540350827666790360
+      atlas_frame16x20_205: -3778851594022869833
+      atlas_frame16x20_206: 7117275408486703328
+      atlas_frame16x20_207: -9027249621827076990
+      atlas_frame16x20_208: 7631580966720408336
+      atlas_frame16x20_209: -3690152622452018450
+      atlas_frame16x20_21: 1232578507211027009
+      atlas_frame16x20_210: -3265830028733269454
+      atlas_frame16x20_211: -5190083461497958198
+      atlas_frame16x20_212: 7074565554934326230
+      atlas_frame16x20_213: -6796423126981999920
+      atlas_frame16x20_214: -2336065656130275094
+      atlas_frame16x20_215: 1400739629566057390
+      atlas_frame16x20_216: -9156117810400387125
+      atlas_frame16x20_217: 3214244241168183692
+      atlas_frame16x20_218: 6353968697320377360
+      atlas_frame16x20_219: 4663276751947415605
+      atlas_frame16x20_22: -1709268914580102310
+      atlas_frame16x20_220: -6591320054693637642
+      atlas_frame16x20_221: -348863224514614165
+      atlas_frame16x20_222: -4569537306797199717
+      atlas_frame16x20_223: 8682165182893140106
+      atlas_frame16x20_224: -5644806605790942032
+      atlas_frame16x20_225: -6098897634220531927
+      atlas_frame16x20_226: 2618922795395496167
+      atlas_frame16x20_227: -8270150991138935817
+      atlas_frame16x20_228: -2977768238335629450
+      atlas_frame16x20_229: -8981596768483574696
+      atlas_frame16x20_23: -4581392743305911694
+      atlas_frame16x20_230: -6773752243610709232
+      atlas_frame16x20_231: 8474979680753144317
+      atlas_frame16x20_232: -490822934245028528
+      atlas_frame16x20_233: -1365757985816780257
+      atlas_frame16x20_234: -8071223239284424484
+      atlas_frame16x20_235: 4187314691947640374
+      atlas_frame16x20_236: 3855259367799817901
+      atlas_frame16x20_237: 5309766375110069823
+      atlas_frame16x20_238: 2457065521770779378
+      atlas_frame16x20_239: 6467027111035386160
+      atlas_frame16x20_24: 6431632110813537493
+      atlas_frame16x20_240: -5612685600379961326
+      atlas_frame16x20_241: -2127014885820135465
+      atlas_frame16x20_242: 3906411632168220623
+      atlas_frame16x20_243: -8574977875179049506
+      atlas_frame16x20_244: 1361495624644480271
+      atlas_frame16x20_245: 3215836759882003418
+      atlas_frame16x20_246: -432387344148346234
+      atlas_frame16x20_247: 1749194275356761172
+      atlas_frame16x20_25: -7879420334352103319
+      atlas_frame16x20_26: -2277135948982961996
+      atlas_frame16x20_27: -5423449901521237122
+      atlas_frame16x20_28: -3315712583780039508
+      atlas_frame16x20_29: 5894180841028067638
+      atlas_frame16x20_3: 3449251155200735923
+      atlas_frame16x20_30: -7207582179105240351
+      atlas_frame16x20_31: 1331166754719535341
+      atlas_frame16x20_32: -8279016568563383301
+      atlas_frame16x20_33: 4098052747752996705
+      atlas_frame16x20_34: -2262749247729394866
+      atlas_frame16x20_35: 8428718964211980077
+      atlas_frame16x20_36: 5967989018376885653
+      atlas_frame16x20_37: -2925105742401594905
+      atlas_frame16x20_38: -3999774402508151915
+      atlas_frame16x20_39: 1417493067394124314
+      atlas_frame16x20_4: 3978169883817731423
+      atlas_frame16x20_40: -6086738914339966676
+      atlas_frame16x20_41: 783460280060211442
+      atlas_frame16x20_42: -5292529901290145790
+      atlas_frame16x20_43: -6642148213960808814
+      atlas_frame16x20_44: -935930369965772029
+      atlas_frame16x20_45: -4861361986153152801
+      atlas_frame16x20_46: 2637593618724841974
+      atlas_frame16x20_47: 7139141599648974580
+      atlas_frame16x20_48: 6831513676228877837
+      atlas_frame16x20_49: 3269483095564678950
+      atlas_frame16x20_5: -3068522074172367709
+      atlas_frame16x20_50: -8963188082162199217
+      atlas_frame16x20_51: -6660218699218468494
+      atlas_frame16x20_52: -1729897844189819113
+      atlas_frame16x20_53: 1800017309200124813
+      atlas_frame16x20_54: 1194576818504617413
+      atlas_frame16x20_55: 8985409559012277606
+      atlas_frame16x20_56: 7793159601502656710
+      atlas_frame16x20_57: 7850076093889435646
+      atlas_frame16x20_58: 8776629170101593680
+      atlas_frame16x20_59: -7404111864763916457
+      atlas_frame16x20_6: 838719685044736622
+      atlas_frame16x20_60: 4516458544807898633
+      atlas_frame16x20_61: -8825349730730671988
+      atlas_frame16x20_62: -8499690296393324316
+      atlas_frame16x20_63: 3189697564413607559
+      atlas_frame16x20_64: -4343599339773761021
+      atlas_frame16x20_65: 7579367728215761139
+      atlas_frame16x20_66: -455859826495495260
+      atlas_frame16x20_67: 2176748923134815497
+      atlas_frame16x20_68: -5199012625833207560
+      atlas_frame16x20_69: -2754409427847819383
+      atlas_frame16x20_7: 1169965697993420925
+      atlas_frame16x20_70: -1813670233898755347
+      atlas_frame16x20_71: 1213267126809434132
+      atlas_frame16x20_72: -7095682989402267457
+      atlas_frame16x20_73: -7305462889735787751
+      atlas_frame16x20_74: 4114329297149648254
+      atlas_frame16x20_75: 531761449422670159
+      atlas_frame16x20_76: -7028773324606683983
+      atlas_frame16x20_77: -3266409441644934803
+      atlas_frame16x20_78: -463192053583389112
+      atlas_frame16x20_79: 5974446268372825500
+      atlas_frame16x20_8: -9174718400023425536
+      atlas_frame16x20_80: -5874737803106290977
+      atlas_frame16x20_81: -1265168911514820175
+      atlas_frame16x20_82: -746885379714382423
+      atlas_frame16x20_83: -7199511584266736561
+      atlas_frame16x20_84: 3598680259862079661
+      atlas_frame16x20_85: -7163767002350114226
+      atlas_frame16x20_86: -3353448102014350028
+      atlas_frame16x20_87: -7330877581836324156
+      atlas_frame16x20_88: -7858370073267229823
+      atlas_frame16x20_89: 9021915862958566324
+      atlas_frame16x20_9: -7038760447040619175
+      atlas_frame16x20_90: 2655080387750989200
+      atlas_frame16x20_91: -1307001658887048014
+      atlas_frame16x20_92: 9173949372785783362
+      atlas_frame16x20_93: -6613443754206378128
+      atlas_frame16x20_94: 7616359646366292927
+      atlas_frame16x20_95: -1474566916561123305
+      atlas_frame16x20_96: -7510669065588316453
+      atlas_frame16x20_97: 1732681398502303188
+      atlas_frame16x20_98: -8363518966599841851
+      atlas_frame16x20_99: 1612747566181818677
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

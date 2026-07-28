@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: bc9821c438bff512bbf75d0e1d84e434
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1348791204017382800
+    second: BoatWaves_0
+  - first:
+      213: 3478802000179203479
+    second: BoatWaves_1
+  - first:
+      213: 5765596444192509939
+    second: BoatWaves_2
+  - first:
+      213: 3890050517801346449
+    second: BoatWaves_3
+  - first:
+      213: 6491990465124323464
+    second: BoatWaves_4
+  - first:
+      213: -8558659399883178424
+    second: BoatWaves_5
+  - first:
+      213: -1582271182694631380
+    second: BoatWaves_6
+  - first:
+      213: 2586513662898762319
+    second: BoatWaves_7
+  - first:
+      213: 2113431334071281015
+    second: BoatWaves_8
+  - first:
+      213: -1465179337742575619
+    second: BoatWaves_9
+  - first:
+      213: 2493916238511778010
+    second: BoatWaves_10
+  - first:
+      213: 1751151806548051560
+    second: BoatWaves_11
+  - first:
+      213: 8791000016154701133
+    second: BoatWaves_12
+  - first:
+      213: 2230648453396056435
+    second: BoatWaves_13
+  - first:
+      213: -7545399079533332295
+    second: BoatWaves_14
+  - first:
+      213: 9100399901814649942
+    second: BoatWaves_15
+  - first:
+      213: -5253333715187393259
+    second: BoatWaves_16
+  - first:
+      213: 8919562247796732661
+    second: BoatWaves_17
+  - first:
+      213: -1386959463770135605
+    second: BoatWaves_18
+  - first:
+      213: -1100790456331428249
+    second: BoatWaves_19
+  - first:
+      213: 3509790716805129245
+    second: BoatWaves_20
+  - first:
+      213: -3654151063184548238
+    second: BoatWaves_21
+  - first:
+      213: -587941992717064836
+    second: BoatWaves_22
+  - first:
+      213: -8364395129311291312
+    second: BoatWaves_23
+  - first:
+      213: -7389331674567623331
+    second: BoatWaves_24
+  - first:
+      213: -9123503350413222693
+    second: BoatWaves_25
+  - first:
+      213: 3925834281346967400
+    second: BoatWaves_26
+  - first:
+      213: 6969429940893622581
+    second: BoatWaves_27
+  - first:
+      213: 7230161692039116648
+    second: BoatWaves_28
+  - first:
+      213: -7823508705392678685
+    second: BoatWaves_29
+  - first:
+      213: -7892589422175974351
+    second: BoatWaves_30
+  - first:
+      213: 6749838945901813719
+    second: BoatWaves_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BoatWaves_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 73
+        width: 59
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095a0af247ed7b210800000000000000
+      internalID: 1348791204017382800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 103
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d8998dcff274030800000000000000
+      internalID: 3478802000179203479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 106
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff89562b63830050800000000000000
+      internalID: 5765596444192509939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_3
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 78
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195afd7e55c3cf530800000000000000
+      internalID: 3890050517801346449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_4
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 103
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88055f69eee281a50800000000000000
+      internalID: 6491990465124323464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 83
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84eb76c1f98893980800000000000000
+      internalID: -8558659399883178424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_6
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 102
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2836291eb4aa0ae0800000000000000
+      internalID: -1582271182694631380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_7
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 109
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4276c3f87425e320800000000000000
+      internalID: 2586513662898762319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_8
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 81
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775af74d99a645d10800000000000000
+      internalID: 2113431334071281015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_9
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 109
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df79c99b723aaabe0800000000000000
+      internalID: -1465179337742575619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_10
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 76
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8a2180b9b2c9220800000000000000
+      internalID: 2493916238511778010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_11
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 76
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86684114a475d4810800000000000000
+      internalID: 1751151806548051560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_12
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 78
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4daa5f10f7eff970800000000000000
+      internalID: 8791000016154701133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_13
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 77
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379427b23fad4fe10800000000000000
+      internalID: 2230648453396056435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_14
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 77
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b83bdfa38b594790800000000000000
+      internalID: -7545399079533332295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_15
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 73
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65479a5ae7d1b4e70800000000000000
+      internalID: 9100399901814649942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 8
+        width: 59
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d1ca3c1d86817b0800000000000000
+      internalID: -5253333715187393259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_17
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 39
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2b8e34b96a8cb70800000000000000
+      internalID: 8919562247796732661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 42
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc36d1457b780cce0800000000000000
+      internalID: -1386959463770135605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_19
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 14
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e993689e439b0f0800000000000000
+      internalID: -1100790456331428249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_20
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 39
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14222faf0845b030800000000000000
+      internalID: 3509790716805129245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_21
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 19
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ed443f7f8d94dc0800000000000000
+      internalID: -3654151063184548238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_22
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 38
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7560976fd537d7f0800000000000000
+      internalID: -587941992717064836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_23
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 45
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058946442f2bbeb80800000000000000
+      internalID: -8364395129311291312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_24
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 17
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5dbad90ef1d37990800000000000000
+      internalID: -7389331674567623331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_25
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 45
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc988b8a0ec26180800000000000000
+      internalID: -9123503350413222693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_26
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 12
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867acba9a7d5b7630800000000000000
+      internalID: 3925834281346967400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_27
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 12
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531afe90b9368b060800000000000000
+      internalID: 6969429940893622581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_28
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 14
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867f0aa70c1b65460800000000000000
+      internalID: 7230161692039116648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_29
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 13
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8a4ed78405d6390800000000000000
+      internalID: -7823508705392678685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_30
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 13
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c023dbcb3e77290800000000000000
+      internalID: -7892589422175974351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoatWaves_31
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 9
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df139552ce3cad50800000000000000
+      internalID: 6749838945901813719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BoatWaves_0: 1348791204017382800
+      BoatWaves_1: 3478802000179203479
+      BoatWaves_10: 2493916238511778010
+      BoatWaves_11: 1751151806548051560
+      BoatWaves_12: 8791000016154701133
+      BoatWaves_13: 2230648453396056435
+      BoatWaves_14: -7545399079533332295
+      BoatWaves_15: 9100399901814649942
+      BoatWaves_16: -5253333715187393259
+      BoatWaves_17: 8919562247796732661
+      BoatWaves_18: -1386959463770135605
+      BoatWaves_19: -1100790456331428249
+      BoatWaves_2: 5765596444192509939
+      BoatWaves_20: 3509790716805129245
+      BoatWaves_21: -3654151063184548238
+      BoatWaves_22: -587941992717064836
+      BoatWaves_23: -8364395129311291312
+      BoatWaves_24: -7389331674567623331
+      BoatWaves_25: -9123503350413222693
+      BoatWaves_26: 3925834281346967400
+      BoatWaves_27: 6969429940893622581
+      BoatWaves_28: 7230161692039116648
+      BoatWaves_29: -7823508705392678685
+      BoatWaves_3: 3890050517801346449
+      BoatWaves_30: -7892589422175974351
+      BoatWaves_31: 6749838945901813719
+      BoatWaves_4: 6491990465124323464
+      BoatWaves_5: -8558659399883178424
+      BoatWaves_6: -1582271182694631380
+      BoatWaves_7: 2586513662898762319
+      BoatWaves_8: 2113431334071281015
+      BoatWaves_9: -1465179337742575619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

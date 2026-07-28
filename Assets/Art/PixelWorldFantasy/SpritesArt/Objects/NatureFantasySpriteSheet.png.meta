@@ -1,0 +1,3549 @@
+fileFormatVersion: 2
+guid: c5a0018448f9785e3bf76340d11f7d98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8359940759511016314
+    second: NatureFantasySpriteSheet_0
+  - first:
+      213: -1711221757317603856
+    second: NatureFantasySpriteSheet_1
+  - first:
+      213: 8312295617546229301
+    second: NatureFantasySpriteSheet_2
+  - first:
+      213: -847383399875960714
+    second: NatureFantasySpriteSheet_3
+  - first:
+      213: 9027927724783737614
+    second: NatureFantasySpriteSheet_4
+  - first:
+      213: 6192406430304141751
+    second: NatureFantasySpriteSheet_5
+  - first:
+      213: -3444284563072364538
+    second: NatureFantasySpriteSheet_6
+  - first:
+      213: 5571097406302871070
+    second: NatureFantasySpriteSheet_7
+  - first:
+      213: 7936574749411842027
+    second: NatureFantasySpriteSheet_8
+  - first:
+      213: -3330807211219939381
+    second: NatureFantasySpriteSheet_9
+  - first:
+      213: 9099596594601140381
+    second: NatureFantasySpriteSheet_10
+  - first:
+      213: -4968325459891315706
+    second: NatureFantasySpriteSheet_11
+  - first:
+      213: -2640084892608103609
+    second: NatureFantasySpriteSheet_12
+  - first:
+      213: 7546572360224111539
+    second: NatureFantasySpriteSheet_13
+  - first:
+      213: -7442902859705899332
+    second: NatureFantasySpriteSheet_14
+  - first:
+      213: 7476241446057580658
+    second: NatureFantasySpriteSheet_15
+  - first:
+      213: 5116154896453742892
+    second: NatureFantasySpriteSheet_16
+  - first:
+      213: -2503497247303110404
+    second: NatureFantasySpriteSheet_17
+  - first:
+      213: 5709998691765834261
+    second: NatureFantasySpriteSheet_18
+  - first:
+      213: -1020547898315699870
+    second: NatureFantasySpriteSheet_19
+  - first:
+      213: -2259796316088251832
+    second: NatureFantasySpriteSheet_20
+  - first:
+      213: -8245146618777867187
+    second: NatureFantasySpriteSheet_21
+  - first:
+      213: 288212926939668455
+    second: NatureFantasySpriteSheet_22
+  - first:
+      213: -7153249012397503979
+    second: NatureFantasySpriteSheet_23
+  - first:
+      213: 7456992180908109991
+    second: NatureFantasySpriteSheet_24
+  - first:
+      213: -3634373042464815679
+    second: NatureFantasySpriteSheet_25
+  - first:
+      213: -3542383831737124645
+    second: NatureFantasySpriteSheet_26
+  - first:
+      213: -793601470926843457
+    second: NatureFantasySpriteSheet_27
+  - first:
+      213: -7695204343415391316
+    second: NatureFantasySpriteSheet_28
+  - first:
+      213: -5806676167422122801
+    second: NatureFantasySpriteSheet_29
+  - first:
+      213: -3374513278558715918
+    second: NatureFantasySpriteSheet_30
+  - first:
+      213: -6685130641974819574
+    second: NatureFantasySpriteSheet_31
+  - first:
+      213: 5139973136832812574
+    second: NatureFantasySpriteSheet_32
+  - first:
+      213: -7684154239957106905
+    second: NatureFantasySpriteSheet_33
+  - first:
+      213: 7682436385523701664
+    second: NatureFantasySpriteSheet_34
+  - first:
+      213: 3456885221595881743
+    second: NatureFantasySpriteSheet_35
+  - first:
+      213: 38043691327582972
+    second: NatureFantasySpriteSheet_36
+  - first:
+      213: -8350653660701982249
+    second: NatureFantasySpriteSheet_37
+  - first:
+      213: 1255377450598442848
+    second: NatureFantasySpriteSheet_38
+  - first:
+      213: -5169925136894588038
+    second: NatureFantasySpriteSheet_39
+  - first:
+      213: 6074674968527184238
+    second: NatureFantasySpriteSheet_40
+  - first:
+      213: 5277562936328444232
+    second: NatureFantasySpriteSheet_41
+  - first:
+      213: -7017410529167403079
+    second: NatureFantasySpriteSheet_42
+  - first:
+      213: 184077554418423195
+    second: NatureFantasySpriteSheet_43
+  - first:
+      213: -1756441984461460312
+    second: NatureFantasySpriteSheet_44
+  - first:
+      213: 1144427571425360632
+    second: NatureFantasySpriteSheet_45
+  - first:
+      213: 5444466063966004924
+    second: NatureFantasySpriteSheet_46
+  - first:
+      213: 4533107187844451618
+    second: NatureFantasySpriteSheet_47
+  - first:
+      213: -1316948603981027333
+    second: NatureFantasySpriteSheet_48
+  - first:
+      213: 8967573651494846347
+    second: NatureFantasySpriteSheet_49
+  - first:
+      213: -7223876652777878002
+    second: NatureFantasySpriteSheet_50
+  - first:
+      213: 2890908773889857249
+    second: NatureFantasySpriteSheet_51
+  - first:
+      213: 8817488790851679552
+    second: NatureFantasySpriteSheet_52
+  - first:
+      213: -973556589570275917
+    second: NatureFantasySpriteSheet_53
+  - first:
+      213: 6057021118299507660
+    second: NatureFantasySpriteSheet_54
+  - first:
+      213: 6078577266784634599
+    second: NatureFantasySpriteSheet_55
+  - first:
+      213: 843941504231086899
+    second: NatureFantasySpriteSheet_56
+  - first:
+      213: -892087345890461437
+    second: NatureFantasySpriteSheet_57
+  - first:
+      213: 8853680355094339331
+    second: NatureFantasySpriteSheet_58
+  - first:
+      213: 567594548509729104
+    second: NatureFantasySpriteSheet_59
+  - first:
+      213: -9023393203576899023
+    second: NatureFantasySpriteSheet_60
+  - first:
+      213: -5574699236667207216
+    second: NatureFantasySpriteSheet_61
+  - first:
+      213: -6901720700060851828
+    second: NatureFantasySpriteSheet_62
+  - first:
+      213: 2083163097233402877
+    second: NatureFantasySpriteSheet_63
+  - first:
+      213: 7069224373355538815
+    second: NatureFantasySpriteSheet_64
+  - first:
+      213: 373144426265984
+    second: NatureFantasySpriteSheet_65
+  - first:
+      213: -6802404279294039297
+    second: NatureFantasySpriteSheet_66
+  - first:
+      213: 6609237812008381529
+    second: NatureFantasySpriteSheet_67
+  - first:
+      213: -302782532793653205
+    second: NatureFantasySpriteSheet_68
+  - first:
+      213: -1659500747799961663
+    second: NatureFantasySpriteSheet_69
+  - first:
+      213: 3405929916156655068
+    second: NatureFantasySpriteSheet_70
+  - first:
+      213: -5343357401803067396
+    second: NatureFantasySpriteSheet_71
+  - first:
+      213: 5758092623576780477
+    second: NatureFantasySpriteSheet_72
+  - first:
+      213: 8816829882179617563
+    second: NatureFantasySpriteSheet_73
+  - first:
+      213: 4199799109538587858
+    second: NatureFantasySpriteSheet_74
+  - first:
+      213: 4566535587840376523
+    second: NatureFantasySpriteSheet_75
+  - first:
+      213: 2116065434942281372
+    second: NatureFantasySpriteSheet_76
+  - first:
+      213: -4757111236920347925
+    second: NatureFantasySpriteSheet_77
+  - first:
+      213: -4610583225138528947
+    second: NatureFantasySpriteSheet_78
+  - first:
+      213: 1024529206882007825
+    second: NatureFantasySpriteSheet_79
+  - first:
+      213: -1059461726398460902
+    second: NatureFantasySpriteSheet_80
+  - first:
+      213: -6841654168408111041
+    second: NatureFantasySpriteSheet_81
+  - first:
+      213: -4491876865713548501
+    second: NatureFantasySpriteSheet_82
+  - first:
+      213: -4084687565231116507
+    second: NatureFantasySpriteSheet_83
+  - first:
+      213: 1749728937006887959
+    second: NatureFantasySpriteSheet_84
+  - first:
+      213: 7386805848292450975
+    second: NatureFantasySpriteSheet_85
+  - first:
+      213: 8822600867148286017
+    second: NatureFantasySpriteSheet_86
+  - first:
+      213: 7778566338158897750
+    second: NatureFantasySpriteSheet_87
+  - first:
+      213: -3940637750677735303
+    second: NatureFantasySpriteSheet_88
+  - first:
+      213: -4876754536156226709
+    second: NatureFantasySpriteSheet_89
+  - first:
+      213: 2915896411794082622
+    second: NatureFantasySpriteSheet_90
+  - first:
+      213: 8056253494099639397
+    second: NatureFantasySpriteSheet_91
+  - first:
+      213: 7029325324180558817
+    second: NatureFantasySpriteSheet_92
+  - first:
+      213: 8483991901043905774
+    second: NatureFantasySpriteSheet_93
+  - first:
+      213: -9078553164418457631
+    second: NatureFantasySpriteSheet_94
+  - first:
+      213: 8544979696120332732
+    second: NatureFantasySpriteSheet_95
+  - first:
+      213: 5332750193530159783
+    second: NatureFantasySpriteSheet_96
+  - first:
+      213: -2774016244108550820
+    second: NatureFantasySpriteSheet_97
+  - first:
+      213: 3637410971481501737
+    second: NatureFantasySpriteSheet_98
+  - first:
+      213: 5227891239986773581
+    second: NatureFantasySpriteSheet_99
+  - first:
+      213: -1029290109665579296
+    second: NatureFantasySpriteSheet_100
+  - first:
+      213: -2196451882514284121
+    second: NatureFantasySpriteSheet_101
+  - first:
+      213: 2050501427382220866
+    second: NatureFantasySpriteSheet_102
+  - first:
+      213: 3994288259432602777
+    second: NatureFantasySpriteSheet_103
+  - first:
+      213: -5161171850635920489
+    second: NatureFantasySpriteSheet_104
+  - first:
+      213: 2918022337970772530
+    second: NatureFantasySpriteSheet_105
+  - first:
+      213: -5109792913229113554
+    second: NatureFantasySpriteSheet_106
+  - first:
+      213: 8392775600647769799
+    second: NatureFantasySpriteSheet_107
+  - first:
+      213: 4733436896461368535
+    second: NatureFantasySpriteSheet_108
+  - first:
+      213: 4294867840245279508
+    second: NatureFantasySpriteSheet_109
+  - first:
+      213: -3311720989230242399
+    second: NatureFantasySpriteSheet_110
+  - first:
+      213: 522221046791096951
+    second: NatureFantasySpriteSheet_111
+  - first:
+      213: -428895719260042007
+    second: NatureFantasySpriteSheet_112
+  - first:
+      213: -2458101661437258478
+    second: NatureFantasySpriteSheet_113
+  - first:
+      213: -7013362257120344617
+    second: NatureFantasySpriteSheet_114
+  - first:
+      213: -6498427665915311857
+    second: NatureFantasySpriteSheet_115
+  - first:
+      213: -3647603325026554413
+    second: NatureFantasySpriteSheet_116
+  - first:
+      213: -3893525141551265457
+    second: NatureFantasySpriteSheet_117
+  - first:
+      213: 2502786545952017240
+    second: NatureFantasySpriteSheet_118
+  - first:
+      213: -2567968383679172296
+    second: NatureFantasySpriteSheet_119
+  - first:
+      213: -2542434349295400205
+    second: NatureFantasySpriteSheet_120
+  - first:
+      213: -8979378685420526126
+    second: NatureFantasySpriteSheet_121
+  - first:
+      213: 1609390684532444199
+    second: NatureFantasySpriteSheet_122
+  - first:
+      213: 7233680979779456322
+    second: NatureFantasySpriteSheet_123
+  - first:
+      213: -5236675671102753144
+    second: NatureFantasySpriteSheet_124
+  - first:
+      213: -7410629837302428428
+    second: NatureFantasySpriteSheet_125
+  - first:
+      213: -8241636592878173784
+    second: NatureFantasySpriteSheet_126
+  - first:
+      213: -6579415394699248064
+    second: NatureFantasySpriteSheet_127
+  - first:
+      213: 7849284778971475018
+    second: NatureFantasySpriteSheet_128
+  - first:
+      213: 4854364109827212090
+    second: NatureFantasySpriteSheet_129
+  - first:
+      213: 6478290184919544741
+    second: NatureFantasySpriteSheet_130
+  - first:
+      213: 639987648062808282
+    second: NatureFantasySpriteSheet_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 956
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c590e0c268bfb80800000000000000
+      internalID: -8359940759511016314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 864
+        width: 86
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd1a2fc0e48048e0800000000000000
+      internalID: -1711221757317603856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 863
+        width: 65
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53611efd2d43b5370800000000000000
+      internalID: 8312295617546229301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 897
+        width: 78
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670a4d5994d7d34f0800000000000000
+      internalID: -847383399875960714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 763
+        width: 170
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b92a50f64a94d70800000000000000
+      internalID: 9027927724783737614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 915
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b18f1fe6d8dfe550800000000000000
+      internalID: 6192406430304141751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 974
+        width: 52
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600d5b040717330d0800000000000000
+      internalID: -3444284563072364538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 987
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e58c7f293805d40800000000000000
+      internalID: 5571097406302871070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 993
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be717005fa0642e60800000000000000
+      internalID: 7936574749411842027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 971
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf0def1d7896c1d0800000000000000
+      internalID: -3330807211219939381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 778
+        width: 135
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d902e8c14e2484e70800000000000000
+      internalID: 9099596594601140381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 782
+        width: 205
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c16aa4156fc0bb0800000000000000
+      internalID: -4968325459891315706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 972
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bf73727c88c5bd0800000000000000
+      internalID: -2640084892608103609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 915
+        width: 112
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb70f2049fcab860800000000000000
+      internalID: 7546572360224111539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 949
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6ad75884f75b890800000000000000
+      internalID: -7442902859705899332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 948
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278905ffbf1f0c760800000000000000
+      internalID: 7476241446057580658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 864
+        width: 31
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21300395cb300740800000000000000
+      internalID: 5116154896453742892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 923
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf07456848ac14dd0800000000000000
+      internalID: -2503497247303110404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 848
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512d5aaae8dfd3f40800000000000000
+      internalID: 5709998691765834261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 848
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2690f94f71946d1f0800000000000000
+      internalID: -1020547898315699870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 830
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ac2d2393793a0e0800000000000000
+      internalID: -2259796316088251832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 829
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c6bbab5da539d80800000000000000
+      internalID: -8245146618777867187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 751
+        width: 78
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef1ae94120fff300800000000000000
+      internalID: 288212926939668455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 806
+        width: 192
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a022a3ced8abc90800000000000000
+      internalID: -7153249012397503979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 807
+        width: 44
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0b4e331ee8c7760800000000000000
+      internalID: 7456992180908109991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 796
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c501ae39fc109dc0800000000000000
+      internalID: -3634373042464815679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 801
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8b8336cace6dec0800000000000000
+      internalID: -3542383831737124645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 799
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb19d28baaf8cf4f0800000000000000
+      internalID: -793601470926843457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 538
+        width: 170
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabbeacab64253590800000000000000
+      internalID: -7695204343415391316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 735
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4e3137aca8a6fa0800000000000000
+      internalID: -5806676167422122801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 733
+        width: 52
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff3ba55d025b21d0800000000000000
+      internalID: -3374513278558715918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 533
+        width: 155
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a050308b915a933a0800000000000000
+      internalID: -6685130641974819574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 533
+        width: 135
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1658ffc55ad45740800000000000000
+      internalID: 5139973136832812574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 644
+        width: 229
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f7b006e666c5590800000000000000
+      internalID: -7684154239957106905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 538
+        width: 147
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a71da8703f7d9a60800000000000000
+      internalID: 7682436385523701664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 539
+        width: 155
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01258e2bc259ff20800000000000000
+      internalID: 3456885221595881743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 580
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf276832988278000800000000000000
+      internalID: 38043691327582972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 580
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d10b8f3db48c1c80800000000000000
+      internalID: -8350653660701982249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 615
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067a4f9d32ffb6110800000000000000
+      internalID: 1255377450598442848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 611
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b090cba7cb048b0800000000000000
+      internalID: -5169925136894588038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 621
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e612509e2b49d4450800000000000000
+      internalID: 6074674968527184238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 617
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849df93678bad3940800000000000000
+      internalID: 5277562936328444232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 620
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b714e5bd462d9e90800000000000000
+      internalID: -7017410529167403079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 615
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b959b3a7f89fd8200800000000000000
+      internalID: 184077554418423195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 619
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aca797325ddf97e0800000000000000
+      internalID: -1756441984461460312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 580
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fab8f110d2d1ef00800000000000000
+      internalID: 1144427571425360632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 606
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6ec560a01ae8b40800000000000000
+      internalID: 5444466063966004924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 605
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d0d3c48f4d8ee30800000000000000
+      internalID: 4533107187844451618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 611
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7a340e83249bde0800000000000000
+      internalID: -1316948603981027333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 608
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fb08a49b8337c70800000000000000
+      internalID: 8967573651494846347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 606
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ecfe14572afbb90800000000000000
+      internalID: -7223876652777878002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 601
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6d3c196329e1820800000000000000
+      internalID: 2890908773889857249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 599
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045f3b596530e5a70800000000000000
+      internalID: 8817488790851679552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 600
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b54ced907b3d72f0800000000000000
+      internalID: -973556589570275917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 597
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb08499d9cde0450800000000000000
+      internalID: 6057021118299507660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 589
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6867681d17b5450800000000000000
+      internalID: 6078577266784634599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 514
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b17e2a35846bb00800000000000000
+      internalID: 843941504231086899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 514
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309f39f094bae93f0800000000000000
+      internalID: -892087345890461437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 514
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f9048cf579eda70800000000000000
+      internalID: 8853680355094339331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 543
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051ee501c3080e700800000000000000
+      internalID: 567594548509729104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 558
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13aff1870b776c280800000000000000
+      internalID: -9023393203576899023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 549
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d15fcc8490b2a2b0800000000000000
+      internalID: -5574699236667207216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 565
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81a9e517992830a0800000000000000
+      internalID: -6901720700060851828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 547
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbacc3ccc1e8ec10800000000000000
+      internalID: 2083163097233402877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 558
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79e36bfc1eea1260800000000000000
+      internalID: 7069224373355538815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 536
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d3af47f53510000800000000000000
+      internalID: 373144426265984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 552
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffae41249510991a0800000000000000
+      internalID: -6802404279294039297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 565
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ce6d4d5cab8bb50800000000000000
+      internalID: 6609237812008381529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 537
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2824a004ec4ccbf0800000000000000
+      internalID: -302782532793653205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 491
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf53eebcd448f8e0800000000000000
+      internalID: -1659500747799961663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 491
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5b46e963b444f20800000000000000
+      internalID: 3405929916156655068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 492
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffe29dd0c498d5b0800000000000000
+      internalID: -5343357401803067396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 263
+        width: 170
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe4714cbbad8ef40800000000000000
+      internalID: 5758092623576780477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 403
+        width: 78
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b138d54701cab5a70800000000000000
+      internalID: 8816829882179617563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 451
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4ac04e90fa84a30800000000000000
+      internalID: 4199799109538587858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 448
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bceb76f2ce79f5f30800000000000000
+      internalID: 4566535587840376523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 487
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96973b3d46cd5d10800000000000000
+      internalID: 2116065434942281372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 487
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2f756c8885bfdb0800000000000000
+      internalID: -4757111236920347925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 487
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d3e321cfae300c0800000000000000
+      internalID: -4610583225138528947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 488
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bf63ea2ebd73e00800000000000000
+      internalID: 1024529206882007825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_80
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 489
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cc5e05c290c41f0800000000000000
+      internalID: -1059461726398460902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_81
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 260
+        width: 156
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38c6ff48cf8d01a0800000000000000
+      internalID: -6841654168408111041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_82
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 260
+        width: 135
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2359542ac5a9a1c0800000000000000
+      internalID: -4491876865713548501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_83
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 451
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fa1ff0d464057c0800000000000000
+      internalID: -4084687565231116507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_84
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 453
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714748f9239484810800000000000000
+      internalID: 1749728937006887959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_85
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 452
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92ef3438c4338660800000000000000
+      internalID: 7386805848292450975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_86
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 453
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1484d699ebc207a70800000000000000
+      internalID: 8822600867148286017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_87
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 453
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aa5c73fd403fb60800000000000000
+      internalID: 7778566338158897750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_88
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 263
+        width: 155
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978fb5a18da0059c0800000000000000
+      internalID: -3940637750677735303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_89
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 260
+        width: 78
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b12a76699425cb0800000000000000
+      internalID: -4876754536156226709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_90
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 380
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b82d26658577820800000000000000
+      internalID: 2915896411794082622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_91
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 386
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cfe487edf8dcf60800000000000000
+      internalID: 8056253494099639397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_92
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 389
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3907ea32e2d8160800000000000000
+      internalID: 7029325324180558817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_93
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 390
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee453031fa13db570800000000000000
+      internalID: 8483991901043905774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_94
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 392
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efd6584fff720280800000000000000
+      internalID: -9078553164418457631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_95
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 282
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb18d28a2cdd59670800000000000000
+      internalID: 8544979696120332732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_96
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 341
+        width: 52
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2c2410c0cb10a40800000000000000
+      internalID: 5332750193530159783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_97
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 354
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d1fb06ce6b089d0800000000000000
+      internalID: -2774016244108550820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_98
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 360
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9207349b10eaa7230800000000000000
+      internalID: 3637410971481501737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_99
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 338
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4eb9cb52633d8840800000000000000
+      internalID: 5227891239986773581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_100
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 339
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee6f82491a37b1f0800000000000000
+      internalID: -1029290109665579296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_101
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 282
+        width: 112
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a18f7076a2a481e0800000000000000
+      internalID: -2196451882514284121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_102
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 316
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2487c862f28d47c10800000000000000
+      internalID: 2050501427382220866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_103
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 315
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c5ef162009e6730800000000000000
+      internalID: 3994288259432602777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_104
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 290
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bb9120c85df58b0800000000000000
+      internalID: -5161171850635920489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 135
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a17652bd5ee7820800000000000000
+      internalID: 2918022337970772530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_106
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2
+        width: 169
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e279b231b6e5619b0800000000000000
+      internalID: -5109792913229113554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_107
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 191
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce0d2421f0297470800000000000000
+      internalID: 8392775600647769799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_108
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 192
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcae4c47cb80b140800000000000000
+      internalID: 4733436896461368535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_109
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 198
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ba117ab8f6a9b30800000000000000
+      internalID: 4294867840245279508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_110
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 18
+        width: 126
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5e9b97e476a02d0800000000000000
+      internalID: -3311720989230242399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_111
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 187
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a4734764d4f3700800000000000000
+      internalID: 522221046791096951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_112
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 95
+        width: 86
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecc1df9d914c0af0800000000000000
+      internalID: -428895719260042007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_113
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 94
+        width: 65
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2151c30009113edd0800000000000000
+      internalID: -2458101661437258478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_114
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 173
+        width: 192
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5c53f7f288bae90800000000000000
+      internalID: -7013362257120344617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_115
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 174
+        width: 44
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f090c8ec772f0d5a0800000000000000
+      internalID: -6498427665915311857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_116
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 151
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd224a0a1c116dc0800000000000000
+      internalID: -3647603325026554413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_117
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 147
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49c8c5338b67f9c0800000000000000
+      internalID: -3893525141551265457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_118
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 95
+        width: 32
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bc81c6a1fabb220800000000000000
+      internalID: 2502786545952017240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_119
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 11
+        width: 229
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8317e585c5ebc5cd0800000000000000
+      internalID: -2567968383679172296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_120
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 51
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa0f710e6577bcd0800000000000000
+      internalID: -2542434349295400205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_121
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 95
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5abcf09a6d26380800000000000000
+      internalID: -8979378685420526126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_122
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 9
+        width: 78
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c0168fc44b55610800000000000000
+      internalID: 1609390684532444199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_123
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 60
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d01428682336460800000000000000
+      internalID: 7233680979779456322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_124
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 60
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8867df3e8379357b0800000000000000
+      internalID: -5236675671102753144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_125
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 56
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc8da91d67282990800000000000000
+      internalID: -7410629837302428428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_126
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 56
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1c2a15f23df9d80800000000000000
+      internalID: -8241636592878173784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_127
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 14
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ef639ce8831b4a0800000000000000
+      internalID: -6579415394699248064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_128
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 14
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ca97f4be24eec60800000000000000
+      internalID: 7849284778971475018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_129
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 10
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3308a8307a2e5340800000000000000
+      internalID: 4854364109827212090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_130
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 14
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a37708899287e950800000000000000
+      internalID: 6478290184919544741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NatureFantasySpriteSheet_131
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 2
+        width: 71
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0eb670061b1e800800000000000000
+      internalID: 639987648062808282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NatureFantasySpriteSheet_0: -8359940759511016314
+      NatureFantasySpriteSheet_1: -1711221757317603856
+      NatureFantasySpriteSheet_10: 9099596594601140381
+      NatureFantasySpriteSheet_100: -1029290109665579296
+      NatureFantasySpriteSheet_101: -2196451882514284121
+      NatureFantasySpriteSheet_102: 2050501427382220866
+      NatureFantasySpriteSheet_103: 3994288259432602777
+      NatureFantasySpriteSheet_104: -5161171850635920489
+      NatureFantasySpriteSheet_105: 2918022337970772530
+      NatureFantasySpriteSheet_106: -5109792913229113554
+      NatureFantasySpriteSheet_107: 8392775600647769799
+      NatureFantasySpriteSheet_108: 4733436896461368535
+      NatureFantasySpriteSheet_109: 4294867840245279508
+      NatureFantasySpriteSheet_11: -4968325459891315706
+      NatureFantasySpriteSheet_110: -3311720989230242399
+      NatureFantasySpriteSheet_111: 522221046791096951
+      NatureFantasySpriteSheet_112: -428895719260042007
+      NatureFantasySpriteSheet_113: -2458101661437258478
+      NatureFantasySpriteSheet_114: -7013362257120344617
+      NatureFantasySpriteSheet_115: -6498427665915311857
+      NatureFantasySpriteSheet_116: -3647603325026554413
+      NatureFantasySpriteSheet_117: -3893525141551265457
+      NatureFantasySpriteSheet_118: 2502786545952017240
+      NatureFantasySpriteSheet_119: -2567968383679172296
+      NatureFantasySpriteSheet_12: -2640084892608103609
+      NatureFantasySpriteSheet_120: -2542434349295400205
+      NatureFantasySpriteSheet_121: -8979378685420526126
+      NatureFantasySpriteSheet_122: 1609390684532444199
+      NatureFantasySpriteSheet_123: 7233680979779456322
+      NatureFantasySpriteSheet_124: -5236675671102753144
+      NatureFantasySpriteSheet_125: -7410629837302428428
+      NatureFantasySpriteSheet_126: -8241636592878173784
+      NatureFantasySpriteSheet_127: -6579415394699248064
+      NatureFantasySpriteSheet_128: 7849284778971475018
+      NatureFantasySpriteSheet_129: 4854364109827212090
+      NatureFantasySpriteSheet_13: 7546572360224111539
+      NatureFantasySpriteSheet_130: 6478290184919544741
+      NatureFantasySpriteSheet_131: 639987648062808282
+      NatureFantasySpriteSheet_14: -7442902859705899332
+      NatureFantasySpriteSheet_15: 7476241446057580658
+      NatureFantasySpriteSheet_16: 5116154896453742892
+      NatureFantasySpriteSheet_17: -2503497247303110404
+      NatureFantasySpriteSheet_18: 5709998691765834261
+      NatureFantasySpriteSheet_19: -1020547898315699870
+      NatureFantasySpriteSheet_2: 8312295617546229301
+      NatureFantasySpriteSheet_20: -2259796316088251832
+      NatureFantasySpriteSheet_21: -8245146618777867187
+      NatureFantasySpriteSheet_22: 288212926939668455
+      NatureFantasySpriteSheet_23: -7153249012397503979
+      NatureFantasySpriteSheet_24: 7456992180908109991
+      NatureFantasySpriteSheet_25: -3634373042464815679
+      NatureFantasySpriteSheet_26: -3542383831737124645
+      NatureFantasySpriteSheet_27: -793601470926843457
+      NatureFantasySpriteSheet_28: -7695204343415391316
+      NatureFantasySpriteSheet_29: -5806676167422122801
+      NatureFantasySpriteSheet_3: -847383399875960714
+      NatureFantasySpriteSheet_30: -3374513278558715918
+      NatureFantasySpriteSheet_31: -6685130641974819574
+      NatureFantasySpriteSheet_32: 5139973136832812574
+      NatureFantasySpriteSheet_33: -7684154239957106905
+      NatureFantasySpriteSheet_34: 7682436385523701664
+      NatureFantasySpriteSheet_35: 3456885221595881743
+      NatureFantasySpriteSheet_36: 38043691327582972
+      NatureFantasySpriteSheet_37: -8350653660701982249
+      NatureFantasySpriteSheet_38: 1255377450598442848
+      NatureFantasySpriteSheet_39: -5169925136894588038
+      NatureFantasySpriteSheet_4: 9027927724783737614
+      NatureFantasySpriteSheet_40: 6074674968527184238
+      NatureFantasySpriteSheet_41: 5277562936328444232
+      NatureFantasySpriteSheet_42: -7017410529167403079
+      NatureFantasySpriteSheet_43: 184077554418423195
+      NatureFantasySpriteSheet_44: -1756441984461460312
+      NatureFantasySpriteSheet_45: 1144427571425360632
+      NatureFantasySpriteSheet_46: 5444466063966004924
+      NatureFantasySpriteSheet_47: 4533107187844451618
+      NatureFantasySpriteSheet_48: -1316948603981027333
+      NatureFantasySpriteSheet_49: 8967573651494846347
+      NatureFantasySpriteSheet_5: 6192406430304141751
+      NatureFantasySpriteSheet_50: -7223876652777878002
+      NatureFantasySpriteSheet_51: 2890908773889857249
+      NatureFantasySpriteSheet_52: 8817488790851679552
+      NatureFantasySpriteSheet_53: -973556589570275917
+      NatureFantasySpriteSheet_54: 6057021118299507660
+      NatureFantasySpriteSheet_55: 6078577266784634599
+      NatureFantasySpriteSheet_56: 843941504231086899
+      NatureFantasySpriteSheet_57: -892087345890461437
+      NatureFantasySpriteSheet_58: 8853680355094339331
+      NatureFantasySpriteSheet_59: 567594548509729104
+      NatureFantasySpriteSheet_6: -3444284563072364538
+      NatureFantasySpriteSheet_60: -9023393203576899023
+      NatureFantasySpriteSheet_61: -5574699236667207216
+      NatureFantasySpriteSheet_62: -6901720700060851828
+      NatureFantasySpriteSheet_63: 2083163097233402877
+      NatureFantasySpriteSheet_64: 7069224373355538815
+      NatureFantasySpriteSheet_65: 373144426265984
+      NatureFantasySpriteSheet_66: -6802404279294039297
+      NatureFantasySpriteSheet_67: 6609237812008381529
+      NatureFantasySpriteSheet_68: -302782532793653205
+      NatureFantasySpriteSheet_69: -1659500747799961663
+      NatureFantasySpriteSheet_7: 5571097406302871070
+      NatureFantasySpriteSheet_70: 3405929916156655068
+      NatureFantasySpriteSheet_71: -5343357401803067396
+      NatureFantasySpriteSheet_72: 5758092623576780477
+      NatureFantasySpriteSheet_73: 8816829882179617563
+      NatureFantasySpriteSheet_74: 4199799109538587858
+      NatureFantasySpriteSheet_75: 4566535587840376523
+      NatureFantasySpriteSheet_76: 2116065434942281372
+      NatureFantasySpriteSheet_77: -4757111236920347925
+      NatureFantasySpriteSheet_78: -4610583225138528947
+      NatureFantasySpriteSheet_79: 1024529206882007825
+      NatureFantasySpriteSheet_8: 7936574749411842027
+      NatureFantasySpriteSheet_80: -1059461726398460902
+      NatureFantasySpriteSheet_81: -6841654168408111041
+      NatureFantasySpriteSheet_82: -4491876865713548501
+      NatureFantasySpriteSheet_83: -4084687565231116507
+      NatureFantasySpriteSheet_84: 1749728937006887959
+      NatureFantasySpriteSheet_85: 7386805848292450975
+      NatureFantasySpriteSheet_86: 8822600867148286017
+      NatureFantasySpriteSheet_87: 7778566338158897750
+      NatureFantasySpriteSheet_88: -3940637750677735303
+      NatureFantasySpriteSheet_89: -4876754536156226709
+      NatureFantasySpriteSheet_9: -3330807211219939381
+      NatureFantasySpriteSheet_90: 2915896411794082622
+      NatureFantasySpriteSheet_91: 8056253494099639397
+      NatureFantasySpriteSheet_92: 7029325324180558817
+      NatureFantasySpriteSheet_93: 8483991901043905774
+      NatureFantasySpriteSheet_94: -9078553164418457631
+      NatureFantasySpriteSheet_95: 8544979696120332732
+      NatureFantasySpriteSheet_96: 5332750193530159783
+      NatureFantasySpriteSheet_97: -2774016244108550820
+      NatureFantasySpriteSheet_98: 3637410971481501737
+      NatureFantasySpriteSheet_99: 5227891239986773581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: a46569fbe602b88c89f1f5c613e555ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4246638646284794376
+    second: Lord_SpriteSheet_0
+  - first:
+      213: 1633293256433317734
+    second: Lord_SpriteSheet_1
+  - first:
+      213: 4693195191413892228
+    second: Lord_SpriteSheet_2
+  - first:
+      213: -6706224791097321898
+    second: Lord_SpriteSheet_3
+  - first:
+      213: 6915864932815737773
+    second: Lord_SpriteSheet_4
+  - first:
+      213: 4862831624568305210
+    second: Lord_SpriteSheet_5
+  - first:
+      213: 8422656641078550967
+    second: Lord_SpriteSheet_6
+  - first:
+      213: -2192708673567379055
+    second: Lord_SpriteSheet_7
+  - first:
+      213: 4926575035956614627
+    second: Lord_SpriteSheet_8
+  - first:
+      213: 5373085720886623765
+    second: Lord_SpriteSheet_9
+  - first:
+      213: -8938931356795934543
+    second: Lord_SpriteSheet_10
+  - first:
+      213: -2564536828597651561
+    second: Lord_SpriteSheet_11
+  - first:
+      213: 7778312790936667472
+    second: Lord_SpriteSheet_12
+  - first:
+      213: -7454887890026737057
+    second: Lord_SpriteSheet_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 200
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a304169571fea30800000000000000
+      internalID: 4246638646284794376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 200
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667bfbb209f9aa610800000000000000
+      internalID: 1633293256433317734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 200
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484ebc53924912140800000000000000
+      internalID: 4693195191413892228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 200
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656d9b66514bee2a0800000000000000
+      internalID: -6706224791097321898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 136
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3101bb3861aff50800000000000000
+      internalID: 6915864932815737773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 136
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36fde0299f3c7340800000000000000
+      internalID: 4862831624568305210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 136
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b16294079943e470800000000000000
+      internalID: 8422656641078550967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 72
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1913910341fe191e0800000000000000
+      internalID: -2192708673567379055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 72
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e55081a4e5be5440800000000000000
+      internalID: 4926575035956614627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 72
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ebb2dcef8019a40800000000000000
+      internalID: 5373085720886623765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 8
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8e39e9a4982f380800000000000000
+      internalID: -8938931356795934543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 8
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797b706875fe86cd0800000000000000
+      internalID: -2564536828597651561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 4
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05548a7a54e12fb60800000000000000
+      internalID: 7778312790936667472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lord_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52589236faea8890800000000000000
+      internalID: -7454887890026737057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lord_SpriteSheet_0: 4246638646284794376
+      Lord_SpriteSheet_1: 1633293256433317734
+      Lord_SpriteSheet_10: -8938931356795934543
+      Lord_SpriteSheet_11: -2564536828597651561
+      Lord_SpriteSheet_12: 7778312790936667472
+      Lord_SpriteSheet_13: -7454887890026737057
+      Lord_SpriteSheet_2: 4693195191413892228
+      Lord_SpriteSheet_3: -6706224791097321898
+      Lord_SpriteSheet_4: 6915864932815737773
+      Lord_SpriteSheet_5: 4862831624568305210
+      Lord_SpriteSheet_6: 8422656641078550967
+      Lord_SpriteSheet_7: -2192708673567379055
+      Lord_SpriteSheet_8: 4926575035956614627
+      Lord_SpriteSheet_9: 5373085720886623765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

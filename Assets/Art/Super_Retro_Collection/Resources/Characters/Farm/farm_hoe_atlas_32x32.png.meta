@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: f2fe279629e8581429c47dbf8208fe9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7146174779718244341
+    second: farm_hoe_atlas_32x32_0
+  - first:
+      213: 5740082266559652366
+    second: farm_hoe_atlas_32x32_1
+  - first:
+      213: -1885803242871251286
+    second: farm_hoe_atlas_32x32_2
+  - first:
+      213: -7536430007318851437
+    second: farm_hoe_atlas_32x32_3
+  - first:
+      213: -1144080672550991292
+    second: farm_hoe_atlas_32x32_4
+  - first:
+      213: -4041012810674053191
+    second: farm_hoe_atlas_32x32_5
+  - first:
+      213: 2962901696179167671
+    second: farm_hoe_atlas_32x32_6
+  - first:
+      213: 6901474667884016857
+    second: farm_hoe_atlas_32x32_7
+  - first:
+      213: -541470913255455303
+    second: farm_hoe_atlas_32x32_8
+  - first:
+      213: 3455179957952316876
+    second: farm_hoe_atlas_32x32_9
+  - first:
+      213: 183616942017256913
+    second: farm_hoe_atlas_32x32_10
+  - first:
+      213: 4882300187663581521
+    second: farm_hoe_atlas_32x32_11
+  - first:
+      213: 4713564278932045770
+    second: farm_hoe_atlas_32x32_12
+  - first:
+      213: 7319353815051725113
+    second: farm_hoe_atlas_32x32_13
+  - first:
+      213: 8103315760109779647
+    second: farm_hoe_atlas_32x32_14
+  - first:
+      213: 8375163067399594660
+    second: farm_hoe_atlas_32x32_15
+  - first:
+      213: 8836932264893535222
+    second: farm_hoe_atlas_32x32_16
+  - first:
+      213: -868038050557798771
+    second: farm_hoe_atlas_32x32_17
+  - first:
+      213: 4465839685347717756
+    second: farm_hoe_atlas_32x32_18
+  - first:
+      213: 1748276377146542831
+    second: farm_hoe_atlas_32x32_19
+  - first:
+      213: -2730859644771672792
+    second: farm_hoe_atlas_32x32_20
+  - first:
+      213: 5756447335233407674
+    second: farm_hoe_atlas_32x32_21
+  - first:
+      213: 4864108168106087494
+    second: farm_hoe_atlas_32x32_22
+  - first:
+      213: 5870911818402837289
+    second: farm_hoe_atlas_32x32_23
+  - first:
+      213: 22230293758979973
+    second: farm_hoe_atlas_32x32_24
+  - first:
+      213: 305748147889150599
+    second: farm_hoe_atlas_32x32_25
+  - first:
+      213: 7290000504773312056
+    second: farm_hoe_atlas_32x32_26
+  - first:
+      213: 880431057382985503
+    second: farm_hoe_atlas_32x32_27
+  - first:
+      213: -5836838376977741602
+    second: farm_hoe_atlas_32x32_28
+  - first:
+      213: -5858182979866267556
+    second: farm_hoe_atlas_32x32_29
+  - first:
+      213: -8462542612618593009
+    second: farm_hoe_atlas_32x32_30
+  - first:
+      213: 6617483027707889169
+    second: farm_hoe_atlas_32x32_31
+  - first:
+      213: 7643558117489993909
+    second: farm_hoe_atlas_32x32_32
+  - first:
+      213: -6794584081425779271
+    second: farm_hoe_atlas_32x32_33
+  - first:
+      213: -1804060432470489913
+    second: farm_hoe_atlas_32x32_34
+  - first:
+      213: 7701514521064861303
+    second: farm_hoe_atlas_32x32_35
+  - first:
+      213: 3603956293700522486
+    second: farm_hoe_atlas_32x32_36
+  - first:
+      213: 958933010438078404
+    second: farm_hoe_atlas_32x32_37
+  - first:
+      213: 3855987790174688785
+    second: farm_hoe_atlas_32x32_38
+  - first:
+      213: -7445576673513429843
+    second: farm_hoe_atlas_32x32_39
+  - first:
+      213: 7705917465360743424
+    second: farm_hoe_atlas_32x32_40
+  - first:
+      213: -5117877950463202213
+    second: farm_hoe_atlas_32x32_41
+  - first:
+      213: 7242979579977523395
+    second: farm_hoe_atlas_32x32_42
+  - first:
+      213: 2045951181431280984
+    second: farm_hoe_atlas_32x32_43
+  - first:
+      213: 4995936854014296663
+    second: farm_hoe_atlas_32x32_44
+  - first:
+      213: 2819482507136833354
+    second: farm_hoe_atlas_32x32_45
+  - first:
+      213: 3713465815859395433
+    second: farm_hoe_atlas_32x32_46
+  - first:
+      213: -4285813594982017101
+    second: farm_hoe_atlas_32x32_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 231
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08e90066efa3dc90800000000000000
+      internalID: -7146174779718244341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 231
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02aecfb86ed8af40800000000000000
+      internalID: 5740082266559652366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 229
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae116821f744d5e0800000000000000
+      internalID: -1885803242871251286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 231
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3905a2b86d8396790800000000000000
+      internalID: -7536430007318851437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 231
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a453e90b86f10f0800000000000000
+      internalID: -1144080672550991292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 229
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf58f642407be7c0800000000000000
+      internalID: -4041012810674053191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 231
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1692105675e1920800000000000000
+      internalID: 2962901696179167671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4759515a6f6cf50800000000000000
+      internalID: 6901474667884016857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 229
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5c33fb21f4c78f0800000000000000
+      internalID: -541470913255455303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 231
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc50ccc8dd343ff20800000000000000
+      internalID: 3455179957952316876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd9eabc2a65c8200800000000000000
+      internalID: 183616942017256913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 229
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151c284372a61c340800000000000000
+      internalID: 4882300187663581521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 199
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acff6b7fcb1f96140800000000000000
+      internalID: 4713564278932045770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 199
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939ee83e381939560800000000000000
+      internalID: 7319353815051725113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 199
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbafa2820c2c47070800000000000000
+      internalID: 8103315760109779647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 199
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2e250bf6e8a3470800000000000000
+      internalID: 8375163067399594660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 199
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3da29231713aa70800000000000000
+      internalID: 8836932264893535222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 199
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86daf8fdfb14f3f0800000000000000
+      internalID: -868038050557798771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 199
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c723ef46889d9fd30800000000000000
+      internalID: 4465839685347717756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 199
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feac60d2a10234810800000000000000
+      internalID: 1748276377146542831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 199
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d5fed2f990a1ad0800000000000000
+      internalID: -2730859644771672792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 199
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abac4d83a5203ef40800000000000000
+      internalID: 5756447335233407674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 199
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6441a059b98c08340800000000000000
+      internalID: 4864108168106087494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 199
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9233b83813ba97150800000000000000
+      internalID: 5870911818402837289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 167
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fa1ca955afe4000800000000000000
+      internalID: 22230293758979973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a9aa1125c3e3400800000000000000
+      internalID: 305748147889150599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e7e63c5d84b2560800000000000000
+      internalID: 7290000504773312056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 167
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fc888c16be73c00800000000000000
+      internalID: 880431057382985503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 167
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8cfd8cb626ffea0800000000000000
+      internalID: -5836838376977741602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 167
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50f4d72e9d83bea0800000000000000
+      internalID: -5858182979866267556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 167
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d334e84520f8a80800000000000000
+      internalID: -8462542612618593009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 167
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11684b5b0c506db50800000000000000
+      internalID: 6617483027707889169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 167
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b86b0d4c9f531a60800000000000000
+      internalID: 7643558117489993909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 167
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5b716f6c9c4b1a0800000000000000
+      internalID: -6794584081425779271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 167
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c442415890b6f6e0800000000000000
+      internalID: -1804060432470489913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 167
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e659c07a641ea60800000000000000
+      internalID: 7701514521064861303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 135
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f19d009723d30230800000000000000
+      internalID: 3603956293700522486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 135
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfbe8a0e70de4d00800000000000000
+      internalID: 958933010438078404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 135
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1161b9b1778338530800000000000000
+      internalID: 3855987790174688785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 135
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da42c4bb67ffba890800000000000000
+      internalID: -7445576673513429843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 135
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c3e476b1be0fa60800000000000000
+      internalID: 7705917465360743424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 135
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c26d6ae15a9f8b0800000000000000
+      internalID: -5117877950463202213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 135
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0e7f39d8b348460800000000000000
+      internalID: 7242979579977523395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 135
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855900572cda46c10800000000000000
+      internalID: 2045951181431280984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7520ecf5912255540800000000000000
+      internalID: 4995936854014296663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 135
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a479158e660d02720800000000000000
+      internalID: 2819482507136833354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 135
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bfad71c71e88330800000000000000
+      internalID: 3713465815859395433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_hoe_atlas_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b79e891e3bb584c0800000000000000
+      internalID: -4285813594982017101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      farm_hoe_atlas_32x32_0: -7146174779718244341
+      farm_hoe_atlas_32x32_1: 5740082266559652366
+      farm_hoe_atlas_32x32_10: 183616942017256913
+      farm_hoe_atlas_32x32_11: 4882300187663581521
+      farm_hoe_atlas_32x32_12: 4713564278932045770
+      farm_hoe_atlas_32x32_13: 7319353815051725113
+      farm_hoe_atlas_32x32_14: 8103315760109779647
+      farm_hoe_atlas_32x32_15: 8375163067399594660
+      farm_hoe_atlas_32x32_16: 8836932264893535222
+      farm_hoe_atlas_32x32_17: -868038050557798771
+      farm_hoe_atlas_32x32_18: 4465839685347717756
+      farm_hoe_atlas_32x32_19: 1748276377146542831
+      farm_hoe_atlas_32x32_2: -1885803242871251286
+      farm_hoe_atlas_32x32_20: -2730859644771672792
+      farm_hoe_atlas_32x32_21: 5756447335233407674
+      farm_hoe_atlas_32x32_22: 4864108168106087494
+      farm_hoe_atlas_32x32_23: 5870911818402837289
+      farm_hoe_atlas_32x32_24: 22230293758979973
+      farm_hoe_atlas_32x32_25: 305748147889150599
+      farm_hoe_atlas_32x32_26: 7290000504773312056
+      farm_hoe_atlas_32x32_27: 880431057382985503
+      farm_hoe_atlas_32x32_28: -5836838376977741602
+      farm_hoe_atlas_32x32_29: -5858182979866267556
+      farm_hoe_atlas_32x32_3: -7536430007318851437
+      farm_hoe_atlas_32x32_30: -8462542612618593009
+      farm_hoe_atlas_32x32_31: 6617483027707889169
+      farm_hoe_atlas_32x32_32: 7643558117489993909
+      farm_hoe_atlas_32x32_33: -6794584081425779271
+      farm_hoe_atlas_32x32_34: -1804060432470489913
+      farm_hoe_atlas_32x32_35: 7701514521064861303
+      farm_hoe_atlas_32x32_36: 3603956293700522486
+      farm_hoe_atlas_32x32_37: 958933010438078404
+      farm_hoe_atlas_32x32_38: 3855987790174688785
+      farm_hoe_atlas_32x32_39: -7445576673513429843
+      farm_hoe_atlas_32x32_4: -1144080672550991292
+      farm_hoe_atlas_32x32_40: 7705917465360743424
+      farm_hoe_atlas_32x32_41: -5117877950463202213
+      farm_hoe_atlas_32x32_42: 7242979579977523395
+      farm_hoe_atlas_32x32_43: 2045951181431280984
+      farm_hoe_atlas_32x32_44: 4995936854014296663
+      farm_hoe_atlas_32x32_45: 2819482507136833354
+      farm_hoe_atlas_32x32_46: 3713465815859395433
+      farm_hoe_atlas_32x32_47: -4285813594982017101
+      farm_hoe_atlas_32x32_5: -4041012810674053191
+      farm_hoe_atlas_32x32_6: 2962901696179167671
+      farm_hoe_atlas_32x32_7: 6901474667884016857
+      farm_hoe_atlas_32x32_8: -541470913255455303
+      farm_hoe_atlas_32x32_9: 3455179957952316876
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

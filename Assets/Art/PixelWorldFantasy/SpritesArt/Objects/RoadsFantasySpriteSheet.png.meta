@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 7f930d9fe9e32c43cac429790d1b8127
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4212435900170515015
+    second: RoadsFantasySpriteSheet_0
+  - first:
+      213: -4567743159528579610
+    second: RoadsFantasySpriteSheet_1
+  - first:
+      213: -3486588512646608443
+    second: RoadsFantasySpriteSheet_2
+  - first:
+      213: -1976862501165758415
+    second: RoadsFantasySpriteSheet_3
+  - first:
+      213: 3849578619376026531
+    second: RoadsFantasySpriteSheet_4
+  - first:
+      213: -2543161353861062461
+    second: RoadsFantasySpriteSheet_5
+  - first:
+      213: 1811635901684672779
+    second: RoadsFantasySpriteSheet_6
+  - first:
+      213: -8751363578824378917
+    second: RoadsFantasySpriteSheet_7
+  - first:
+      213: -4058070576106389307
+    second: RoadsFantasySpriteSheet_8
+  - first:
+      213: -7314175988611452974
+    second: RoadsFantasySpriteSheet_9
+  - first:
+      213: 8956269837465510930
+    second: RoadsFantasySpriteSheet_10
+  - first:
+      213: 3053856089880912041
+    second: RoadsFantasySpriteSheet_11
+  - first:
+      213: 7432028982325361709
+    second: RoadsFantasySpriteSheet_12
+  - first:
+      213: 1690228822129904259
+    second: RoadsFantasySpriteSheet_13
+  - first:
+      213: 1654364158137039365
+    second: RoadsFantasySpriteSheet_14
+  - first:
+      213: -5083892362450229932
+    second: RoadsFantasySpriteSheet_15
+  - first:
+      213: -6964970870519127905
+    second: RoadsFantasySpriteSheet_16
+  - first:
+      213: 7464248740541070616
+    second: RoadsFantasySpriteSheet_17
+  - first:
+      213: 3594315245179287029
+    second: RoadsFantasySpriteSheet_18
+  - first:
+      213: -3185280917151291903
+    second: RoadsFantasySpriteSheet_19
+  - first:
+      213: 8358389316331160908
+    second: RoadsFantasySpriteSheet_20
+  - first:
+      213: -6387024409970020064
+    second: RoadsFantasySpriteSheet_21
+  - first:
+      213: -7730317850445450199
+    second: RoadsFantasySpriteSheet_22
+  - first:
+      213: -1369251302179837173
+    second: RoadsFantasySpriteSheet_23
+  - first:
+      213: 3836272665333780090
+    second: RoadsFantasySpriteSheet_24
+  - first:
+      213: -8563263151707858436
+    second: RoadsFantasySpriteSheet_25
+  - first:
+      213: 580420208082961192
+    second: RoadsFantasySpriteSheet_26
+  - first:
+      213: -3633536721826479464
+    second: RoadsFantasySpriteSheet_27
+  - first:
+      213: -8180925028986546016
+    second: RoadsFantasySpriteSheet_28
+  - first:
+      213: -2240655082231733857
+    second: RoadsFantasySpriteSheet_29
+  - first:
+      213: -6379187763101539605
+    second: RoadsFantasySpriteSheet_30
+  - first:
+      213: -5885062473625160875
+    second: RoadsFantasySpriteSheet_31
+  - first:
+      213: 4165381595331098981
+    second: RoadsFantasySpriteSheet_32
+  - first:
+      213: 2782345201252924072
+    second: RoadsFantasySpriteSheet_33
+  - first:
+      213: 4049335601890077984
+    second: RoadsFantasySpriteSheet_34
+  - first:
+      213: 3648850575868027350
+    second: RoadsFantasySpriteSheet_35
+  - first:
+      213: -7804180683229414966
+    second: RoadsFantasySpriteSheet_36
+  - first:
+      213: 3105815875716021556
+    second: RoadsFantasySpriteSheet_37
+  - first:
+      213: 3888788143368502660
+    second: RoadsFantasySpriteSheet_38
+  - first:
+      213: 9150815735966354710
+    second: RoadsFantasySpriteSheet_39
+  - first:
+      213: -8791044973094821964
+    second: RoadsFantasySpriteSheet_40
+  - first:
+      213: 1139121156110610487
+    second: RoadsFantasySpriteSheet_41
+  - first:
+      213: 5170680660694833968
+    second: RoadsFantasySpriteSheet_42
+  - first:
+      213: -5313558555427119682
+    second: RoadsFantasySpriteSheet_43
+  - first:
+      213: 746076554192825413
+    second: RoadsFantasySpriteSheet_44
+  - first:
+      213: -6403349785703953740
+    second: RoadsFantasySpriteSheet_45
+  - first:
+      213: -7015867249448646745
+    second: RoadsFantasySpriteSheet_46
+  - first:
+      213: 3277307515861210656
+    second: RoadsFantasySpriteSheet_47
+  - first:
+      213: -734952548680602945
+    second: RoadsFantasySpriteSheet_48
+  - first:
+      213: 7801259001272125475
+    second: RoadsFantasySpriteSheet_49
+  - first:
+      213: 2981936811430777833
+    second: RoadsFantasySpriteSheet_50
+  - first:
+      213: -380840559318858707
+    second: RoadsFantasySpriteSheet_51
+  - first:
+      213: 6271737268067415709
+    second: RoadsFantasySpriteSheet_52
+  - first:
+      213: 3005962740398800032
+    second: RoadsFantasySpriteSheet_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 638
+        width: 195
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdcb330edb6a85c0800000000000000
+      internalID: -4212435900170515015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 667
+        width: 171
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed141f1ccd1c90c0800000000000000
+      internalID: -4567743159528579610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 638
+        width: 60
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9cdb178362d9fc0800000000000000
+      internalID: -3486588512646608443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 638
+        width: 60
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13889307706c094e0800000000000000
+      internalID: -1976862501165758415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 805
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3c8debb537c6530800000000000000
+      internalID: 3849578619376026531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 781
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c02c901930e4bcd0800000000000000
+      internalID: -2543161353861062461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 797
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09624e0149342910800000000000000
+      internalID: 1811635901684672779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 802
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5b1e71139ec8680800000000000000
+      internalID: -8751363578824378917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 740
+        width: 195
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0c6b5cf46dea7c0800000000000000
+      internalID: -4058070576106389307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 754
+        width: 68
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df6f16c0b3de7a90800000000000000
+      internalID: -7314175988611452974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 784
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2146daef6ff0b4c70800000000000000
+      internalID: 8956269837465510930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 670
+        width: 195
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0e3880fe9716a20800000000000000
+      internalID: 3053856089880912041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 651
+        width: 147
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c39eb9bfed32760800000000000000
+      internalID: 7432028982325361709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 624
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a0e249826e47710800000000000000
+      internalID: 1690228822129904259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 627
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a75e6cf6b75f610800000000000000
+      internalID: 1654364158137039365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 541
+        width: 195
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45525dbf4d26279b0800000000000000
+      internalID: -5083892362450229932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 597
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90a3cf25e3775f90800000000000000
+      internalID: -6964970870519127905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 541
+        width: 26
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d7b17aea6569760800000000000000
+      internalID: 7464248740541070616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 540
+        width: 50
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5bea70ca291e130800000000000000
+      internalID: 3594315245179287029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 540
+        width: 44
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106ed57d1eb9bc3d0800000000000000
+      internalID: -3185280917151291903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 511
+        width: 219
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45c65e6cc6fef370800000000000000
+      internalID: 8358389316331160908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 613
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021fcf7932bbc57a0800000000000000
+      internalID: -6387024409970020064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 414
+        width: 127
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924765b3fd468b490800000000000000
+      internalID: -7730317850445450199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 415
+        width: 128
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b645df1317ffce0800000000000000
+      internalID: -1369251302179837173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 597
+        width: 48
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ec2c6e9ad2d3530800000000000000
+      internalID: 3836272665333780090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 541
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9d24c988d292980800000000000000
+      internalID: -8563263151707858436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 547
+        width: 53
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8234e33aa111e0800800000000000000
+      internalID: 580420208082961192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 583
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89202315a95139dc0800000000000000
+      internalID: -3633536721826479464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 583
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a89721d704877e80800000000000000
+      internalID: -8180925028986546016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 536
+        width: 33
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91676ff21897e0e0800000000000000
+      internalID: -2240655082231733857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 541
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be260d027829877a0800000000000000
+      internalID: -6379187763101539605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 410
+        width: 195
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55337925cde045ea0800000000000000
+      internalID: -5885062473625160875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 492
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569f8a7ed786ec930800000000000000
+      internalID: 4165381595331098981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 512
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa71331830ec9620800000000000000
+      internalID: 2782345201252924072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 412
+        width: 146
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d200f8641223830800000000000000
+      internalID: 4049335601890077984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 446
+        width: 44
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1e71d244253a230800000000000000
+      internalID: 3648850575868027350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 501
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac93525540bf1b390800000000000000
+      internalID: -7804180683229414966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 378
+        width: 215
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d72d965131a1b20800000000000000
+      internalID: 3105815875716021556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 445
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dfa347630c7f530800000000000000
+      internalID: 3888788143368502660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 410
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d4453cd6a3efe70800000000000000
+      internalID: 9150815735966354710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 412
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf13368c2feff580800000000000000
+      internalID: -8791044973094821964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 212
+        width: 187
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730fa1af7a8fecf00800000000000000
+      internalID: 1139121156110610487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 212
+        width: 192
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b92bb5aa2f1c740800000000000000
+      internalID: 5170680660694833968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 200
+        width: 153
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd578275a27246b0800000000000000
+      internalID: -5313558555427119682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 207
+        width: 195
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c29e35ca89a5a00800000000000000
+      internalID: 746076554192825413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 315
+        width: 38
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baca8adb4bb227a0800000000000000
+      internalID: -6403349785703953740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 318
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7015588e1a2ae90800000000000000
+      internalID: -7015867249448646745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 338
+        width: 55
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02610ae52d55b7d20800000000000000
+      internalID: 3277307515861210656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 335
+        width: 53
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaef190d8cecc5f0800000000000000
+      internalID: -734952548680602945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 13
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328c4a39ab3a34c60800000000000000
+      internalID: 7801259001272125475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 16
+        width: 193
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e31ef32bb7f16920800000000000000
+      internalID: 2981936811430777833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 154
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d240db1778bf6baf0800000000000000
+      internalID: -380840559318858707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 7
+        width: 195
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96bcb3f0dfa90750800000000000000
+      internalID: 6271737268067415709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoadsFantasySpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 3
+        width: 163
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acb785af2357b920800000000000000
+      internalID: 3005962740398800032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RoadsFantasySpriteSheet_0: -4212435900170515015
+      RoadsFantasySpriteSheet_1: -4567743159528579610
+      RoadsFantasySpriteSheet_10: 8956269837465510930
+      RoadsFantasySpriteSheet_11: 3053856089880912041
+      RoadsFantasySpriteSheet_12: 7432028982325361709
+      RoadsFantasySpriteSheet_13: 1690228822129904259
+      RoadsFantasySpriteSheet_14: 1654364158137039365
+      RoadsFantasySpriteSheet_15: -5083892362450229932
+      RoadsFantasySpriteSheet_16: -6964970870519127905
+      RoadsFantasySpriteSheet_17: 7464248740541070616
+      RoadsFantasySpriteSheet_18: 3594315245179287029
+      RoadsFantasySpriteSheet_19: -3185280917151291903
+      RoadsFantasySpriteSheet_2: -3486588512646608443
+      RoadsFantasySpriteSheet_20: 8358389316331160908
+      RoadsFantasySpriteSheet_21: -6387024409970020064
+      RoadsFantasySpriteSheet_22: -7730317850445450199
+      RoadsFantasySpriteSheet_23: -1369251302179837173
+      RoadsFantasySpriteSheet_24: 3836272665333780090
+      RoadsFantasySpriteSheet_25: -8563263151707858436
+      RoadsFantasySpriteSheet_26: 580420208082961192
+      RoadsFantasySpriteSheet_27: -3633536721826479464
+      RoadsFantasySpriteSheet_28: -8180925028986546016
+      RoadsFantasySpriteSheet_29: -2240655082231733857
+      RoadsFantasySpriteSheet_3: -1976862501165758415
+      RoadsFantasySpriteSheet_30: -6379187763101539605
+      RoadsFantasySpriteSheet_31: -5885062473625160875
+      RoadsFantasySpriteSheet_32: 4165381595331098981
+      RoadsFantasySpriteSheet_33: 2782345201252924072
+      RoadsFantasySpriteSheet_34: 4049335601890077984
+      RoadsFantasySpriteSheet_35: 3648850575868027350
+      RoadsFantasySpriteSheet_36: -7804180683229414966
+      RoadsFantasySpriteSheet_37: 3105815875716021556
+      RoadsFantasySpriteSheet_38: 3888788143368502660
+      RoadsFantasySpriteSheet_39: 9150815735966354710
+      RoadsFantasySpriteSheet_4: 3849578619376026531
+      RoadsFantasySpriteSheet_40: -8791044973094821964
+      RoadsFantasySpriteSheet_41: 1139121156110610487
+      RoadsFantasySpriteSheet_42: 5170680660694833968
+      RoadsFantasySpriteSheet_43: -5313558555427119682
+      RoadsFantasySpriteSheet_44: 746076554192825413
+      RoadsFantasySpriteSheet_45: -6403349785703953740
+      RoadsFantasySpriteSheet_46: -7015867249448646745
+      RoadsFantasySpriteSheet_47: 3277307515861210656
+      RoadsFantasySpriteSheet_48: -734952548680602945
+      RoadsFantasySpriteSheet_49: 7801259001272125475
+      RoadsFantasySpriteSheet_5: -2543161353861062461
+      RoadsFantasySpriteSheet_50: 2981936811430777833
+      RoadsFantasySpriteSheet_51: -380840559318858707
+      RoadsFantasySpriteSheet_52: 6271737268067415709
+      RoadsFantasySpriteSheet_53: 3005962740398800032
+      RoadsFantasySpriteSheet_6: 1811635901684672779
+      RoadsFantasySpriteSheet_7: -8751363578824378917
+      RoadsFantasySpriteSheet_8: -4058070576106389307
+      RoadsFantasySpriteSheet_9: -7314175988611452974
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

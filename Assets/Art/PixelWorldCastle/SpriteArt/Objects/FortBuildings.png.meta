@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: a0e5f306b929d680aa3bec800978ac89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8387172055507568251
+    second: FortBuildings_0
+  - first:
+      213: 5478095339845274758
+    second: FortBuildings_1
+  - first:
+      213: 7136256808617643698
+    second: FortBuildings_2
+  - first:
+      213: 535145205158161702
+    second: FortBuildings_3
+  - first:
+      213: 5253923619833251822
+    second: FortBuildings_4
+  - first:
+      213: 5412730440344376158
+    second: FortBuildings_5
+  - first:
+      213: 5446037266424214493
+    second: FortBuildings_6
+  - first:
+      213: 1157906464628545669
+    second: FortBuildings_7
+  - first:
+      213: -6554325043139531681
+    second: FortBuildings_8
+  - first:
+      213: 6175566767803891247
+    second: FortBuildings_9
+  - first:
+      213: -6193393313824600875
+    second: FortBuildings_10
+  - first:
+      213: -5372515163687281180
+    second: FortBuildings_11
+  - first:
+      213: 2176671951574252671
+    second: FortBuildings_12
+  - first:
+      213: 1646989430285299184
+    second: FortBuildings_13
+  - first:
+      213: -1139540220955620694
+    second: FortBuildings_14
+  - first:
+      213: -6206574092726107946
+    second: FortBuildings_15
+  - first:
+      213: 3106477833180380437
+    second: FortBuildings_16
+  - first:
+      213: -9089396533264577563
+    second: FortBuildings_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FortBuildings_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 553
+        width: 282
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5897361e377ca9b80800000000000000
+      internalID: -8387172055507568251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_1
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 791
+        width: 297
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c4339ffaa160c40800000000000000
+      internalID: 5478095339845274758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_2
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 791
+        width: 365
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be0e9702c3190360800000000000000
+      internalID: 7136256808617643698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_3
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 791
+        width: 365
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62da4b09ab73d6700800000000000000
+      internalID: 535145205158161702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_4
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 553
+        width: 297
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7023d12bfa9e840800000000000000
+      internalID: 5253923619833251822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 474
+        width: 145
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e539ba958a1ed1b40800000000000000
+      internalID: 5412730440344376158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_6
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 543
+        width: 193
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd331ca1a06349b40800000000000000
+      internalID: 5446037266424214493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_7
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 645
+        width: 342
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58810537bc5b11010800000000000000
+      internalID: 1157906464628545669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 347
+        width: 260
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ca83d791c5a05a0800000000000000
+      internalID: -6554325043139531681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 319
+        width: 297
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e78a9714504b550800000000000000
+      internalID: 6175566767803891247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_10
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 262
+        width: 124
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc84375895ac0aa0800000000000000
+      internalID: -6193393313824600875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_11
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 61
+        width: 225
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed15066cedf075b0800000000000000
+      internalID: -5372515163687281180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_12
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 59
+        width: 225
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cb3228b97153e10800000000000000
+      internalID: 2176671951574252671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_13
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 61
+        width: 225
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd6af429284bd610800000000000000
+      internalID: 1646989430285299184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 159
+        width: 193
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa8ba2e43a8f20f0800000000000000
+      internalID: -1139540220955620694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_15
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 184
+        width: 279
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d00bea1fb1ddd9a0800000000000000
+      internalID: -6206574092726107946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_16
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 50
+        width: 124
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d7755612d6c1b20800000000000000
+      internalID: 3106477833180380437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortBuildings_17
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 51
+        width: 279
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb091cb20afbd180800000000000000
+      internalID: -9089396533264577563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FortBuildings_0: -8387172055507568251
+      FortBuildings_1: 5478095339845274758
+      FortBuildings_10: -6193393313824600875
+      FortBuildings_11: -5372515163687281180
+      FortBuildings_12: 2176671951574252671
+      FortBuildings_13: 1646989430285299184
+      FortBuildings_14: -1139540220955620694
+      FortBuildings_15: -6206574092726107946
+      FortBuildings_16: 3106477833180380437
+      FortBuildings_17: -9089396533264577563
+      FortBuildings_2: 7136256808617643698
+      FortBuildings_3: 535145205158161702
+      FortBuildings_4: 5253923619833251822
+      FortBuildings_5: 5412730440344376158
+      FortBuildings_6: 5446037266424214493
+      FortBuildings_7: 1157906464628545669
+      FortBuildings_8: -6554325043139531681
+      FortBuildings_9: 6175566767803891247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

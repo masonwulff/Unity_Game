@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 04aa831ca12bf821d94145e87635deab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5367210454028589557
+    second: CastleEnglish_0
+  - first:
+      213: -904102757001266679
+    second: CastleEnglish_1
+  - first:
+      213: -7326688004271064410
+    second: CastleEnglish_2
+  - first:
+      213: -4004672087613016504
+    second: CastleEnglish_3
+  - first:
+      213: 5216157652017121432
+    second: CastleEnglish_4
+  - first:
+      213: 4640769922060277200
+    second: CastleEnglish_5
+  - first:
+      213: -5711742835918961560
+    second: CastleEnglish_6
+  - first:
+      213: 8838639236097496504
+    second: CastleEnglish_7
+  - first:
+      213: 2402808288228991826
+    second: CastleEnglish_8
+  - first:
+      213: -316658661567067304
+    second: CastleEnglish_9
+  - first:
+      213: 2150245958087847406
+    second: CastleEnglish_10
+  - first:
+      213: 7127127327102233019
+    second: CastleEnglish_11
+  - first:
+      213: 999065722832952350
+    second: CastleEnglish_12
+  - first:
+      213: -3872774926071731855
+    second: CastleEnglish_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CastleEnglish_0
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1248
+        width: 180
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f91323a8792c7a40800000000000000
+      internalID: 5367210454028589557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_1
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 767
+        width: 579
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90afc78255bf373f0800000000000000
+      internalID: -904102757001266679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_2
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1270
+        width: 307
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aabe4d1410625a90800000000000000
+      internalID: -7326688004271064410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_3
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1272
+        width: 301
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84677e734fb8c68c0800000000000000
+      internalID: -4004672087613016504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1136
+        width: 268
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8988ae48fb3836840800000000000000
+      internalID: 5216157652017121432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_5
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 779
+        width: 555
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d558b008a3576040800000000000000
+      internalID: 4640769922060277200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1013
+        width: 270
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8640ba02720dbb0b0800000000000000
+      internalID: -5711742835918961560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 799
+        width: 83
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5db6d5e8729aa70800000000000000
+      internalID: 8838639236097496504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 646
+        width: 262
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253e043586d785120800000000000000
+      internalID: 2402808288228991826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_9
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 22
+        width: 579
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b8e3200a00b9bf0800000000000000
+      internalID: -316658661567067304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_10
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 21
+        width: 579
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedab8f6e4537dd10800000000000000
+      internalID: 2150245958087847406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_11
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 538
+        width: 251
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb968e8fa84a8e260800000000000000
+      internalID: 7127127327102233019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_12
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 458
+        width: 86
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c1abc4bf46ddd00800000000000000
+      internalID: 999065722832952350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastleEnglish_13
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 468
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179647c39b3214ac0800000000000000
+      internalID: -3872774926071731855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CastleEnglish_0: 5367210454028589557
+      CastleEnglish_1: -904102757001266679
+      CastleEnglish_10: 2150245958087847406
+      CastleEnglish_11: 7127127327102233019
+      CastleEnglish_12: 999065722832952350
+      CastleEnglish_13: -3872774926071731855
+      CastleEnglish_2: -7326688004271064410
+      CastleEnglish_3: -4004672087613016504
+      CastleEnglish_4: 5216157652017121432
+      CastleEnglish_5: 4640769922060277200
+      CastleEnglish_6: -5711742835918961560
+      CastleEnglish_7: 8838639236097496504
+      CastleEnglish_8: 2402808288228991826
+      CastleEnglish_9: -316658661567067304
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

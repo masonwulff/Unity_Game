@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 72b7844b7524386a19b8e636267a1aca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6291161372794789594
+    second: farm_shovel_atlas_32x32_0
+  - first:
+      213: -744106098013018108
+    second: farm_shovel_atlas_32x32_1
+  - first:
+      213: 3832308877158667769
+    second: farm_shovel_atlas_32x32_2
+  - first:
+      213: -5846857989863356688
+    second: farm_shovel_atlas_32x32_3
+  - first:
+      213: 4704700505099829688
+    second: farm_shovel_atlas_32x32_4
+  - first:
+      213: 6210598874745989869
+    second: farm_shovel_atlas_32x32_5
+  - first:
+      213: 1375354791509579453
+    second: farm_shovel_atlas_32x32_6
+  - first:
+      213: 6459673875406082670
+    second: farm_shovel_atlas_32x32_7
+  - first:
+      213: 1000536042071535426
+    second: farm_shovel_atlas_32x32_8
+  - first:
+      213: 3728472342771128552
+    second: farm_shovel_atlas_32x32_9
+  - first:
+      213: -3823166473054251386
+    second: farm_shovel_atlas_32x32_10
+  - first:
+      213: 1320330659497065747
+    second: farm_shovel_atlas_32x32_11
+  - first:
+      213: -2834406923158607454
+    second: farm_shovel_atlas_32x32_12
+  - first:
+      213: 1196828093258876738
+    second: farm_shovel_atlas_32x32_13
+  - first:
+      213: -1818892774129083458
+    second: farm_shovel_atlas_32x32_14
+  - first:
+      213: -1561830548308264867
+    second: farm_shovel_atlas_32x32_15
+  - first:
+      213: 4682403655494222404
+    second: farm_shovel_atlas_32x32_16
+  - first:
+      213: -6820331636676588098
+    second: farm_shovel_atlas_32x32_17
+  - first:
+      213: -4471206555267749439
+    second: farm_shovel_atlas_32x32_18
+  - first:
+      213: 429312150026277259
+    second: farm_shovel_atlas_32x32_19
+  - first:
+      213: -2512754251400177067
+    second: farm_shovel_atlas_32x32_20
+  - first:
+      213: 749157873794126556
+    second: farm_shovel_atlas_32x32_21
+  - first:
+      213: -5172105461703895866
+    second: farm_shovel_atlas_32x32_22
+  - first:
+      213: -813909093560158721
+    second: farm_shovel_atlas_32x32_23
+  - first:
+      213: 5430116757679115528
+    second: farm_shovel_atlas_32x32_24
+  - first:
+      213: 5239314996744436813
+    second: farm_shovel_atlas_32x32_25
+  - first:
+      213: 8932150804113083480
+    second: farm_shovel_atlas_32x32_26
+  - first:
+      213: -7892188299258386345
+    second: farm_shovel_atlas_32x32_27
+  - first:
+      213: -1439898303412756788
+    second: farm_shovel_atlas_32x32_28
+  - first:
+      213: -2263299081955655167
+    second: farm_shovel_atlas_32x32_29
+  - first:
+      213: 7605902144949845140
+    second: farm_shovel_atlas_32x32_30
+  - first:
+      213: 2678803143058677697
+    second: farm_shovel_atlas_32x32_31
+  - first:
+      213: 605424000022843051
+    second: farm_shovel_atlas_32x32_32
+  - first:
+      213: -5620954051514164212
+    second: farm_shovel_atlas_32x32_33
+  - first:
+      213: 3162278348986945420
+    second: farm_shovel_atlas_32x32_34
+  - first:
+      213: -5094214427450526157
+    second: farm_shovel_atlas_32x32_35
+  - first:
+      213: -7414364325805149869
+    second: farm_shovel_atlas_32x32_36
+  - first:
+      213: -2221791839474825812
+    second: farm_shovel_atlas_32x32_37
+  - first:
+      213: 7715295461056431869
+    second: farm_shovel_atlas_32x32_38
+  - first:
+      213: 4771234285711093112
+    second: farm_shovel_atlas_32x32_39
+  - first:
+      213: 8552094538164052931
+    second: farm_shovel_atlas_32x32_40
+  - first:
+      213: -7815773524530727370
+    second: farm_shovel_atlas_32x32_41
+  - first:
+      213: 662480977201596835
+    second: farm_shovel_atlas_32x32_42
+  - first:
+      213: 6919956352342396115
+    second: farm_shovel_atlas_32x32_43
+  - first:
+      213: -2192810008221880540
+    second: farm_shovel_atlas_32x32_44
+  - first:
+      213: -1656698648402635562
+    second: farm_shovel_atlas_32x32_45
+  - first:
+      213: 6932928793805522237
+    second: farm_shovel_atlas_32x32_46
+  - first:
+      213: -6982350433841607886
+    second: farm_shovel_atlas_32x32_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 231
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade9712cfe1be4750800000000000000
+      internalID: 6291161372794789594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 231
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4086bb042776ca5f0800000000000000
+      internalID: -744106098013018108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 231
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f55e9c8e981f2530800000000000000
+      internalID: 3832308877158667769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 231
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f64a0ed2a9cbdea0800000000000000
+      internalID: -5846857989863356688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 231
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1831dce247a4140800000000000000
+      internalID: 4704700505099829688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 231
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deaecab75ca703650800000000000000
+      internalID: 6210598874745989869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db65f0c55ed361310800000000000000
+      internalID: 1375354791509579453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6253743a2f55a950800000000000000
+      internalID: 6459673875406082670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 231
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f26acaa3e92ed00800000000000000
+      internalID: 1000536042071535426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8ddb967d13eb330800000000000000
+      internalID: 3728472342771128552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 231
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6861b68495261fac0800000000000000
+      internalID: -3823166473054251386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 231
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d31694db1c25210800000000000000
+      internalID: 1320330659497065747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 199
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a92934bbe92aa8d0800000000000000
+      internalID: -2834406923158607454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 199
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24747eb4fccfb9010800000000000000
+      internalID: 1196828093258876738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 199
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbd289a8aef1c6e0800000000000000
+      internalID: -1818892774129083458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 199
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d587bb82463435ae0800000000000000
+      internalID: -1561830548308264867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 199
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44249b4f05d3bf040800000000000000
+      internalID: 4682403655494222404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 199
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd888913805951a0800000000000000
+      internalID: -6820331636676588098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 199
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c92ed3d35513f1c0800000000000000
+      internalID: -4471206555267749439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 199
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b815318302935f500800000000000000
+      internalID: 429312150026277259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 199
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a907d4257e02dd0800000000000000
+      internalID: -2512754251400177067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 199
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd29f24fd1b856a00800000000000000
+      internalID: 749157873794126556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 199
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4184e4c7df838b0800000000000000
+      internalID: -5172105461703895866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 199
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5f2eeddf964b4f0800000000000000
+      internalID: -813909093560158721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d0c5ecb66ab5b40800000000000000
+      internalID: 5430116757679115528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 167
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c345ffa39c5b840800000000000000
+      internalID: 5239314996744436813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 167
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c416fe4df55fb70800000000000000
+      internalID: 8932150804113083480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 167
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758a5327e80597290800000000000000
+      internalID: -7892188299258386345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 167
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce15683f14740ce0800000000000000
+      internalID: -1439898303412756788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 167
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102c097f9752790e0800000000000000
+      internalID: -2263299081955655167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 167
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cfd1af3b79d8960800000000000000
+      internalID: 7605902144949845140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 167
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf563504450d2520800000000000000
+      internalID: 2678803143058677697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 167
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae8bdb9be5e66800800000000000000
+      internalID: 605424000022843051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 167
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c94bc321c5ef1b0800000000000000
+      internalID: -5620954051514164212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 167
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f8648676ba2eb20800000000000000
+      internalID: 3162278348986945420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 167
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3363422f7f6bd49b0800000000000000
+      internalID: -5094214427450526157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 135
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3513e0dbde2ea1990800000000000000
+      internalID: -7414364325805149869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 135
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5cd33f71c9a21e0800000000000000
+      internalID: -2221791839474825812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 135
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6c37d285c321b60800000000000000
+      internalID: 7715295461056431869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 135
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d69f3cd44d63240800000000000000
+      internalID: 4771234285711093112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 135
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3a3d8eba42fa670800000000000000
+      internalID: 8552094538164052931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 135
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6367171a36bc88390800000000000000
+      internalID: -7815773524530727370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a90e8450fa913900800000000000000
+      internalID: 662480977201596835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc839293af980060800000000000000
+      internalID: 6919956352342396115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 135
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f63006ae29191e0800000000000000
+      internalID: -2192810008221880540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4571a5b593209e0800000000000000
+      internalID: -1656698648402635562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 135
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d350bd77106b63060800000000000000
+      internalID: 6932928793805522237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: farm_shovel_atlas_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 135
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b83954645b91f90800000000000000
+      internalID: -6982350433841607886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      farm_shovel_atlas_32x32_0: 6291161372794789594
+      farm_shovel_atlas_32x32_1: -744106098013018108
+      farm_shovel_atlas_32x32_10: -3823166473054251386
+      farm_shovel_atlas_32x32_11: 1320330659497065747
+      farm_shovel_atlas_32x32_12: -2834406923158607454
+      farm_shovel_atlas_32x32_13: 1196828093258876738
+      farm_shovel_atlas_32x32_14: -1818892774129083458
+      farm_shovel_atlas_32x32_15: -1561830548308264867
+      farm_shovel_atlas_32x32_16: 4682403655494222404
+      farm_shovel_atlas_32x32_17: -6820331636676588098
+      farm_shovel_atlas_32x32_18: -4471206555267749439
+      farm_shovel_atlas_32x32_19: 429312150026277259
+      farm_shovel_atlas_32x32_2: 3832308877158667769
+      farm_shovel_atlas_32x32_20: -2512754251400177067
+      farm_shovel_atlas_32x32_21: 749157873794126556
+      farm_shovel_atlas_32x32_22: -5172105461703895866
+      farm_shovel_atlas_32x32_23: -813909093560158721
+      farm_shovel_atlas_32x32_24: 5430116757679115528
+      farm_shovel_atlas_32x32_25: 5239314996744436813
+      farm_shovel_atlas_32x32_26: 8932150804113083480
+      farm_shovel_atlas_32x32_27: -7892188299258386345
+      farm_shovel_atlas_32x32_28: -1439898303412756788
+      farm_shovel_atlas_32x32_29: -2263299081955655167
+      farm_shovel_atlas_32x32_3: -5846857989863356688
+      farm_shovel_atlas_32x32_30: 7605902144949845140
+      farm_shovel_atlas_32x32_31: 2678803143058677697
+      farm_shovel_atlas_32x32_32: 605424000022843051
+      farm_shovel_atlas_32x32_33: -5620954051514164212
+      farm_shovel_atlas_32x32_34: 3162278348986945420
+      farm_shovel_atlas_32x32_35: -5094214427450526157
+      farm_shovel_atlas_32x32_36: -7414364325805149869
+      farm_shovel_atlas_32x32_37: -2221791839474825812
+      farm_shovel_atlas_32x32_38: 7715295461056431869
+      farm_shovel_atlas_32x32_39: 4771234285711093112
+      farm_shovel_atlas_32x32_4: 4704700505099829688
+      farm_shovel_atlas_32x32_40: 8552094538164052931
+      farm_shovel_atlas_32x32_41: -7815773524530727370
+      farm_shovel_atlas_32x32_42: 662480977201596835
+      farm_shovel_atlas_32x32_43: 6919956352342396115
+      farm_shovel_atlas_32x32_44: -2192810008221880540
+      farm_shovel_atlas_32x32_45: -1656698648402635562
+      farm_shovel_atlas_32x32_46: 6932928793805522237
+      farm_shovel_atlas_32x32_47: -6982350433841607886
+      farm_shovel_atlas_32x32_5: 6210598874745989869
+      farm_shovel_atlas_32x32_6: 1375354791509579453
+      farm_shovel_atlas_32x32_7: 6459673875406082670
+      farm_shovel_atlas_32x32_8: 1000536042071535426
+      farm_shovel_atlas_32x32_9: 3728472342771128552
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

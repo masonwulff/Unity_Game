@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 52df642e2bc45865d839bc5fd4a1fee4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1496243097329624124
+    second: EvilEnvironmentElements_0
+  - first:
+      213: -1717258457187526492
+    second: EvilEnvironmentElements_1
+  - first:
+      213: -215113806087947696
+    second: EvilEnvironmentElements_2
+  - first:
+      213: 3399920330312408230
+    second: EvilEnvironmentElements_3
+  - first:
+      213: 7105693303944466621
+    second: EvilEnvironmentElements_4
+  - first:
+      213: -4759635626917280896
+    second: EvilEnvironmentElements_5
+  - first:
+      213: -7468719038953375611
+    second: EvilEnvironmentElements_6
+  - first:
+      213: -152600933927402807
+    second: EvilEnvironmentElements_7
+  - first:
+      213: -8874676005683879031
+    second: EvilEnvironmentElements_8
+  - first:
+      213: 1918903821439906786
+    second: EvilEnvironmentElements_9
+  - first:
+      213: -4171585999164711692
+    second: EvilEnvironmentElements_10
+  - first:
+      213: 5289573039791204275
+    second: EvilEnvironmentElements_11
+  - first:
+      213: -5697840412889255670
+    second: EvilEnvironmentElements_12
+  - first:
+      213: -9210533585617513348
+    second: EvilEnvironmentElements_13
+  - first:
+      213: 5333383430137712849
+    second: EvilEnvironmentElements_14
+  - first:
+      213: -7309798400642893987
+    second: EvilEnvironmentElements_15
+  - first:
+      213: 5231905171303807212
+    second: EvilEnvironmentElements_16
+  - first:
+      213: -7036147035880560864
+    second: EvilEnvironmentElements_17
+  - first:
+      213: 2424532196673542940
+    second: EvilEnvironmentElements_18
+  - first:
+      213: -3019245654469178923
+    second: EvilEnvironmentElements_19
+  - first:
+      213: -9165530262623001026
+    second: EvilEnvironmentElements_20
+  - first:
+      213: -6238333760978449428
+    second: EvilEnvironmentElements_21
+  - first:
+      213: -6043758558282149963
+    second: EvilEnvironmentElements_22
+  - first:
+      213: -5300312734644667671
+    second: EvilEnvironmentElements_23
+  - first:
+      213: 4087899125619711482
+    second: EvilEnvironmentElements_24
+  - first:
+      213: 8281701983272854630
+    second: EvilEnvironmentElements_25
+  - first:
+      213: 3101564500208268208
+    second: EvilEnvironmentElements_26
+  - first:
+      213: -6235480544282955103
+    second: EvilEnvironmentElements_27
+  - first:
+      213: 5322057000192845733
+    second: EvilEnvironmentElements_28
+  - first:
+      213: -1226361200241796840
+    second: EvilEnvironmentElements_29
+  - first:
+      213: -6906609487179665959
+    second: EvilEnvironmentElements_30
+  - first:
+      213: -6899333870501022490
+    second: EvilEnvironmentElements_31
+  - first:
+      213: 6703350008842252048
+    second: EvilEnvironmentElements_32
+  - first:
+      213: -6923161363896017622
+    second: EvilEnvironmentElements_33
+  - first:
+      213: -549108499018104033
+    second: EvilEnvironmentElements_34
+  - first:
+      213: -1949232788525438023
+    second: EvilEnvironmentElements_35
+  - first:
+      213: -7002338279241336228
+    second: EvilEnvironmentElements_36
+  - first:
+      213: 4320461164373810622
+    second: EvilEnvironmentElements_37
+  - first:
+      213: 1927518916240315474
+    second: EvilEnvironmentElements_38
+  - first:
+      213: 6806373758857483700
+    second: EvilEnvironmentElements_39
+  - first:
+      213: 103128013087812783
+    second: EvilEnvironmentElements_40
+  - first:
+      213: 3837600743583088248
+    second: EvilEnvironmentElements_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 66
+        width: 87
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb990694d64c3be0800000000000000
+      internalID: -1496243097329624124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 61
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a85dc718821b28e0800000000000000
+      internalID: -1717258457187526492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 160
+        width: 83
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a78d11223c30df0800000000000000
+      internalID: -215113806087947696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 152
+        width: 107
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac56e0e681fe2f20800000000000000
+      internalID: 3399920330312408230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 115
+        width: 74
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db05b70996e7c9260800000000000000
+      internalID: 7105693303944466621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_5
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 115
+        width: 74
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0834d4d6d9062fdb0800000000000000
+      internalID: -4759635626917280896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_6
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 111
+        width: 60
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588bcf3ea97c95890800000000000000
+      internalID: -7468719038953375611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_7
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 41
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c24dd4524ad1edf0800000000000000
+      internalID: -152600933927402807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_8
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 88
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983a7806131d6d480800000000000000
+      internalID: -8874676005683879031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_9
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 88
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3b01bdbd051aa10800000000000000
+      internalID: 1918903821439906786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_10
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 59
+        width: 45
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc5bc1c2ac8b16c0800000000000000
+      internalID: -4171585999164711692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_11
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 34
+        width: 100
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7ec3287a6586940800000000000000
+      internalID: 5289573039791204275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_12
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 56
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01feda35543de0b0800000000000000
+      internalID: -5697840412889255670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_13
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 56
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74967dd08c9d2080800000000000000
+      internalID: -9210533585617513348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_14
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 67
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d01054e8fbf30a40800000000000000
+      internalID: 5333383430137712849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 12
+        width: 15
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5736f565116e8a90800000000000000
+      internalID: -7309798400642893987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_16
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 10
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8b71298067b9840800000000000000
+      internalID: 5231905171303807212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_17
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 4
+        width: 12
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027ebeacc859a5e90800000000000000
+      internalID: -7036147035880560864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 10
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b5939ef2ba5a120800000000000000
+      internalID: 2424532196673542940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_19
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 11
+        width: 22
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d909bbe21c7916d0800000000000000
+      internalID: -3019245654469178923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 4
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36634689ce7dc080800000000000000
+      internalID: -9165530262623001026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_21
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 5
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb8d8a1f7cfc69a0800000000000000
+      internalID: -6238333760978449428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_22
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 29
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf8d59cc91402ca0800000000000000
+      internalID: -6043758558282149963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_23
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 23
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea760d66a18176b0800000000000000
+      internalID: -5300312734644667671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_24
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd513c98922bb830800000000000000
+      internalID: 4087899125619711482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_25
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 21
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66460a053148ee270800000000000000
+      internalID: 8281701983272854630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_26
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 28
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b330eaea78fa0b20800000000000000
+      internalID: 3101564500208268208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_27
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 29
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2b7226b7f1779a0800000000000000
+      internalID: -6235480544282955103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_28
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 33
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a720eae4aebbd940800000000000000
+      internalID: 5322057000192845733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_29
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 41
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81914456cf61bfee0800000000000000
+      internalID: -1226361200241796840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_30
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 3
+        width: 56
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2052a34bc620a0800000000000000
+      internalID: -6906609487179665959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_31
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e437f52664a040a0800000000000000
+      internalID: -6899333870501022490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_32
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f67223155170d50800000000000000
+      internalID: 6703350008842252048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_33
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dd4468b6dfbef90800000000000000
+      internalID: -6923161363896017622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_34
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13c0ecbabc2168f0800000000000000
+      internalID: -549108499018104033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_35
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 3
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bba5673b1fe2f4e0800000000000000
+      internalID: -1949232788525438023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_36
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 4
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a33bc5f62b2de90800000000000000
+      internalID: -7002338279241336228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_37
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 25
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd1f58c98c55fb30800000000000000
+      internalID: 4320461164373810622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_38
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 25
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254995ced3cefba10800000000000000
+      internalID: 1927518916240315474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_39
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 3
+        width: 49
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b59d393fd8157e50800000000000000
+      internalID: 6806373758857483700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_40
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facad7aa1626e6100800000000000000
+      internalID: 103128013087812783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EvilEnvironmentElements_41
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 4
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e7b073b85e14530800000000000000
+      internalID: 3837600743583088248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EvilEnvironmentElements_0: -1496243097329624124
+      EvilEnvironmentElements_1: -1717258457187526492
+      EvilEnvironmentElements_10: -4171585999164711692
+      EvilEnvironmentElements_11: 5289573039791204275
+      EvilEnvironmentElements_12: -5697840412889255670
+      EvilEnvironmentElements_13: -9210533585617513348
+      EvilEnvironmentElements_14: 5333383430137712849
+      EvilEnvironmentElements_15: -7309798400642893987
+      EvilEnvironmentElements_16: 5231905171303807212
+      EvilEnvironmentElements_17: -7036147035880560864
+      EvilEnvironmentElements_18: 2424532196673542940
+      EvilEnvironmentElements_19: -3019245654469178923
+      EvilEnvironmentElements_2: -215113806087947696
+      EvilEnvironmentElements_20: -9165530262623001026
+      EvilEnvironmentElements_21: -6238333760978449428
+      EvilEnvironmentElements_22: -6043758558282149963
+      EvilEnvironmentElements_23: -5300312734644667671
+      EvilEnvironmentElements_24: 4087899125619711482
+      EvilEnvironmentElements_25: 8281701983272854630
+      EvilEnvironmentElements_26: 3101564500208268208
+      EvilEnvironmentElements_27: -6235480544282955103
+      EvilEnvironmentElements_28: 5322057000192845733
+      EvilEnvironmentElements_29: -1226361200241796840
+      EvilEnvironmentElements_3: 3399920330312408230
+      EvilEnvironmentElements_30: -6906609487179665959
+      EvilEnvironmentElements_31: -6899333870501022490
+      EvilEnvironmentElements_32: 6703350008842252048
+      EvilEnvironmentElements_33: -6923161363896017622
+      EvilEnvironmentElements_34: -549108499018104033
+      EvilEnvironmentElements_35: -1949232788525438023
+      EvilEnvironmentElements_36: -7002338279241336228
+      EvilEnvironmentElements_37: 4320461164373810622
+      EvilEnvironmentElements_38: 1927518916240315474
+      EvilEnvironmentElements_39: 6806373758857483700
+      EvilEnvironmentElements_4: 7105693303944466621
+      EvilEnvironmentElements_40: 103128013087812783
+      EvilEnvironmentElements_41: 3837600743583088248
+      EvilEnvironmentElements_5: -4759635626917280896
+      EvilEnvironmentElements_6: -7468719038953375611
+      EvilEnvironmentElements_7: -152600933927402807
+      EvilEnvironmentElements_8: -8874676005683879031
+      EvilEnvironmentElements_9: 1918903821439906786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

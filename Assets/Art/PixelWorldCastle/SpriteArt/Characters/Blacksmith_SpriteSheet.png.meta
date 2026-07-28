@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 2b955ca00bf0cb8dd883f999f4314f9c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4013431918032173136
+    second: Blacksmith_SpriteSheet_0
+  - first:
+      213: -7784123424442846607
+    second: Blacksmith_SpriteSheet_1
+  - first:
+      213: 1523468950336777479
+    second: Blacksmith_SpriteSheet_2
+  - first:
+      213: 4478529445867136306
+    second: Blacksmith_SpriteSheet_3
+  - first:
+      213: 5178984357235665017
+    second: Blacksmith_SpriteSheet_4
+  - first:
+      213: 3324551658140790480
+    second: Blacksmith_SpriteSheet_5
+  - first:
+      213: -5437470540112577398
+    second: Blacksmith_SpriteSheet_6
+  - first:
+      213: -8933465940823719959
+    second: Blacksmith_SpriteSheet_7
+  - first:
+      213: -4510842709740578117
+    second: Blacksmith_SpriteSheet_8
+  - first:
+      213: 1564872088446210881
+    second: Blacksmith_SpriteSheet_9
+  - first:
+      213: 6837950717679664593
+    second: Blacksmith_SpriteSheet_10
+  - first:
+      213: -5203204636178497143
+    second: Blacksmith_SpriteSheet_11
+  - first:
+      213: -8316098549492141035
+    second: Blacksmith_SpriteSheet_12
+  - first:
+      213: -441607908008367733
+    second: Blacksmith_SpriteSheet_13
+  - first:
+      213: -9082097811994735818
+    second: Blacksmith_SpriteSheet_14
+  - first:
+      213: -7632740545674782210
+    second: Blacksmith_SpriteSheet_15
+  - first:
+      213: -3085600656241806226
+    second: Blacksmith_SpriteSheet_16
+  - first:
+      213: -694734858800342542
+    second: Blacksmith_SpriteSheet_17
+  - first:
+      213: -6833243011693656085
+    second: Blacksmith_SpriteSheet_18
+  - first:
+      213: -1763107976586709014
+    second: Blacksmith_SpriteSheet_19
+  - first:
+      213: 7524505138365157500
+    second: Blacksmith_SpriteSheet_20
+  - first:
+      213: 8971451531809592693
+    second: Blacksmith_SpriteSheet_21
+  - first:
+      213: -8620404935445315028
+    second: Blacksmith_SpriteSheet_22
+  - first:
+      213: 8465156934755435360
+    second: Blacksmith_SpriteSheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 268
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b74a734fec6d48c0800000000000000
+      internalID: -4013431918032173136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 268
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172794eccfc39f390800000000000000
+      internalID: -7784123424442846607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 259
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d292b40f2742510800000000000000
+      internalID: 1523468950336777479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 259
+        width: 26
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235a9018dcee62e30800000000000000
+      internalID: 4478529445867136306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 204
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978265e55d27fd740800000000000000
+      internalID: 5178984357235665017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 204
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deeaec6e1e232e20800000000000000
+      internalID: 3324551658140790480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 204
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c30fb4a593a84b0800000000000000
+      internalID: -5437470540112577398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 204
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efb620fe04f50480800000000000000
+      internalID: -8933465940823719959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 204
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba904874744661c0800000000000000
+      internalID: -4510842709740578117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 204
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14392c69fda87b510800000000000000
+      internalID: 1564872088446210881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 131
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd7ceed2f745ee50800000000000000
+      internalID: 6837950717679664593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 131
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9814aee73f08ac7b0800000000000000
+      internalID: -5203204636178497143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 131
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51431680e68479c80800000000000000
+      internalID: -8316098549492141035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 131
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89682982f71fd9f0800000000000000
+      internalID: -441607908008367733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 131
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b83b4b828e5f180800000000000000
+      internalID: -9082097811994735818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 131
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef95558e9ee031690800000000000000
+      internalID: -7632740545674782210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 131
+        width: 29
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64bef52d8ebd25d0800000000000000
+      internalID: -3085600656241806226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 76
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9df18a35ecb56f0800000000000000
+      internalID: -694734858800342542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 76
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be744185fa17b21a0800000000000000
+      internalID: -6833243011693656085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 76
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae734eaf2ae2887e0800000000000000
+      internalID: -1763107976586709014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 12
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c705bda8e896c6860800000000000000
+      internalID: 7524505138365157500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 10
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5751529a2aff08c70800000000000000
+      internalID: 8971451531809592693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 9
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2202c2526b2e5880800000000000000
+      internalID: -8620404935445315028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blacksmith_SpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 5
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0634800c1674a7570800000000000000
+      internalID: 8465156934755435360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blacksmith_SpriteSheet_0: -4013431918032173136
+      Blacksmith_SpriteSheet_1: -7784123424442846607
+      Blacksmith_SpriteSheet_10: 6837950717679664593
+      Blacksmith_SpriteSheet_11: -5203204636178497143
+      Blacksmith_SpriteSheet_12: -8316098549492141035
+      Blacksmith_SpriteSheet_13: -441607908008367733
+      Blacksmith_SpriteSheet_14: -9082097811994735818
+      Blacksmith_SpriteSheet_15: -7632740545674782210
+      Blacksmith_SpriteSheet_16: -3085600656241806226
+      Blacksmith_SpriteSheet_17: -694734858800342542
+      Blacksmith_SpriteSheet_18: -6833243011693656085
+      Blacksmith_SpriteSheet_19: -1763107976586709014
+      Blacksmith_SpriteSheet_2: 1523468950336777479
+      Blacksmith_SpriteSheet_20: 7524505138365157500
+      Blacksmith_SpriteSheet_21: 8971451531809592693
+      Blacksmith_SpriteSheet_22: -8620404935445315028
+      Blacksmith_SpriteSheet_23: 8465156934755435360
+      Blacksmith_SpriteSheet_3: 4478529445867136306
+      Blacksmith_SpriteSheet_4: 5178984357235665017
+      Blacksmith_SpriteSheet_5: 3324551658140790480
+      Blacksmith_SpriteSheet_6: -5437470540112577398
+      Blacksmith_SpriteSheet_7: -8933465940823719959
+      Blacksmith_SpriteSheet_8: -4510842709740578117
+      Blacksmith_SpriteSheet_9: 1564872088446210881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: d99f15af04a4fcd97b9bd001163aac2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8635445200422066559
+    second: ElvenBarracks_0
+  - first:
+      213: -1643028235081716635
+    second: ElvenBarracks_1
+  - first:
+      213: -4800893614594526141
+    second: ElvenBarracks_2
+  - first:
+      213: -4599807655299096122
+    second: ElvenBarracks_3
+  - first:
+      213: 2449474685429804761
+    second: ElvenBarracks_4
+  - first:
+      213: 9053121148433551102
+    second: ElvenBarracks_5
+  - first:
+      213: 1875742994044459533
+    second: ElvenBarracks_6
+  - first:
+      213: -6121583545620837981
+    second: ElvenBarracks_7
+  - first:
+      213: 1354877184233648014
+    second: ElvenBarracks_8
+  - first:
+      213: 592928106963761729
+    second: ElvenBarracks_9
+  - first:
+      213: -7950880627541528459
+    second: ElvenBarracks_10
+  - first:
+      213: -2287402609924489845
+    second: ElvenBarracks_11
+  - first:
+      213: -6600337540115194121
+    second: ElvenBarracks_12
+  - first:
+      213: -756750378032448073
+    second: ElvenBarracks_13
+  - first:
+      213: 7876223839678806113
+    second: ElvenBarracks_14
+  - first:
+      213: 1343184570428994522
+    second: ElvenBarracks_15
+  - first:
+      213: -8038372451343981988
+    second: ElvenBarracks_16
+  - first:
+      213: -8920561193462967940
+    second: ElvenBarracks_17
+  - first:
+      213: -5401735336450266645
+    second: ElvenBarracks_18
+  - first:
+      213: 4152905809862121999
+    second: ElvenBarracks_19
+  - first:
+      213: -2158118006057172694
+    second: ElvenBarracks_20
+  - first:
+      213: -1858002155746961134
+    second: ElvenBarracks_21
+  - first:
+      213: -5592071933778286387
+    second: ElvenBarracks_22
+  - first:
+      213: 8560085949058670072
+    second: ElvenBarracks_23
+  - first:
+      213: -5012096935975816513
+    second: ElvenBarracks_24
+  - first:
+      213: 2237408389081653795
+    second: ElvenBarracks_25
+  - first:
+      213: 1160535401715852458
+    second: ElvenBarracks_26
+  - first:
+      213: -4805484874290676681
+    second: ElvenBarracks_27
+  - first:
+      213: 7521859740496223205
+    second: ElvenBarracks_28
+  - first:
+      213: -7473758321577653704
+    second: ElvenBarracks_29
+  - first:
+      213: 6126887729818808765
+    second: ElvenBarracks_30
+  - first:
+      213: -5907949955244643404
+    second: ElvenBarracks_31
+  - first:
+      213: -3986821953570850744
+    second: ElvenBarracks_32
+  - first:
+      213: -6346583671220342296
+    second: ElvenBarracks_33
+  - first:
+      213: -950744798000528575
+    second: ElvenBarracks_34
+  - first:
+      213: -6478699131496114481
+    second: ElvenBarracks_35
+  - first:
+      213: 3807970889289316907
+    second: ElvenBarracks_36
+  - first:
+      213: -2416024330218748236
+    second: ElvenBarracks_37
+  - first:
+      213: -3366205052407234832
+    second: ElvenBarracks_38
+  - first:
+      213: 1838088463402856908
+    second: ElvenBarracks_39
+  - first:
+      213: -2840088476583107261
+    second: ElvenBarracks_40
+  - first:
+      213: 8229452529092477674
+    second: ElvenBarracks_41
+  - first:
+      213: 4971242259842464565
+    second: ElvenBarracks_42
+  - first:
+      213: -1880739142617418344
+    second: ElvenBarracks_43
+  - first:
+      213: 8701830258625615861
+    second: ElvenBarracks_44
+  - first:
+      213: 3988432371147893194
+    second: ElvenBarracks_45
+  - first:
+      213: -3508383593203982824
+    second: ElvenBarracks_46
+  - first:
+      213: -5634524294126806710
+    second: ElvenBarracks_47
+  - first:
+      213: -7753740086179071149
+    second: ElvenBarracks_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ElvenBarracks_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 580
+        width: 269
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79528048a347d770800000000000000
+      internalID: 8635445200422066559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 494
+        width: 387
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c640c768ac239e0800000000000000
+      internalID: -1643028235081716635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 326
+        width: 243
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344f6a991bccf5db0800000000000000
+      internalID: -4800893614594526141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_3
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 9
+        width: 346
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c166ceee433a20c0800000000000000
+      internalID: -4599807655299096122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 48
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9deea5f9f384ef120800000000000000
+      internalID: 2449474685429804761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 288
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe45f018b523ad70800000000000000
+      internalID: 9053121148433551102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 259
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a92f1a05af70a10800000000000000
+      internalID: 1875742994044459533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_7
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 265
+        width: 18
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9c464e234cb0ba0800000000000000
+      internalID: -6121583545620837981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_8
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 265
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f2780ee9d7dc210800000000000000
+      internalID: 1354877184233648014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_9
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 265
+        width: 69
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a7be8c8f08a3800800000000000000
+      internalID: 592928106963761729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_10
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 233
+        width: 9
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5703adfd13cc8a190800000000000000
+      internalID: -7950880627541528459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_11
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 233
+        width: 9
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d362902738140e0800000000000000
+      internalID: -2287402609924489845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 264
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe12c33af3e664a0800000000000000
+      internalID: -6600337540115194121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_13
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 265
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdbbb56a8b7f75f0800000000000000
+      internalID: -756750378032448073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_14
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 233
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168b4872ad7fd4d60800000000000000
+      internalID: 7876223839678806113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_15
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 233
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3b4341043f3a210800000000000000
+      internalID: 1343184570428994522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_16
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 220
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c522b5938d6f17090800000000000000
+      internalID: -8038372451343981988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_17
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 216
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7151829bdcc33480800000000000000
+      internalID: -8920561193462967940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_18
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 215
+        width: 69
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9e434c45e2905b0800000000000000
+      internalID: -5401735336450266645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_19
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 245
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0adc7eb4d512a930800000000000000
+      internalID: 4152905809862121999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_20
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 249
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2186919b13dc02e0800000000000000
+      internalID: -2158118006057172694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 47
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219daca22ec0736e0800000000000000
+      internalID: -1858002155746961134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_22
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 158
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8a6bc4438f462b0800000000000000
+      internalID: -5592071933778286387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_23
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 158
+        width: 30
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd547041d88bc670800000000000000
+      internalID: 8560085949058670072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_24
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 169
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb276575464717ab0800000000000000
+      internalID: -5012096935975816513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_25
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 202
+        width: 38
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322e0b8531fdc0f10800000000000000
+      internalID: 2237408389081653795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_26
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 165
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4e9809ccc0b1010800000000000000
+      internalID: 1160535401715852458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_27
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 212
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c3466a7fc7f4db0800000000000000
+      internalID: -4805484874290676681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_28
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 164
+        width: 71
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebd69ad493036860800000000000000
+      internalID: 7521859740496223205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_29
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 212
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a8e397760e74890800000000000000
+      internalID: -7473758321577653704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_30
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 169
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1bc8abde3170550800000000000000
+      internalID: 6126887729818808765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_31
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 178
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbabde31deb20ea0800000000000000
+      internalID: -5907949955244643404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_32
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 178
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8483eaa6e86fba8c0800000000000000
+      internalID: -3986821953570850744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_33
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 171
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1fd93d6c76ce7a0800000000000000
+      internalID: -6346583671220342296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_34
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 94
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143c02bb4a64ec2f0800000000000000
+      internalID: -950744798000528575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_35
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 148
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6da8c27790716a0800000000000000
+      internalID: -6478699131496114481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_36
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 122
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a3e1b2951a8d430800000000000000
+      internalID: 3807970889289316907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_37
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 131
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64c9c1cae887ed0800000000000000
+      internalID: -2416024330218748236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_38
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 111
+        width: 58
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe342af656d841d0800000000000000
+      internalID: -3366205052407234832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_39
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 107
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1fed608b3328910800000000000000
+      internalID: 1838088463402856908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_40
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 95
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3456596f39af598d0800000000000000
+      internalID: -2840088476583107261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_41
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 75
+        width: 24
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae24f744973e43270800000000000000
+      internalID: 8229452529092477674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_42
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 71
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bf15e1f766df440800000000000000
+      internalID: 4971242259842464565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_43
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 71
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895bd11e6b546e5e0800000000000000
+      internalID: -1880739142617418344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_44
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 71
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f71025148c13c870800000000000000
+      internalID: 8701830258625615861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_45
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 71
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac960f42c12c95730800000000000000
+      internalID: 3988432371147893194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_46
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 69
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e944fc5b7bf4fc0800000000000000
+      internalID: -3508383593203982824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_47
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 43
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49534ae1062ec1b0800000000000000
+      internalID: -5634524294126806710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ElvenBarracks_48
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 34
+        width: 7
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bf692097e256490800000000000000
+      internalID: -7753740086179071149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ElvenBarracks_0: 8635445200422066559
+      ElvenBarracks_1: -1643028235081716635
+      ElvenBarracks_10: -7950880627541528459
+      ElvenBarracks_11: -2287402609924489845
+      ElvenBarracks_12: -6600337540115194121
+      ElvenBarracks_13: -756750378032448073
+      ElvenBarracks_14: 7876223839678806113
+      ElvenBarracks_15: 1343184570428994522
+      ElvenBarracks_16: -8038372451343981988
+      ElvenBarracks_17: -8920561193462967940
+      ElvenBarracks_18: -5401735336450266645
+      ElvenBarracks_19: 4152905809862121999
+      ElvenBarracks_2: -4800893614594526141
+      ElvenBarracks_20: -2158118006057172694
+      ElvenBarracks_21: -1858002155746961134
+      ElvenBarracks_22: -5592071933778286387
+      ElvenBarracks_23: 8560085949058670072
+      ElvenBarracks_24: -5012096935975816513
+      ElvenBarracks_25: 2237408389081653795
+      ElvenBarracks_26: 1160535401715852458
+      ElvenBarracks_27: -4805484874290676681
+      ElvenBarracks_28: 7521859740496223205
+      ElvenBarracks_29: -7473758321577653704
+      ElvenBarracks_3: -4599807655299096122
+      ElvenBarracks_30: 6126887729818808765
+      ElvenBarracks_31: -5907949955244643404
+      ElvenBarracks_32: -3986821953570850744
+      ElvenBarracks_33: -6346583671220342296
+      ElvenBarracks_34: -950744798000528575
+      ElvenBarracks_35: -6478699131496114481
+      ElvenBarracks_36: 3807970889289316907
+      ElvenBarracks_37: -2416024330218748236
+      ElvenBarracks_38: -3366205052407234832
+      ElvenBarracks_39: 1838088463402856908
+      ElvenBarracks_4: 2449474685429804761
+      ElvenBarracks_40: -2840088476583107261
+      ElvenBarracks_41: 8229452529092477674
+      ElvenBarracks_42: 4971242259842464565
+      ElvenBarracks_43: -1880739142617418344
+      ElvenBarracks_44: 8701830258625615861
+      ElvenBarracks_45: 3988432371147893194
+      ElvenBarracks_46: -3508383593203982824
+      ElvenBarracks_47: -5634524294126806710
+      ElvenBarracks_48: -7753740086179071149
+      ElvenBarracks_5: 9053121148433551102
+      ElvenBarracks_6: 1875742994044459533
+      ElvenBarracks_7: -6121583545620837981
+      ElvenBarracks_8: 1354877184233648014
+      ElvenBarracks_9: 592928106963761729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

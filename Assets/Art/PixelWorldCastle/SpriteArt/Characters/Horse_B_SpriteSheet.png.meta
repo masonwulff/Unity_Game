@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 55f7af9940959d852b67fb1232584b72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4570754556229821858
+    second: Horse_B_SpriteSheet_0
+  - first:
+      213: 5384836960838379264
+    second: Horse_B_SpriteSheet_1
+  - first:
+      213: -1367334495954134609
+    second: Horse_B_SpriteSheet_2
+  - first:
+      213: -1116855265718873157
+    second: Horse_B_SpriteSheet_3
+  - first:
+      213: 1137478705370356363
+    second: Horse_B_SpriteSheet_4
+  - first:
+      213: -8635699485362102325
+    second: Horse_B_SpriteSheet_5
+  - first:
+      213: -5803979559768707082
+    second: Horse_B_SpriteSheet_6
+  - first:
+      213: -4061013106851642176
+    second: Horse_B_SpriteSheet_7
+  - first:
+      213: -6773337195202907001
+    second: Horse_B_SpriteSheet_8
+  - first:
+      213: -5820265828148501228
+    second: Horse_B_SpriteSheet_9
+  - first:
+      213: 5113759672206633236
+    second: Horse_B_SpriteSheet_10
+  - first:
+      213: -6132708629499330364
+    second: Horse_B_SpriteSheet_11
+  - first:
+      213: 1349908434453890766
+    second: Horse_B_SpriteSheet_12
+  - first:
+      213: 3113170199577792231
+    second: Horse_B_SpriteSheet_13
+  - first:
+      213: 3113339046134474304
+    second: Horse_B_SpriteSheet_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 270
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a5c60b2fa6190c0800000000000000
+      internalID: -4570754556229821858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 270
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0076a209fa8caba40800000000000000
+      internalID: 5384836960838379264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 270
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa914873580460de0800000000000000
+      internalID: -1367334495954134609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 270
+        width: 70
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb35d4d9d022080f0800000000000000
+      internalID: -1116855265718873157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 186
+        width: 62
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8adb2d1bd229cf00800000000000000
+      internalID: 1137478705370356363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 186
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfd7fb6215d72880800000000000000
+      internalID: -8635699485362102325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 186
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffab58575f147fa0800000000000000
+      internalID: -5803979559768707082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 186
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c407e1781264a7c0800000000000000
+      internalID: -4061013106851642176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 102
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7847df725b54002a0800000000000000
+      internalID: -6773337195202907001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 102
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4152ddef0134a3fa0800000000000000
+      internalID: -5820265828148501228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 102
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4192898f359b7f640800000000000000
+      internalID: 5113759672206633236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 102
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c048b37efd34eaa0800000000000000
+      internalID: -6132708629499330364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 18
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec68deaa196dbb210800000000000000
+      internalID: 1349908434453890766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 18
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee8a2f5dc3343b20800000000000000
+      internalID: 3113170199577792231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Horse_B_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 18
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046e2360e5dc43b20800000000000000
+      internalID: 3113339046134474304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Horse_B_SpriteSheet_0: -4570754556229821858
+      Horse_B_SpriteSheet_1: 5384836960838379264
+      Horse_B_SpriteSheet_10: 5113759672206633236
+      Horse_B_SpriteSheet_11: -6132708629499330364
+      Horse_B_SpriteSheet_12: 1349908434453890766
+      Horse_B_SpriteSheet_13: 3113170199577792231
+      Horse_B_SpriteSheet_14: 3113339046134474304
+      Horse_B_SpriteSheet_2: -1367334495954134609
+      Horse_B_SpriteSheet_3: -1116855265718873157
+      Horse_B_SpriteSheet_4: 1137478705370356363
+      Horse_B_SpriteSheet_5: -8635699485362102325
+      Horse_B_SpriteSheet_6: -5803979559768707082
+      Horse_B_SpriteSheet_7: -4061013106851642176
+      Horse_B_SpriteSheet_8: -6773337195202907001
+      Horse_B_SpriteSheet_9: -5820265828148501228
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

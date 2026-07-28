@@ -1,0 +1,326 @@
+@startuml
+
+scale 1920*1080
+
+class BoardManager {
+    ' + MoneyAudio : AudioSource
+    ' + SoundTrack : AudioSource
+    ' + waveModel : WaveModel
+    ' - generator : System.Random
+}
+class Card {
+    ' + Title : string
+    ' + Image : Sprite
+    ' + Cost : int
+    ' + TowerPrefab : GameObject
+    ' - data : CardData
+}
+class CardData {
+}
+class CardView {
+    ' - isDragging : bool
+    ' - offset : Vector3
+    ' - isPlaceable : bool
+    ' - spawnedTower : GameObject
+    ' - pathTag : string
+    ' - towerTag : string
+}
+class CardViewCreator {
+}
+class HandView {
+    ' - cards : List<CardView>
+}
+class Singleton <<abstract>> {
+}
+' class PersistentSingleton <<abstract>> {
+' }
+' class EnemySpawner {
+' }
+class EnemyWaypointController {
+    ' - UP : int
+    ' - RIGHT : int
+    ' - DOWN : int
+    ' - LEFT : int
+    ' + Waypoints : List<GameObject>
+    ' - currentWaypoint : int
+    ' + RigidBody : Rigidbody2D
+    ' - lastWaypointSwitchTime : float
+    ' + AttackCoolDown : GameTimer
+    ' + attacking : bool
+    ' + Projectile : ProjectileController
+    ' + Magic : MagicController
+    ' + CombatType : EnemyModel.CombatableTypes
+    ' + Sprite : SpriteRenderer
+    ' + Money : MoneyController
+    ' + Animations : Animator
+    ' + flags : List<bool>
+    ' + MaxHealth : float
+    ' + Damage : float
+    ' + AttackRange : float
+    ' + AttackSpeed : float
+    ' + Speed : float
+    ' + isBoss : bool
+    ' + IsProjectile : bool
+    ' + TakePlayerHealth : int
+    ' + DropPercent : float
+}
+class GameOverController {
+    ' + GameOverCanvas : Canvas
+    ' + GameOverMusic : AudioSource
+    ' + soundTrack : AudioSource
+    ' - time : float
+    ' - mainMenu : string
+}
+class GameTimer {
+}
+class MagicController {
+    ' + Body : Rigidbody2D
+    ' + AttackCooldown : GameTimer
+    ' + SpriteRenderer : SpriteRenderer
+    ' + Movement : Vector2
+    ' + Animations : Animator
+    ' + Target : Vector2
+    ' + Speed : float
+    ' + Damage : float
+    ' + Duration : float
+    ' + Radius : int
+    ' + thrower : string
+    ' + ThrownAt : string
+    ' + IsTriggered : bool
+    ' - reachedTarget : bool
+    ' - closestDistance : float
+    ' - moveDirection : Vector2
+    ' + MagicType : MagicModel.MagicTypes
+    ' + StatusEffect : MagicModel.StatusEffects
+    ' + EffectSize : float
+    ' + StatusEffectDuration : float
+}
+class MainMenuController {
+    ' - gameSceneName : string
+}
+class MoneyController {
+    ' + sprite : SpriteRenderer
+}
+' class MusicController {
+'     ' + musicSource : AudioSource
+' }
+class ProjectileController {
+    ' + Body : Rigidbody2D
+    ' + Movement : Vector2
+    ' + Target : Vector2
+    ' + Speed : float
+    ' + Damage : float
+    ' + thrower : string
+    ' + ThrownAt : string
+    ' + spriteRenderer : SpriteRenderer
+    ' + numberText : TextMeshPro
+    ' - moveDirection : Vector2
+    ' + SpriteList : Sprite[]
+    ' + Range : float
+}
+class Rat {
+    ' - UP : int
+    ' - RIGHT : int
+    ' - DOWN : int
+    ' - LEFT : int
+    ' + Waypoints : List<GameObject>
+    ' - currentWaypoint : int
+    ' + RigidBody : Rigidbody2D
+    ' + Sprite : SpriteRenderer
+    ' - lastWaypointSwitchTime : float
+    ' + Speed : float
+    ' + Money : MoneyController
+    ' + Animations : Animator
+    ' + flags : List<bool>
+    ' + MaxHealth : float
+    ' + Damage : float
+    ' + AttackRange : float
+    ' + AttackSpeed : float
+    ' + DropPercent : float
+}
+class TowerController {
+    ' + Body : Rigidbody2D
+    ' + Sprite : SpriteRenderer
+    ' + Animations : Animator
+    ' + AttackCooldown : GameTimer
+    ' + MaxHealth : float
+    ' + Damage : float
+    ' + AttackRange : float
+    ' + AttackSpeed : float
+    ' + sellValue : int
+    ' + upgradeCost : int
+    ' + Projectile : ProjectileController
+    ' + Magic : MagicController
+    ' + Effect : MagicModel.StatusEffects
+    ' + Type : MagicModel.MagicTypes
+    ' + RangedType : TowerModel.RangedTypes
+    ' + CombatType : TowerModel.CombatableTypes
+    ' + isAttacking : bool
+    ' - isRange : bool
+    ' - isClicked : bool
+    ' + EffectSize : float
+    ' + RangeIndicator : GameObject
+}
+class VictoryController {
+    ' + VictoryCanvas : Canvas
+    ' + VictoryMusic : AudioSource
+    ' - time : float
+    ' - mainMenu : string
+}
+class WaveSpawner {
+    ' + drawHand : TestSystem
+    ' + Victory : bool
+    ' + waveModel : WaveModel
+    ' + waveMoney : int
+    ' - waves : Wave[]
+    ' - spawnPosition : Vector3
+    ' - enemyTag : string
+    ' - currentWave : int
+}
+' class WaveEnemy {
+'     ' + prefab : GameObject
+'     ' + count : int
+' }
+' class Wave {
+'     ' + enemies : WaveEnemy[]
+'     ' + timeBetweenEnemies : float
+'     ' + timeBeforeNextWave : float
+' }
+' class DragDrop {
+'     ' - isDragging : bool
+'     ' - isplaced : bool
+'     ' - offset : Vector3
+' }
+' class EnemyPath {
+    ' + waypoints : GameObject[]
+    ' - currentWaypoint : int
+    ' - lastWaypointSwitchTime : float
+    ' + Animations : Animator
+    ' + speed : float
+' }
+interface IObserver {
+    ' + Notify(thing : T) : void
+}
+class IObservable <<abstract>> {
+    ' - _observers : List<IObserver<T>>
+}
+class EnemyModel {
+    ' + Health : float
+    ' + MaxHealth : float
+    ' + Damage : float
+    ' + AttackRange : float
+    ' + AttackSpeed : float
+    ' + Speed : float
+}
+interface ICombatable {
+    ' + TakeDamage(damage : float) : void
+    ' + ChangeAttack(attack : float) : void
+    ' + ChangeMaxHealth(maxHealth : float) : void
+    ' + ChangeSpeed(speed : float) : void
+    ' + ChangeAttackSpeed(attackSpeed : float) : void
+    ' + ChangeAttackRange(attackRange : float) : void
+    ' + Heal(amount : float) : void
+}
+class MagicModel {
+}
+class PlayerModel {
+    ' + MoneyAudio : AudioSource
+    ' + Health : int
+    ' + Money : int
+    ' + MaxHealth : int
+}
+class ProjectileModel {
+}
+class TowerModel {
+    ' + currentTower : TowerController
+    ' + Health : float
+    ' + MaxHealth : float
+    ' + Damage : float
+    ' + AttackRange : float
+    ' + AttackSpeed : float
+    ' + sell : int
+    ' + upgrade : int
+    ' + Magic : MagicController
+}
+class WaveModel {
+    ' + Victory : bool
+}
+' class BoardView {
+'     ' + TextArea : TextMeshProUGUI
+' }
+class CardViewHoverSystem {
+}
+class TestSystem {
+    ' - currentSortingOrder : int
+}
+class PlayerView {
+    ' + TextArea : TextMeshProUGUI
+    ' + trackingHealth : bool
+}
+class UpgradePanel {
+    ' + upgradePanel : GameObject
+    ' - currentTower : TowerController
+    ' + damageText : TMP_Text
+    ' + rangeText : TMP_Text
+    ' + speedText : TMP_Text
+    ' + sellValueText : TMP_Text
+    ' + upgradeCostText : TMP_Text
+    ' + towerImage : Image
+}
+' MonoBehaviour <|-- BoardManager
+ScriptableObject <|-- CardData
+' MonoBehaviour <|-- CardView
+Singleton <|-- CardViewCreator
+' MonoBehaviour <|-- HandView
+' MonoBehaviour where T : MonoBehaviour <|-- Singleton
+' Singleton <|-- PersistentSingleton
+' MonoBehaviour <|-- EnemySpawner
+' MonoBehaviour <|-- EnemyWaypointController
+ICombatable <|.. EnemyWaypointController
+' MonoBehaviour <|-- GameOverController
+IObserver <|.. GameOverController
+' MonoBehaviour <|-- GameTimer
+' MonoBehaviour <|-- MagicController
+' MonoBehaviour <|-- MainMenuController
+' MonoBehaviour <|-- MoneyController
+' MonoBehaviour <|-- MusicController
+' MonoBehaviour <|-- ProjectileController
+' MonoBehaviour <|-- Rat
+ICombatable <|.. Rat
+' MonoBehaviour <|-- TowerController
+ICombatable <|.. TowerController
+' MonoBehaviour <|-- VictoryController
+IObserver <|.. VictoryController
+' MonoBehaviour <|-- WaveSpawner
+' MonoBehaviour <|-- DragDrop
+' MonoBehaviour <|-- EnemyPath
+ICombatable <|-- EnemyModel
+IObservable <|-- PlayerModel
+ICombatable <|-- TowerModel
+IObservable <|-- WaveModel
+' MonoBehaviour <|-- BoardView
+Singleton <|-- CardViewHoverSystem
+' MonoBehaviour <|-- TestSystem
+' MonoBehaviour <|-- PlayerView
+IObserver <|.. PlayerView
+Singleton <|-- UpgradePanel
+BoardManager --> WaveModel : field
+Card --> CardData : field
+EnemyWaypointController --> GameTimer : field
+EnemyWaypointController --> ProjectileController : field
+EnemyWaypointController --> MagicController : field
+EnemyWaypointController --> MoneyController : field
+MagicController --> GameTimer : field
+MagicController --> MagicModel : field
+ProjectileController --> ProjectileModel : field
+BoardManager --> PlayerModel : field
+Rat --> MoneyController : field
+TowerController --> GameTimer : field
+TowerController --> ProjectileController : field
+TowerController --> MagicController : field
+WaveSpawner --> TestSystem : field
+WaveSpawner --> WaveModel : field
+TowerModel --> TowerController : field
+TowerModel --> MagicController : field
+UpgradePanel --> TowerController : field
+@enduml

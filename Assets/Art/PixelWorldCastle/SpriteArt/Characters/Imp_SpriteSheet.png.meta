@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 7565efd65933d7ffea0cda52524c3b6a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 726214069149391925
+    second: Imp_SpriteSheet_0
+  - first:
+      213: 7606061650094171901
+    second: Imp_SpriteSheet_1
+  - first:
+      213: -5936211722777703645
+    second: Imp_SpriteSheet_2
+  - first:
+      213: -1840544469403453704
+    second: Imp_SpriteSheet_3
+  - first:
+      213: -2886059930377961896
+    second: Imp_SpriteSheet_4
+  - first:
+      213: -1170951645349305960
+    second: Imp_SpriteSheet_5
+  - first:
+      213: -6348728552486371215
+    second: Imp_SpriteSheet_6
+  - first:
+      213: -8092407315624990496
+    second: Imp_SpriteSheet_7
+  - first:
+      213: -4231128701832479078
+    second: Imp_SpriteSheet_8
+  - first:
+      213: -389984010436194927
+    second: Imp_SpriteSheet_9
+  - first:
+      213: 5677786353588264844
+    second: Imp_SpriteSheet_10
+  - first:
+      213: -3015866618782856446
+    second: Imp_SpriteSheet_11
+  - first:
+      213: -3949657051929420380
+    second: Imp_SpriteSheet_12
+  - first:
+      213: -7910236027797586687
+    second: Imp_SpriteSheet_13
+  - first:
+      213: 1408439048790933134
+    second: Imp_SpriteSheet_14
+  - first:
+      213: -3724771950017443642
+    second: Imp_SpriteSheet_15
+  - first:
+      213: 5113505312722871289
+    second: Imp_SpriteSheet_16
+  - first:
+      213: -7987523991147007097
+    second: Imp_SpriteSheet_17
+  - first:
+      213: -3193866994163999067
+    second: Imp_SpriteSheet_18
+  - first:
+      213: -863569926232601984
+    second: Imp_SpriteSheet_19
+  - first:
+      213: -1018469622922826313
+    second: Imp_SpriteSheet_20
+  - first:
+      213: 8176701686802369946
+    second: Imp_SpriteSheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 331
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c5a8629d7041a00800000000000000
+      internalID: 726214069149391925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 331
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6a599a5c82e8960800000000000000
+      internalID: 7606061650094171901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 331
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b4358b3e65e9da0800000000000000
+      internalID: -5936211722777703645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 267
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6b5e38e821576e0800000000000000
+      internalID: -1840544469403453704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 267
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e3559c8c7a2f7d0800000000000000
+      internalID: -2886059930377961896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 267
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891abc9bea1ffbfe0800000000000000
+      internalID: -1170951645349305960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 203
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1708badb409c4e7a0800000000000000
+      internalID: -6348728552486371215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 203
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8666efb6ef1bf80800000000000000
+      internalID: -8092407315624990496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 203
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9eb058fcd20845c0800000000000000
+      internalID: -4231128701832479078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 139
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d4ed5db9f769af0800000000000000
+      internalID: -389984010436194927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 139
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f503c3b9c8bce40800000000000000
+      internalID: 5677786353588264844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 139
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b4d79f94d7526d0800000000000000
+      internalID: -3015866618782856446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 75
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad512366dfff29c0800000000000000
+      internalID: -3949657051929420380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 75
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10db0a13e32393290800000000000000
+      internalID: -7910236027797586687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 87
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ef8f64ad7cb8310800000000000000
+      internalID: 1408439048790933134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 75
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c80fd965a3fe4cc0800000000000000
+      internalID: -3724771950017443642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 75
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f36be94df1d6f640800000000000000
+      internalID: 5113505312722871289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 75
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783b5c0ff3d962190800000000000000
+      internalID: -7987523991147007097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 11
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae920104ea1da3d0800000000000000
+      internalID: -3193866994163999067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 10
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a023c3abbf304f0800000000000000
+      internalID: -863569926232601984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 10
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bda827264badd1f0800000000000000
+      internalID: -1018469622922826313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Imp_SpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 7
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d4134bcda797170800000000000000
+      internalID: 8176701686802369946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Imp_SpriteSheet_0: 726214069149391925
+      Imp_SpriteSheet_1: 7606061650094171901
+      Imp_SpriteSheet_10: 5677786353588264844
+      Imp_SpriteSheet_11: -3015866618782856446
+      Imp_SpriteSheet_12: -3949657051929420380
+      Imp_SpriteSheet_13: -7910236027797586687
+      Imp_SpriteSheet_14: 1408439048790933134
+      Imp_SpriteSheet_15: -3724771950017443642
+      Imp_SpriteSheet_16: 5113505312722871289
+      Imp_SpriteSheet_17: -7987523991147007097
+      Imp_SpriteSheet_18: -3193866994163999067
+      Imp_SpriteSheet_19: -863569926232601984
+      Imp_SpriteSheet_2: -5936211722777703645
+      Imp_SpriteSheet_20: -1018469622922826313
+      Imp_SpriteSheet_21: 8176701686802369946
+      Imp_SpriteSheet_3: -1840544469403453704
+      Imp_SpriteSheet_4: -2886059930377961896
+      Imp_SpriteSheet_5: -1170951645349305960
+      Imp_SpriteSheet_6: -6348728552486371215
+      Imp_SpriteSheet_7: -8092407315624990496
+      Imp_SpriteSheet_8: -4231128701832479078
+      Imp_SpriteSheet_9: -389984010436194927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
